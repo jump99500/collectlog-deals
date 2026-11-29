@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>가챠·이치방쿠지 확률 계산기 (전종 모으기 평균 비용)</title><meta name="description" content="캡슐토이 가챠에서 원하는 것이 나올 확률, 전종 모으는 평균 횟수와 비용, 이치방쿠지에서 원하는 상이 나올 확률을 계산해요.">
+<meta property="og:title" content="가챠·이치방쿠지 확률 계산기 (전종 모으기 평균 비용)">
+<meta property="og:description" content="캡슐토이 가챠에서 원하는 것이 나올 확률, 전종 모으는 평균 횟수와 비용, 이치방쿠지에서 원하는 상이 나올 확률을 계산해요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://jump99500.github.io/collectlog-deals/tools/gacha-kuji-calculator/">
+<meta property="og:url" content="https://jump99500.github.io/collectlog-deals/tools/gacha-kuji-calculator/">
+<meta name="theme-color" content="#0b0d14">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#0b0d14;--bg2:#121522;--card:#161a29;--line:#262b40;--fg:#f3f4fa;--muted:#9097b0;--accent:#8b7bff;--accent2:#ff5c8a;
+--ps:#2f6bff;--ns:#e60012;--pct:#ff3b5c;--shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5fb;--bg2:#ffffff;--card:#ffffff;--line:#e3e5ef;--fg:#131522;--muted:#5d6380;--shadow:0 8px 24px rgba(20,24,60,.08)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55;
+background-image:radial-gradient(1200px 500px at 10% -10%,rgba(139,123,255,.18),transparent 60%),radial-gradient(900px 400px at 100% 0,rgba(255,92,138,.12),transparent 60%);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 72px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.08em;font-size:.78rem;color:var(--muted);text-transform:uppercase}
+.brand i{width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-block}
+h1{font-size:clamp(1.6rem,5.2vw,2.5rem);line-height:1.15;margin:12px 0 8px;letter-spacing:-.02em;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin:0 0 18px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.88rem}
+.stat b{font-weight:800}.stat.hot b{color:var(--pct)}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:10px 0;margin-bottom:14px;background:linear-gradient(var(--bg) 70%,transparent)}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+h2{font-size:1.15rem;margin:34px 0 12px;font-weight:800;display:flex;align-items:center;gap:8px}
+h2 small{font-weight:500;color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.cover{position:relative;display:block;aspect-ratio:1/1;background:var(--bg2);overflow:hidden}
+.cover .img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.card:hover .cover .img{transform:scale(1.04)}
+.nocover{display:grid;place-items:center;text-align:center;padding:14px;font-weight:800;color:var(--muted);background:repeating-linear-gradient(45deg,var(--bg2),var(--bg2) 10px,var(--card) 10px,var(--card) 20px)}
+.cover .nocover{display:grid;width:100%;height:100%;font-size:1.15rem;padding:56px 18px;color:var(--fg)}
+.badge-pct{position:absolute;left:12px;top:12px;background:var(--pct);color:#fff;font-weight:900;font-size:1.05rem;padding:4px 10px;border-radius:10px;box-shadow:0 4px 14px rgba(255,59,92,.45)}
+.badge-store{position:absolute;right:12px;top:12px;color:#fff;font-weight:800;font-size:.75rem;padding:4px 9px;border-radius:999px;background:var(--ps)}
+.badge-store.ns{background:var(--ns)}
+.rank{position:absolute;left:12px;bottom:8px;font-weight:900;font-size:2.4rem;line-height:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:.9}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+h3{margin:0;font-size:1.02rem;line-height:1.35;font-weight:800}
+.price{display:flex;align-items:baseline;gap:8px}.price b{font-size:1.45rem;font-weight:900;letter-spacing:-.02em}.price small{font-size:.9rem;margin-left:1px}
+.price s{color:var(--muted);font-size:.88rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(139,123,255,.15);color:var(--accent)}
+.star{font-size:.8rem;color:#f5b400;font-weight:700}.star em{font-style:normal;color:var(--muted);font-weight:500}
+.review{margin:2px 0 0;font-size:.9rem;padding:9px 11px;border-radius:12px;background:var(--bg2);border-left:3px solid var(--accent2)}
+.why{margin:0;font-size:.82rem;color:var(--muted)}
+.pkgrow{grid-template-columns:1fr auto;padding:12px 14px}
+.pkg{margin-top:8px;font-size:.82rem;font-weight:700;text-align:center;color:var(--accent);text-decoration:underline}
+.cta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.9rem;padding:11px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.row{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px 8px 8px}
+.row:hover{border-color:var(--accent)}
+.thumb{width:52px;height:52px;border-radius:10px;object-fit:cover;display:block}.row .nocover{width:52px;height:52px;border-radius:10px;font-size:0}
+.rname{font-weight:700;font-size:.9rem;line-height:1.3;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tag{font-style:normal;font-size:.7rem;font-weight:800;color:#fff;background:var(--ps);border-radius:999px;padding:1px 7px;width:max-content}.tag.ns{background:var(--ns)}
+.rprice{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px;white-space:nowrap}.rprice b{font-weight:900}.rprice i{font-style:normal;color:var(--pct);font-weight:800;font-size:.85rem}
+.archive{display:flex;flex-wrap:wrap;gap:8px}.archive a{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--accent);font-weight:700}
+.gamecover{width:min(280px,100%);border-radius:18px;display:block;margin:0 0 14px}
+.gamecta{max-width:320px;margin:16px 0 0}.hist{grid-template-columns:1fr auto;padding:12px 14px}
+h3 a:hover{color:var(--accent)}a.brand{width:max-content}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.wrap{max-width:720px}.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);display:grid;gap:14px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.f{display:grid;gap:5px;min-width:0}.f label,.f .lb{font-size:.84rem;color:var(--muted);font-weight:600}.f input,.f select{font:inherit;font-size:16px;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;min-width:0}.f input:focus,.f select:focus{outline:2px solid var(--accent);outline-offset:1px}.f small{color:var(--muted);font-size:.8rem}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.result{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}.big{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.big small{display:block;font-size:.85rem;font-weight:600;color:var(--muted);letter-spacing:0}.lines{display:grid;gap:4px;font-size:.92rem}.lines div{display:flex;justify-content:space-between;gap:12px}.lines span:last-child{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 11px;font-weight:800;font-size:.85rem}.badge.ok{background:rgba(34,197,94,.16);color:#22c55e}.badge.no{background:rgba(255,59,92,.16);color:var(--pct)}.note{color:var(--muted);font-size:.86rem;margin:0}.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}.steps a{color:var(--accent);font-weight:700}table.t{width:100%;border-collapse:collapse;font-size:.9rem}.t th,.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}.t td:last-child,.t th:last-child{text-align:right}.tscroll{overflow-x:auto}[hidden]{display:none!important}</style><script data-goatcounter="https://collectlog.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><div class="wrap">
+<a class="brand" href="../../index.html"><i></i>collectlog · 덕질 도구</a>
+<h1>가챠·쿠지, <span>몇 번 돌려야 나올까</span></h1>
+<p class="lead">원하는 캡슐토이가 나올 확률, 전종 모으는 데 드는 평균 비용, 이치방쿠지에서 원하는 상이 나올 확률을 계산해요.</p>
+<div class="seg" id="mode" role="group" aria-label="종류"><button type="button" data-v="gacha" aria-pressed="true">가챠 (캡슐토이)</button><button type="button" data-v="kuji" aria-pressed="false">이치방쿠지·제비뽑기</button></div>
+<section class="calc" id="gacha" style="margin-top:12px">
+<div class="grid2">
+ <div class="f"><label for="g-n">전체 종류 수</label><input id="g-n" type="number" inputmode="numeric" value="6" min="1"><small>종류별 확률이 같다고 보고 계산해요.</small></div>
+ <div class="f"><label for="g-m">갖고 싶은 종류 수</label><input id="g-m" type="number" inputmode="numeric" value="1" min="1"><small>전종 모으기는 전체 종류 수와 같게.</small></div>
+ <div class="f"><label for="g-price">1회 가격 (원)</label><input id="g-price" type="number" inputmode="numeric" value="5000" min="0"></div>
+ <div class="f"><label for="g-k">돌릴 횟수</label><input id="g-k" type="number" inputmode="numeric" value="5" min="1"></div>
+ <div class="f"><label for="g-p">한 종류 확률을 알면 (%)</label><input id="g-p" type="number" inputmode="decimal" placeholder="예: 시크릿 3" min="0" max="100" step="0.1"><small>비워 두면 1 ÷ 전체 종류 수. 넣으면 '갖고 싶은 것 1개' 기준으로만 계산해요.</small></div>
+</div>
+<div class="result" aria-live="polite"><div class="big" id="g-big"></div><div class="lines" id="g-lines"></div></div>
+</section>
+<section class="calc" id="kuji" style="margin-top:12px" hidden>
+<div class="grid2">
+ <div class="f"><label for="k-t">남은 전체 장수</label><input id="k-t" type="number" inputmode="numeric" value="80" min="1"><small>새 판이면 전체 장수, 진행 중이면 남은 장수.</small></div>
+ <div class="f"><label for="k-k">그중 원하는 상 장수</label><input id="k-k" type="number" inputmode="numeric" value="2" min="0"><small>예: A상 1 + B상 1이면 2.</small></div>
+ <div class="f"><label for="k-n">뽑을 장수</label><input id="k-n" type="number" inputmode="numeric" value="5" min="1"></div>
+ <div class="f"><label for="k-price">1장 가격 (원)</label><input id="k-price" type="number" inputmode="numeric" value="10000" min="0"></div>
+</div>
+<div class="result" aria-live="polite"><div class="big" id="k-big"></div><div class="lines" id="k-lines"></div></div>
+</section>
+<h2>이렇게 계산해요</h2>
+<ol class="steps">
+<li><b>가챠</b>는 돌릴 때마다 확률이 같아요. n번 안에 나올 확률은 1 − (1 − p)ⁿ, 평균 횟수는 1 ÷ p예요.</li>
+<li><b>여러 종류 모으기</b>는 이미 가진 게 또 나올수록 오래 걸려요. 전체 N종 중 원하는 m종을 다 모으는 평균 횟수는 N × (1 + 1/2 + … + 1/m)이에요. 6종 전종이면 평균 14.7번이에요.</li>
+<li><b>쿠지</b>는 뽑은 제비가 다시 안 들어가서, 뽑을수록 남은 상이 나올 확률이 올라가요. 그래서 가챠처럼 계산하면 안 맞아요.</li>
+<li>실제 가챠는 종류별로 넣는 개수가 다를 수 있어요 (특히 시크릿). 확률 칸에 공개된 값을 넣으면 그걸로 계산해요.</li>
+</ol>
+<footer><span>참고용 계산이에요. 실제 금액은 상황에 따라 달라질 수 있어요.</span><span><a href="../../index.html">게임 할인 모음</a> · <a href="https://blog.naver.com/collectlog">collectlog 블로그</a></span></footer>
+</div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;document.querySelectorAll('[data-store]').forEach(el=>el.classList.toggle('hide',f!=='all'&&el.dataset.store!==f));}));
+</script><script>
+const $=s=>document.querySelector(s);
+const num=id=>{const v=parseFloat(String($(id).value).replace(/,/g,''));return isFinite(v)?v:0};
+const won=n=>Math.round(n).toLocaleString('ko-KR')+'원';
+function kor(n){n=Math.round(n);if(n<10000)return n.toLocaleString('ko-KR')+'원';const eok=Math.floor(n/1e8),man=Math.floor(n%1e8/1e4),rest=n%1e4;
+ return (eok?eok.toLocaleString('ko-KR')+'억 ':'')+(man?man.toLocaleString('ko-KR')+'만 ':'')+(rest?rest.toLocaleString('ko-KR'):'')+'원'}
+function seg(el,cb){el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cb(b.dataset.v)})}
+function lines(rows){return rows.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('')}
+
+const pct=x=>(x*100>=99.95&&x<1?'99.9':(x*100).toFixed(1))+'%';
+function harmonic(m){let h=0;for(let i=1;i<=m;i++)h+=1/i;return h}
+function comb(n,k){let r=1;for(let i=1;i<=k;i++)r=r*(n-k+i)/i;return r}
+function collectProb(N,m,k){let s=0;for(let j=0;j<=m;j++)s+=(j%2?-1:1)*comb(m,j)*Math.pow(1-j/N,k);return Math.max(0,Math.min(1,s))}
+function gacha(){
+ const N=Math.max(1,Math.round(num('#g-n'))), m=Math.min(N,Math.max(1,Math.round(num('#g-m')))), price=num('#g-price'), k=Math.max(1,Math.round(num('#g-k')));
+ const custom=num('#g-p')/100;
+ if(custom>0||m===1){
+  const p=custom>0?Math.min(1,custom):1/N, within=1-Math.pow(1-p,k);
+  const need=q=>p>=1?1:Math.ceil(Math.log(1-q)/Math.log(1-p));
+  $('#g-big').innerHTML=pct(within)+`<small>${k}번 돌려서 원하는 것이 한 번이라도 나올 확률</small>`;
+  $('#g-lines').innerHTML=lines([['한 번 확률',pct(p)],['평균 횟수',(1/p).toFixed(1)+'번 · '+won(price/p)],['50% 넘으려면',need(.5)+'번 · '+won(need(.5)*price)],['90% 넘으려면',need(.9)+'번 · '+won(need(.9)*price)],[k+'번 비용',won(k*price)]]);
+ } else {
+  const avg=N*harmonic(m), within=collectProb(N,m,k);
+  let n90=m;while(collectProb(N,m,n90)<.9&&n90<5000)n90++;
+  $('#g-big').innerHTML=pct(within)+`<small>${k}번 돌려서 원하는 ${m}종을 다 모을 확률</small>`;
+  $('#g-lines').innerHTML=lines([['평균 횟수',avg.toFixed(1)+'번 · '+won(avg*price)],['90% 넘으려면',n90+'번 · '+won(n90*price)],['평균 중복 개수',(avg-m).toFixed(1)+'개 (교환·판매용)'],[k+'번 비용',won(k*price)]]);
+ }
+}
+function kuji(){
+ const T=Math.max(1,Math.round(num('#k-t'))), K=Math.min(T,Math.max(0,Math.round(num('#k-k')))), n=Math.min(T,Math.max(1,Math.round(num('#k-n')))), price=num('#k-price');
+ const miss=c=>{let r=1;for(let i=0;i<c;i++)r*=(T-K-i)/(T-i);return Math.max(0,r)};
+ const hit=1-miss(n);
+ let n90=1;while(n90<T&&1-miss(n90)<.9)n90++;
+ let n50=1;while(n50<T&&1-miss(n50)<.5)n50++;
+ $('#k-big').innerHTML=pct(hit)+`<small>${n}장 뽑아서 원하는 상이 한 장이라도 나올 확률</small>`;
+ $('#k-lines').innerHTML=K?lines([['평균으로 나오는 장수',(n*K/T).toFixed(2)+'장'],['50% 넘으려면',n50+'장 · '+won(n50*price)],['90% 넘으려면',n90+'장 · '+won(n90*price)],['확실히 (남은 것 전부)',(T-K+1)+'장 · '+won((T-K+1)*price)],[n+'장 비용',won(n*price)]]):lines([['원하는 상이 이미 다 나갔어요','0%']]);
+}
+seg($('#mode'),v=>{$('#gacha').hidden=v!=='gacha';$('#kuji').hidden=v!=='kuji'});
+document.querySelectorAll('#gacha input').forEach(el=>el.addEventListener('input',gacha));
+document.querySelectorAll('#kuji input').forEach(el=>el.addEventListener('input',kuji));
+gacha();kuji();
+</script></body></html>

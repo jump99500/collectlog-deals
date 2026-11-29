@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>부동산 중개수수료 계산기 (매매·전세·월세 복비)</title><meta name="description" content="매매·전세·월세 금액으로 법정 상한 중개보수와 부가세 포함 금액을 계산해요. 2021년 10월 개정 요율, 월세 환산 방식 포함.">
+<meta property="og:title" content="부동산 중개수수료 계산기 (매매·전세·월세 복비)">
+<meta property="og:description" content="매매·전세·월세 금액으로 법정 상한 중개보수와 부가세 포함 금액을 계산해요. 2021년 10월 개정 요율, 월세 환산 방식 포함.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://jump99500.github.io/collectlog-deals/tools/brokerage-fee-calculator/">
+<meta property="og:url" content="https://jump99500.github.io/collectlog-deals/tools/brokerage-fee-calculator/">
+<meta name="theme-color" content="#0b0d14">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#0b0d14;--bg2:#121522;--card:#161a29;--line:#262b40;--fg:#f3f4fa;--muted:#9097b0;--accent:#8b7bff;--accent2:#ff5c8a;
+--ps:#2f6bff;--ns:#e60012;--pct:#ff3b5c;--shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5fb;--bg2:#ffffff;--card:#ffffff;--line:#e3e5ef;--fg:#131522;--muted:#5d6380;--shadow:0 8px 24px rgba(20,24,60,.08)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55;
+background-image:radial-gradient(1200px 500px at 10% -10%,rgba(139,123,255,.18),transparent 60%),radial-gradient(900px 400px at 100% 0,rgba(255,92,138,.12),transparent 60%);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 72px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.08em;font-size:.78rem;color:var(--muted);text-transform:uppercase}
+.brand i{width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-block}
+h1{font-size:clamp(1.6rem,5.2vw,2.5rem);line-height:1.15;margin:12px 0 8px;letter-spacing:-.02em;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin:0 0 18px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.88rem}
+.stat b{font-weight:800}.stat.hot b{color:var(--pct)}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:10px 0;margin-bottom:14px;background:linear-gradient(var(--bg) 70%,transparent)}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+h2{font-size:1.15rem;margin:34px 0 12px;font-weight:800;display:flex;align-items:center;gap:8px}
+h2 small{font-weight:500;color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.cover{position:relative;display:block;aspect-ratio:1/1;background:var(--bg2);overflow:hidden}
+.cover .img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.card:hover .cover .img{transform:scale(1.04)}
+.nocover{display:grid;place-items:center;text-align:center;padding:14px;font-weight:800;color:var(--muted);background:repeating-linear-gradient(45deg,var(--bg2),var(--bg2) 10px,var(--card) 10px,var(--card) 20px)}
+.cover .nocover{display:grid;width:100%;height:100%;font-size:1.15rem;padding:56px 18px;color:var(--fg)}
+.badge-pct{position:absolute;left:12px;top:12px;background:var(--pct);color:#fff;font-weight:900;font-size:1.05rem;padding:4px 10px;border-radius:10px;box-shadow:0 4px 14px rgba(255,59,92,.45)}
+.badge-store{position:absolute;right:12px;top:12px;color:#fff;font-weight:800;font-size:.75rem;padding:4px 9px;border-radius:999px;background:var(--ps)}
+.badge-store.ns{background:var(--ns)}
+.rank{position:absolute;left:12px;bottom:8px;font-weight:900;font-size:2.4rem;line-height:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:.9}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+h3{margin:0;font-size:1.02rem;line-height:1.35;font-weight:800}
+.price{display:flex;align-items:baseline;gap:8px}.price b{font-size:1.45rem;font-weight:900;letter-spacing:-.02em}.price small{font-size:.9rem;margin-left:1px}
+.price s{color:var(--muted);font-size:.88rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(139,123,255,.15);color:var(--accent)}
+.star{font-size:.8rem;color:#f5b400;font-weight:700}.star em{font-style:normal;color:var(--muted);font-weight:500}
+.review{margin:2px 0 0;font-size:.9rem;padding:9px 11px;border-radius:12px;background:var(--bg2);border-left:3px solid var(--accent2)}
+.why{margin:0;font-size:.82rem;color:var(--muted)}
+.pkgrow{grid-template-columns:1fr auto;padding:12px 14px}
+.pkg{margin-top:8px;font-size:.82rem;font-weight:700;text-align:center;color:var(--accent);text-decoration:underline}
+.cta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.9rem;padding:11px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.row{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px 8px 8px}
+.row:hover{border-color:var(--accent)}
+.thumb{width:52px;height:52px;border-radius:10px;object-fit:cover;display:block}.row .nocover{width:52px;height:52px;border-radius:10px;font-size:0}
+.rname{font-weight:700;font-size:.9rem;line-height:1.3;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tag{font-style:normal;font-size:.7rem;font-weight:800;color:#fff;background:var(--ps);border-radius:999px;padding:1px 7px;width:max-content}.tag.ns{background:var(--ns)}
+.rprice{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px;white-space:nowrap}.rprice b{font-weight:900}.rprice i{font-style:normal;color:var(--pct);font-weight:800;font-size:.85rem}
+.archive{display:flex;flex-wrap:wrap;gap:8px}.archive a{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--accent);font-weight:700}
+.gamecover{width:min(280px,100%);border-radius:18px;display:block;margin:0 0 14px}
+.gamecta{max-width:320px;margin:16px 0 0}.hist{grid-template-columns:1fr auto;padding:12px 14px}
+h3 a:hover{color:var(--accent)}a.brand{width:max-content}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.wrap{max-width:720px}.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);display:grid;gap:14px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.f{display:grid;gap:5px;min-width:0}.f label,.f .lb{font-size:.84rem;color:var(--muted);font-weight:600}.f input,.f select{font:inherit;font-size:16px;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;min-width:0}.f input:focus,.f select:focus{outline:2px solid var(--accent);outline-offset:1px}.f small{color:var(--muted);font-size:.8rem}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.result{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}.big{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.big small{display:block;font-size:.85rem;font-weight:600;color:var(--muted);letter-spacing:0}.lines{display:grid;gap:4px;font-size:.92rem}.lines div{display:flex;justify-content:space-between;gap:12px}.lines span:last-child{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 11px;font-weight:800;font-size:.85rem}.badge.ok{background:rgba(34,197,94,.16);color:#22c55e}.badge.no{background:rgba(255,59,92,.16);color:var(--pct)}.note{color:var(--muted);font-size:.86rem;margin:0}.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}.steps a{color:var(--accent);font-weight:700}table.t{width:100%;border-collapse:collapse;font-size:.9rem}.t th,.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}.t td:last-child,.t th:last-child{text-align:right}.tscroll{overflow-x:auto}[hidden]{display:none!important}</style><script data-goatcounter="https://collectlog.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><div class="wrap">
+<a class="brand" href="https://blog.naver.com/house223366"><i></i>부동산 계산기</a>
+<h1>부동산 중개수수료, <span>최대 얼마까지</span></h1>
+<p class="lead">매매·전세·월세 금액을 넣으면 법정 상한 중개보수(복비)와 부가세 포함 금액을 계산해요. 2021년 10월 개정 요율 기준이에요.</p>
+<section class="calc">
+<div class="f"><span class="lb">거래 종류</span><div class="seg" id="deal" role="group" aria-label="거래 종류"><button type="button" data-v="sale" aria-pressed="true">매매</button><button type="button" data-v="jeonse" aria-pressed="false">전세</button><button type="button" data-v="monthly" aria-pressed="false">월세</button></div></div>
+<div class="f"><span class="lb">물건 종류</span><div class="seg" id="kind" role="group" aria-label="물건 종류"><button type="button" data-v="house" aria-pressed="true">주택 (아파트·빌라 등)</button><button type="button" data-v="offi" aria-pressed="false">주거용 오피스텔</button><button type="button" data-v="etc" aria-pressed="false">상가·토지·그 밖</button></div><small id="kindHint"></small></div>
+<div class="grid2">
+ <div class="f"><label for="amt" id="amtLabel">매매 가격 (만 원)</label><input id="amt" type="number" inputmode="numeric" value="50000" min="0"><small id="amtKor"></small></div>
+ <div class="f" id="rentWrap" hidden><label for="rent">월세 (만 원)</label><input id="rent" type="number" inputmode="numeric" value="80" min="0"></div>
+</div>
+<div class="result" aria-live="polite"><div class="big" id="big"></div><div class="lines" id="lines"></div><p class="note" id="rnote"></p></div>
+</section>
+<h2>주택 상한 요율표 <small>2021.10.19 시행</small></h2>
+<div class="tscroll"><table class="t"><thead><tr><th>매매·교환 거래금액</th><th>상한 요율</th><th>한도액</th></tr></thead><tbody>
+<tr><td>5천만 원 미만</td><td>0.6%</td><td>25만 원</td></tr><tr><td>5천만 ~ 2억 원 미만</td><td>0.5%</td><td>80만 원</td></tr>
+<tr><td>2억 ~ 9억 원 미만</td><td>0.4%</td><td>없음</td></tr><tr><td>9억 ~ 12억 원 미만</td><td>0.5%</td><td>없음</td></tr>
+<tr><td>12억 ~ 15억 원 미만</td><td>0.6%</td><td>없음</td></tr><tr><td>15억 원 이상</td><td>0.7%</td><td>없음</td></tr></tbody></table></div>
+<div class="tscroll"><table class="t" style="margin-top:10px"><thead><tr><th>임대차(전세·월세) 거래금액</th><th>상한 요율</th><th>한도액</th></tr></thead><tbody>
+<tr><td>5천만 원 미만</td><td>0.5%</td><td>20만 원</td></tr><tr><td>5천만 ~ 1억 원 미만</td><td>0.4%</td><td>30만 원</td></tr>
+<tr><td>1억 ~ 6억 원 미만</td><td>0.3%</td><td>없음</td></tr><tr><td>6억 ~ 12억 원 미만</td><td>0.4%</td><td>없음</td></tr>
+<tr><td>12억 ~ 15억 원 미만</td><td>0.5%</td><td>없음</td></tr><tr><td>15억 원 이상</td><td>0.6%</td><td>없음</td></tr></tbody></table></div>
+<h2>알아 두면 좋은 것</h2>
+<ol class="steps">
+<li><b>월세 거래금액</b> = 보증금 + 월세 × 100. 이렇게 낸 값이 5천만 원 미만이면 보증금 + 월세 × 70으로 다시 계산해요.</li>
+<li>표의 요율은 <b>상한</b>이에요. 실제 수수료는 이 안에서 중개사와 협의해 정해요.</li>
+<li>중개사무소가 일반과세자면 부가세 10%가 따로 붙을 수 있어요. 간이과세자는 더 낮거나 없을 수 있어요.</li>
+<li>주거용 오피스텔(전용 85㎡ 이하, 부엌·화장실 등 갖춤)은 매매 0.5%, 임대 0.4%가 상한이에요. 상가·토지는 0.9% 안에서 협의해요.</li>
+<li>시·도 조례에 따라 세부 기준이 다를 수 있어요. 계약 전에 중개사무소에 꼭 확인하세요.</li>
+</ol>
+<footer><span>참고용 계산이에요. 실제 금액은 상황에 따라 달라질 수 있어요.</span><span>부동산 글은 <a href="https://blog.naver.com/house223366">사무소 블로그</a>에서 · <a href="../../index.html">게임 할인 모음</a> · <a href="https://blog.naver.com/collectlog">collectlog 블로그</a></span></footer>
+</div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;document.querySelectorAll('[data-store]').forEach(el=>el.classList.toggle('hide',f!=='all'&&el.dataset.store!==f));}));
+</script><script>
+const $=s=>document.querySelector(s);
+const num=id=>{const v=parseFloat(String($(id).value).replace(/,/g,''));return isFinite(v)?v:0};
+const won=n=>Math.round(n).toLocaleString('ko-KR')+'원';
+function kor(n){n=Math.round(n);if(n<10000)return n.toLocaleString('ko-KR')+'원';const eok=Math.floor(n/1e8),man=Math.floor(n%1e8/1e4),rest=n%1e4;
+ return (eok?eok.toLocaleString('ko-KR')+'억 ':'')+(man?man.toLocaleString('ko-KR')+'만 ':'')+(rest?rest.toLocaleString('ko-KR'):'')+'원'}
+function seg(el,cb){el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cb(b.dataset.v)})}
+function lines(rows){return rows.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('')}
+
+const SALE=[[5e7,.006,25e4],[2e8,.005,8e5],[9e8,.004,0],[12e8,.005,0],[15e8,.006,0],[Infinity,.007,0]];
+const LEASE=[[5e7,.005,2e5],[1e8,.004,3e5],[6e8,.003,0],[12e8,.004,0],[15e8,.005,0],[Infinity,.006,0]];
+let deal='sale', kind='house';
+function tier(t,v){return t.find(r=>v<r[0])}
+function calc(){
+ const amt=num('#amt')*1e4, rent=num('#rent')*1e4;
+ $('#rentWrap').hidden=deal!=='monthly';
+ $('#amtLabel').textContent=deal==='sale'?'매매 가격 (만 원)':'보증금 (만 원)';
+ $('#amtKor').textContent=amt?kor(amt):'';
+ let base=amt, how='';
+ if(deal==='monthly'){base=amt+rent*100;how='보증금 + 월세 × 100';if(base<5e7){base=amt+rent*70;how='보증금 + 월세 × 70 (100배로 낸 값이 5천만 원 미만)'}}
+ let rate,cap=0,label;
+ if(kind==='house'){const r=tier(deal==='sale'?SALE:LEASE,base);rate=r[1];cap=r[2];label='주택 '+(deal==='sale'?'매매':'임대차');}
+ else if(kind==='offi'){rate=deal==='sale'?.005:.004;label='주거용 오피스텔'}
+ else {rate=.009;label='상가·토지 등 (협의 상한)'}
+ let fee=base*rate; const capped=cap&&fee>cap; if(capped)fee=cap;
+ fee=Math.floor(fee);
+ $('#big').innerHTML=won(fee)+'<small>상한 중개보수 (부가세 별도)</small>';
+ const rows=[];
+ if(deal==='monthly')rows.push(['거래금액 ('+how+')',kor(base)]); else rows.push(['거래금액',kor(base)]);
+ rows.push(['상한 요율 ('+label+')',(rate*100).toFixed(1)+'%']);
+ if(cap)rows.push(['한도액',won(cap)+(capped?' 적용':'')]);
+ rows.push(['부가세 10% 포함',won(Math.floor(fee*1.1))]);
+ $('#lines').innerHTML=lines(rows);
+ $('#rnote').textContent=kind==='etc'?'상가·토지는 0.9% 안에서 중개사와 협의해 정해요.':'실제 금액은 이 상한 안에서 협의해 정해요.';
+ $('#kindHint').textContent=kind==='offi'?'전용 85㎡ 이하, 부엌·화장실·목욕 시설을 갖춘 경우. 그 밖의 오피스텔은 상가 기준.':'';
+}
+seg($('#deal'),v=>{deal=v;calc()});seg($('#kind'),v=>{kind=v;calc()});
+document.querySelectorAll('input').forEach(el=>el.addEventListener('input',calc));
+calc();
+</script></body></html>
