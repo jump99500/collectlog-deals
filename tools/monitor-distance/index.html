@@ -7,7 +7,7 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="canonical" href="https://jump99500.github.io/collectlog-deals/tools/monitor-distance/">
 <meta property="og:url" content="https://jump99500.github.io/collectlog-deals/tools/monitor-distance/">
-<meta name="theme-color" content="#0b0d14">
+<meta name="theme-color" content="#0b0d14"><link rel="icon" type="image/png" href="/collectlog-deals/assets/longi/favicon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root{--bg:#0b0d14;--bg2:#121522;--card:#161a29;--line:#262b40;--fg:#f3f4fa;--muted:#9097b0;--accent:#8b7bff;--accent2:#ff5c8a;
@@ -69,6 +69,8 @@ footer a{color:var(--accent);font-weight:700}
 .gamecta{max-width:320px;margin:16px 0 0}.hist{grid-template-columns:1fr auto;padding:12px 14px}
 h3 a:hover{color:var(--accent)}a.brand{width:max-content}
 .hide{display:none!important}
+.longi{display:flex;flex-direction:column;align-items:center;gap:4px;margin:32px 0 0;color:var(--muted);font-size:.78rem}
+.longi img{width:96px;height:auto;filter:drop-shadow(0 4px 10px rgba(0,0,0,.18))}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .wrap{max-width:720px}.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);display:grid;gap:14px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.f{display:grid;gap:5px;min-width:0}.f label,.f .lb{font-size:.84rem;color:var(--muted);font-weight:600}.f input,.f select{font:inherit;font-size:16px;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;min-width:0}.f input:focus,.f select:focus{outline:2px solid var(--accent);outline-offset:1px}.f small{color:var(--muted);font-size:.8rem}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.result{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}.big{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.big small{display:block;font-size:.85rem;font-weight:600;color:var(--muted);letter-spacing:0}.lines{display:grid;gap:4px;font-size:.92rem}.lines div{display:flex;justify-content:space-between;gap:12px}.lines span:last-child{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 11px;font-weight:800;font-size:.85rem}.badge.ok{background:rgba(34,197,94,.16);color:#22c55e}.badge.no{background:rgba(255,59,92,.16);color:var(--pct)}.note{color:var(--muted);font-size:.86rem;margin:0}.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}.steps a{color:var(--accent);font-weight:700}table.t{width:100%;border-collapse:collapse;font-size:.9rem}.t th,.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}.t td:last-child,.t th:last-child{text-align:right}.tscroll{overflow-x:auto}[hidden]{display:none!important}.bar{height:10px;border-radius:999px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}.bar.over i{background:var(--pct)}#b-rows tr{cursor:pointer}#b-rows td small{display:block;color:var(--muted)}.chk{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--muted);font-weight:600}.chk input{width:18px;height:18px;accent-color:var(--accent)}.chk a{color:var(--accent)}.filebtn{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}</style><script data-goatcounter="https://collectlog.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><div class="wrap">
 <a class="brand" href="../../index.html"><i></i>collectlog · 데스크 도구</a>
@@ -113,6 +115,7 @@ h3 a:hover{color:var(--accent)}a.brand{width:max-content}
 <li><b>눈까지 거리</b>는 책상 깊이 − 화면 앞면 위치 + 책상 앞 끝에서 눈까지로 추정해요. 커브 모니터는 가장자리가 가운데보다 앞으로 나와서 그만큼 책상 깊이를 더 써요.</li>
 </ol>
 <footer><span>참고용 계산이에요. 실제 금액은 상황에 따라 달라질 수 있어요.</span><span><a href="../../index.html">게임 할인 모음</a> · <a href="https://blog.naver.com/collectlog">collectlog 블로그</a></span></footer>
+<div class="longi"><img src="/collectlog-deals/assets/longi/longi-yawn.webp" alt="마스코트 롱이" width="96" height="96" loading="lazy"><span>롱이가 지켜보는 중</span></div>
 </div><script>
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
