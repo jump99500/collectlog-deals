@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>덕질 지출 가계부 (피규어·굿즈·가챠 지출 관리, 무료)</title><meta name="description" content="피규어·굿즈·가챠·쿠지에 쓴 돈만 따로 적는 무료 가계부. 달 예산, 남은 금액, 종류별·작품별 지출, CSV 내보내기. 기록은 내 기기에만 저장돼요.">
+<meta property="og:title" content="덕질 지출 가계부 (피규어·굿즈·가챠 지출 관리, 무료)">
+<meta property="og:description" content="피규어·굿즈·가챠·쿠지에 쓴 돈만 따로 적는 무료 가계부. 달 예산, 남은 금액, 종류별·작품별 지출, CSV 내보내기. 기록은 내 기기에만 저장돼요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://jump99500.github.io/collectlog-deals/tools/goods-budget/">
+<meta property="og:url" content="https://jump99500.github.io/collectlog-deals/tools/goods-budget/">
+<meta name="theme-color" content="#0b0d14">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#0b0d14;--bg2:#121522;--card:#161a29;--line:#262b40;--fg:#f3f4fa;--muted:#9097b0;--accent:#8b7bff;--accent2:#ff5c8a;
+--ps:#2f6bff;--ns:#e60012;--pct:#ff3b5c;--shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5fb;--bg2:#ffffff;--card:#ffffff;--line:#e3e5ef;--fg:#131522;--muted:#5d6380;--shadow:0 8px 24px rgba(20,24,60,.08)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55;
+background-image:radial-gradient(1200px 500px at 10% -10%,rgba(139,123,255,.18),transparent 60%),radial-gradient(900px 400px at 100% 0,rgba(255,92,138,.12),transparent 60%);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 72px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.08em;font-size:.78rem;color:var(--muted);text-transform:uppercase}
+.brand i{width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-block}
+h1{font-size:clamp(1.6rem,5.2vw,2.5rem);line-height:1.15;margin:12px 0 8px;letter-spacing:-.02em;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin:0 0 18px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.88rem}
+.stat b{font-weight:800}.stat.hot b{color:var(--pct)}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:10px 0;margin-bottom:14px;background:linear-gradient(var(--bg) 70%,transparent)}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+h2{font-size:1.15rem;margin:34px 0 12px;font-weight:800;display:flex;align-items:center;gap:8px}
+h2 small{font-weight:500;color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.cover{position:relative;display:block;aspect-ratio:1/1;background:var(--bg2);overflow:hidden}
+.cover .img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.card:hover .cover .img{transform:scale(1.04)}
+.nocover{display:grid;place-items:center;text-align:center;padding:14px;font-weight:800;color:var(--muted);background:repeating-linear-gradient(45deg,var(--bg2),var(--bg2) 10px,var(--card) 10px,var(--card) 20px)}
+.cover .nocover{display:grid;width:100%;height:100%;font-size:1.15rem;padding:56px 18px;color:var(--fg)}
+.badge-pct{position:absolute;left:12px;top:12px;background:var(--pct);color:#fff;font-weight:900;font-size:1.05rem;padding:4px 10px;border-radius:10px;box-shadow:0 4px 14px rgba(255,59,92,.45)}
+.badge-store{position:absolute;right:12px;top:12px;color:#fff;font-weight:800;font-size:.75rem;padding:4px 9px;border-radius:999px;background:var(--ps)}
+.badge-store.ns{background:var(--ns)}
+.rank{position:absolute;left:12px;bottom:8px;font-weight:900;font-size:2.4rem;line-height:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:.9}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+h3{margin:0;font-size:1.02rem;line-height:1.35;font-weight:800}
+.price{display:flex;align-items:baseline;gap:8px}.price b{font-size:1.45rem;font-weight:900;letter-spacing:-.02em}.price small{font-size:.9rem;margin-left:1px}
+.price s{color:var(--muted);font-size:.88rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(139,123,255,.15);color:var(--accent)}
+.star{font-size:.8rem;color:#f5b400;font-weight:700}.star em{font-style:normal;color:var(--muted);font-weight:500}
+.review{margin:2px 0 0;font-size:.9rem;padding:9px 11px;border-radius:12px;background:var(--bg2);border-left:3px solid var(--accent2)}
+.why{margin:0;font-size:.82rem;color:var(--muted)}
+.pkgrow{grid-template-columns:1fr auto;padding:12px 14px}
+.pkg{margin-top:8px;font-size:.82rem;font-weight:700;text-align:center;color:var(--accent);text-decoration:underline}
+.cta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.9rem;padding:11px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.row{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px 8px 8px}
+.row:hover{border-color:var(--accent)}
+.thumb{width:52px;height:52px;border-radius:10px;object-fit:cover;display:block}.row .nocover{width:52px;height:52px;border-radius:10px;font-size:0}
+.rname{font-weight:700;font-size:.9rem;line-height:1.3;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tag{font-style:normal;font-size:.7rem;font-weight:800;color:#fff;background:var(--ps);border-radius:999px;padding:1px 7px;width:max-content}.tag.ns{background:var(--ns)}
+.rprice{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px;white-space:nowrap}.rprice b{font-weight:900}.rprice i{font-style:normal;color:var(--pct);font-weight:800;font-size:.85rem}
+.archive{display:flex;flex-wrap:wrap;gap:8px}.archive a{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--accent);font-weight:700}
+.gamecover{width:min(280px,100%);border-radius:18px;display:block;margin:0 0 14px}
+.gamecta{max-width:320px;margin:16px 0 0}.hist{grid-template-columns:1fr auto;padding:12px 14px}
+h3 a:hover{color:var(--accent)}a.brand{width:max-content}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.wrap{max-width:720px}.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);display:grid;gap:14px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.f{display:grid;gap:5px;min-width:0}.f label,.f .lb{font-size:.84rem;color:var(--muted);font-weight:600}.f input,.f select{font:inherit;font-size:16px;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;min-width:0}.f input:focus,.f select:focus{outline:2px solid var(--accent);outline-offset:1px}.f small{color:var(--muted);font-size:.8rem}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.result{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}.big{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.big small{display:block;font-size:.85rem;font-weight:600;color:var(--muted);letter-spacing:0}.lines{display:grid;gap:4px;font-size:.92rem}.lines div{display:flex;justify-content:space-between;gap:12px}.lines span:last-child{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 11px;font-weight:800;font-size:.85rem}.badge.ok{background:rgba(34,197,94,.16);color:#22c55e}.badge.no{background:rgba(255,59,92,.16);color:var(--pct)}.note{color:var(--muted);font-size:.86rem;margin:0}.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}.steps a{color:var(--accent);font-weight:700}table.t{width:100%;border-collapse:collapse;font-size:.9rem}.t th,.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}.t td:last-child,.t th:last-child{text-align:right}.tscroll{overflow-x:auto}[hidden]{display:none!important}.bar{height:10px;border-radius:999px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}.bar.over i{background:var(--pct)}#b-rows tr{cursor:pointer}#b-rows td small{display:block;color:var(--muted)}.filebtn{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}</style><script data-goatcounter="https://collectlog.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><div class="wrap">
+<a class="brand" href="../../index.html"><i></i>collectlog · 덕질 도구</a>
+<h1>덕질 지출 가계부, <span>이번 달 얼마 썼지</span></h1>
+<p class="lead">피규어·굿즈·가챠·쿠지에 쓴 돈만 따로 적는 가계부예요. 달 예산을 정해 두면 남은 금액, 종류별·작품별로 어디에 많이 썼는지 바로 보여요.</p>
+<section class="calc">
+<div class="grid2">
+ <div class="f"><label for="b-month">달</label><input id="b-month" type="month"></div>
+ <div class="f"><label for="b-limit">이번 달 덕질 예산 (원)</label><input id="b-limit" type="number" inputmode="numeric" min="0" placeholder="예: 150000"><small>달마다 따로 저장돼요.</small></div>
+</div>
+<div class="result" aria-live="polite">
+ <div class="big" id="b-big"></div>
+ <div class="bar" aria-hidden="true"><i id="b-bar"></i></div>
+ <div class="lines" id="b-lines"></div>
+</div>
+</section>
+<h2 id="b-formtitle">지출 적기</h2>
+<section class="calc">
+<div class="grid2">
+ <div class="f"><label for="b-name">산 것</label><input id="b-name" placeholder="예: 치이카와 흔들 인형"></div>
+ <div class="f"><label for="b-work">작품·브랜드</label><input id="b-work" list="b-works" placeholder="예: 치이카와"><datalist id="b-works"></datalist></div>
+ <div class="f"><label for="b-kind">종류</label><select id="b-kind"></select></div>
+ <div class="f"><label for="b-where">어디서</label><select id="b-where"></select></div>
+ <div class="f"><label for="b-price">물건값 (원)</label><input id="b-price" type="number" inputmode="numeric" min="0"></div>
+ <div class="f"><label for="b-extra">배송비·관세·수수료 (원)</label><input id="b-extra" type="number" inputmode="numeric" min="0" placeholder="0"><small>직구 금액은 <a href="../japan-import-calculator/">일본 직구 계산기</a>로.</small></div>
+ <div class="f"><label for="b-date">날짜</label><input id="b-date" type="date"></div>
+ <div class="f"><label for="b-memo">메모</label><input id="b-memo" placeholder="예: 쿠지 5장 중 B상"></div>
+</div>
+<div class="seg"><button type="button" id="b-save" aria-pressed="true">적기</button><button type="button" id="b-cancel" hidden>수정 취소</button></div>
+</section>
+<h2>종류별 · 작품별</h2>
+<div class="grid2"><div class="result"><b>종류별</b><div class="lines" id="b-bykind"></div></div><div class="result"><b>작품별</b><div class="lines" id="b-bywork"></div></div></div>
+<h2>이번 달 기록 <small id="b-count"></small></h2>
+<div class="tscroll"><table class="t"><thead><tr><th>날짜</th><th>산 것</th><th>종류</th><th>금액</th></tr></thead><tbody id="b-rows"></tbody></table></div>
+<p class="note">줄을 누르면 고치거나 지울 수 있어요.</p>
+<h2>백업</h2>
+<div class="seg"><button type="button" id="b-export">CSV로 내보내기</button><label class="filebtn">CSV 불러오기<input type="file" id="b-import" accept=".csv,text/csv" hidden></label></div>
+<p class="note" id="b-msg">기록은 이 기기의 브라우저에만 저장돼요 (서버로 보내지 않아요). 브라우저 기록을 지우거나 기기를 바꾸기 전에 CSV로 내보내 두세요. 엑셀에서도 열려요.</p>
+<h2>덕질 지출 줄이는 팁</h2>
+<ol class="steps">
+<li><b>달 예산을 먼저 정해요</b>: 쓰고 나서 세면 늘 넘어요. 남은 금액이 보이면 '하나만 더'가 줄어요.</li>
+<li><b>가챠·쿠지는 따로 봐요</b>: 한 번은 싸 보여도 모으면 커요. 돌리기 전에 <a href="../gacha-kuji-calculator/">가챠·쿠지 확률 계산기</a>로 평균 비용을 보세요.</li>
+<li><b>직구는 배송비·관세까지 적어요</b>: 물건값만 적으면 실제보다 적게 보여요.</li>
+<li>모은 것 목록은 <a href="../collection-sheet/">수집 관리 시트</a>로 따로 관리하면 같은 걸 두 번 사는 일이 줄어요.</li>
+</ol>
+<footer><span>참고용 계산이에요. 실제 금액은 상황에 따라 달라질 수 있어요.</span><span><a href="../../index.html">게임 할인 모음</a> · <a href="https://blog.naver.com/collectlog">collectlog 블로그</a></span></footer>
+</div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;document.querySelectorAll('[data-store]').forEach(el=>el.classList.toggle('hide',f!=='all'&&el.dataset.store!==f));}));
+</script><script>
+const $=s=>document.querySelector(s);
+const num=id=>{const v=parseFloat(String($(id).value).replace(/,/g,''));return isFinite(v)?v:0};
+const won=n=>Math.round(n).toLocaleString('ko-KR')+'원';
+function kor(n){n=Math.round(n);if(n<10000)return n.toLocaleString('ko-KR')+'원';const eok=Math.floor(n/1e8),man=Math.floor(n%1e8/1e4),rest=n%1e4;
+ return (eok?eok.toLocaleString('ko-KR')+'억 ':'')+(man?man.toLocaleString('ko-KR')+'만 ':'')+(rest?rest.toLocaleString('ko-KR'):'')+'원'}
+function seg(el,cb){el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cb(b.dataset.v)})}
+function lines(rows){return rows.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('')}
+
+const KEY='collectlog-goods-budget-v1';
+const KINDS=['피규어·인형','키링·잡화','가챠','쿠지','프라모델·레고','TCG·카드','앨범·포카','진열 용품','기타'];
+const WHERE=['오프라인 매장','온라인 쇼핑몰','일본 직구','중고 거래','팝업스토어','기타'];
+let st={items:[],limits:{}}, editing=null;
+try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&Array.isArray(v.items))st={items:v.items,limits:v.limits||{}}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){$('#b-msg').textContent='이 브라우저는 저장을 막고 있어요. CSV로 내보내 두세요.'}}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
+const fill=(sel,arr)=>{$(sel).innerHTML=arr.map(x=>`<option>${x}</option>`).join('')};
+fill('#b-kind',KINDS);fill('#b-where',WHERE);
+$('#b-month').value=today().slice(0,7);$('#b-date').value=today();
+const total=it=>(+it.price||0)+(+it.extra||0);
+function group(items,key){const m={};items.forEach(it=>{const k=it[key]||'(안 적음)';m[k]=(m[k]||0)+total(it)});return Object.entries(m).sort((a,b)=>b[1]-a[1])}
+function render(){
+ const mon=$('#b-month').value, items=st.items.filter(it=>(it.date||'').startsWith(mon)).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.at-a.at);
+ const sum=items.reduce((s,it)=>s+total(it),0), limit=+st.limits[mon]||0;
+ $('#b-limit').value=limit||'';
+ $('#b-big').innerHTML=won(sum)+`<small>${mon.replace('-','년 ')}월 덕질에 쓴 돈</small>`;
+ const bar=$('#b-bar').parentNode; bar.classList.toggle('over',limit&&sum>limit); $('#b-bar').style.width=(limit?Math.min(100,sum/limit*100):0)+'%';
+ const extra=items.reduce((s,it)=>s+(+it.extra||0),0), gk=items.filter(it=>it.kind==='가챠'||it.kind==='쿠지').reduce((s,it)=>s+total(it),0);
+ const rows=[];
+ if(limit)rows.push([sum>limit?'예산 초과':'남은 예산',won(Math.abs(limit-sum))]);
+ rows.push(['산 것',items.length+'건'],['그중 배송비·관세·수수료',won(extra)],['그중 가챠·쿠지',won(gk)]);
+ const ym=mon.split('-').map(Number), prev=new Date(ym[0],ym[1]-2,1), pm=prev.getFullYear()+'-'+String(prev.getMonth()+1).padStart(2,'0');
+ const psum=st.items.filter(it=>(it.date||'').startsWith(pm)).reduce((s,it)=>s+total(it),0);
+ if(psum)rows.push(['지난달보다',(sum>=psum?'+':'−')+won(Math.abs(sum-psum))]);
+ $('#b-lines').innerHTML=lines(rows);
+ const g=(k,el)=>{const r=group(items,k);$(el).innerHTML=r.length?lines(r.slice(0,8).map(([n,v])=>[esc(n),won(v)+' · '+Math.round(v/sum*100)+'%'])):'<span class="note">아직 없어요</span>'};
+ g('kind','#b-bykind');g('work','#b-bywork');
+ $('#b-count').textContent=items.length?items.length+'건':'';
+ $('#b-rows').innerHTML=items.map(it=>`<tr data-at="${it.at}"><td>${esc((it.date||'').slice(5).replace('-','/'))}</td><td>${esc(it.name)}<small>${esc([it.work,it.where,it.memo].filter(Boolean).join(' · '))}</small></td><td>${esc(it.kind)}</td><td>${won(total(it))}</td></tr>`).join('')||'<tr><td colspan="4" class="note">이 달에 적은 게 없어요</td></tr>';
+ $('#b-works').innerHTML=[...new Set(st.items.map(it=>it.work).filter(Boolean))].map(w=>`<option value="${esc(w)}">`).join('');
+}
+function resetForm(){editing=null;['#b-name','#b-price','#b-extra','#b-memo'].forEach(s=>$(s).value='');$('#b-save').textContent='적기';$('#b-cancel').hidden=true;$('#b-formtitle').textContent='지출 적기'}
+$('#b-save').addEventListener('click',()=>{
+ const it={name:$('#b-name').value.trim(),work:$('#b-work').value.trim(),kind:$('#b-kind').value,where:$('#b-where').value,
+  price:num('#b-price'),extra:num('#b-extra'),date:$('#b-date').value||today(),memo:$('#b-memo').value.trim()};
+ if(!it.name||!(it.price+it.extra)){$('#b-name').focus();return}
+ if(editing){Object.assign(st.items.find(x=>x.at===editing),it)}else{it.at=Date.now();st.items.push(it)}
+ save();$('#b-month').value=it.date.slice(0,7);resetForm();render();
+});
+$('#b-cancel').addEventListener('click',()=>{resetForm()});
+$('#b-rows').addEventListener('click',e=>{
+ const tr=e.target.closest('tr[data-at]');if(!tr)return;const it=st.items.find(x=>x.at===+tr.dataset.at);if(!it)return;
+ if(editing===it.at){if(confirm('이 기록을 지울까요?')){st.items=st.items.filter(x=>x!==it);save();resetForm();render()}return}
+ editing=it.at;$('#b-name').value=it.name;$('#b-work').value=it.work||'';$('#b-kind').value=it.kind;$('#b-where').value=it.where;
+ $('#b-price').value=it.price||'';$('#b-extra').value=it.extra||'';$('#b-date').value=it.date;$('#b-memo').value=it.memo||'';
+ $('#b-save').textContent='고치기';$('#b-cancel').hidden=false;$('#b-formtitle').textContent='기록 고치기 (같은 줄을 한 번 더 누르면 지우기)';
+ $('#b-formtitle').scrollIntoView({behavior:'smooth'});
+});
+$('#b-month').addEventListener('input',render);
+$('#b-limit').addEventListener('input',()=>{st.limits[$('#b-month').value]=num('#b-limit');save();render()});
+const COLS=['date','name','work','kind','where','price','extra','memo'], HEAD=['날짜','산 것','작품','종류','어디서','물건값','배송비등','메모'];
+const q=v=>{v=String(v??'');return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+$('#b-export').addEventListener('click',()=>{
+ const csv='﻿'+[HEAD.join(','),...st.items.map(it=>COLS.map(c=>q(it[c])).join(','))].join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='덕질가계부-'+today()+'.csv';a.click();
+});
+function parseCsv(t){const rows=[];let row=[],f='',inq=false;for(let i=0;i<t.length;i++){const c=t[i];
+ if(inq){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else inq=false}else f+=c}
+ else if(c==='"')inq=true;else if(c===','){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}else f+=c}
+ if(f||row.length){row.push(f);rows.push(row)}return rows}
+$('#b-import').addEventListener('change',async e=>{
+ const file=e.target.files[0];if(!file)return;const rows=parseCsv((await file.text()).replace(/^﻿/,''));
+ const seen=new Set(st.items.map(it=>COLS.map(c=>it[c]).join('|')));let n=0,base=Date.now();
+ rows.slice(1).forEach(r=>{if(r.length<6)return;const it={};COLS.forEach((c,i)=>it[c]=r[i]||'');it.price=+it.price||0;it.extra=+it.extra||0;
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(it.date)||!it.name)return;const k=COLS.map(c=>it[c]).join('|');if(seen.has(k))return;seen.add(k);it.at=base+n++;st.items.push(it)});
+ save();render();$('#b-msg').textContent=`CSV에서 ${n}건을 불러왔어요 (이미 있는 건 건너뜀).`;e.target.value='';
+});
+render();
+</script></body></html>
