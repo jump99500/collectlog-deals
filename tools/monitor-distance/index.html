@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모니터 거리 계산기 (모니터암 필요한지, 책상 깊이별 최대 크기)</title><meta name="description" content="모니터 인치·비율·해상도·커브와 책상 깊이로 권장 시청 거리, 지금 눈까지 거리, 모니터암이 필요한지, 책상에 맞는 최대 모니터 크기, 듀얼 모니터 책상 폭, 모니터 높이를 계산해요.">
+<meta property="og:title" content="모니터 거리 계산기 (모니터암 필요한지, 책상 깊이별 최대 크기)">
+<meta property="og:description" content="모니터 인치·비율·해상도·커브와 책상 깊이로 권장 시청 거리, 지금 눈까지 거리, 모니터암이 필요한지, 책상에 맞는 최대 모니터 크기, 듀얼 모니터 책상 폭, 모니터 높이를 계산해요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://jump99500.github.io/collectlog-deals/tools/monitor-distance/">
+<meta property="og:url" content="https://jump99500.github.io/collectlog-deals/tools/monitor-distance/">
+<meta name="theme-color" content="#0b0d14">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#0b0d14;--bg2:#121522;--card:#161a29;--line:#262b40;--fg:#f3f4fa;--muted:#9097b0;--accent:#8b7bff;--accent2:#ff5c8a;
+--ps:#2f6bff;--ns:#e60012;--pct:#ff3b5c;--shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5fb;--bg2:#ffffff;--card:#ffffff;--line:#e3e5ef;--fg:#131522;--muted:#5d6380;--shadow:0 8px 24px rgba(20,24,60,.08)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55;
+background-image:radial-gradient(1200px 500px at 10% -10%,rgba(139,123,255,.18),transparent 60%),radial-gradient(900px 400px at 100% 0,rgba(255,92,138,.12),transparent 60%);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 72px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.08em;font-size:.78rem;color:var(--muted);text-transform:uppercase}
+.brand i{width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-block}
+h1{font-size:clamp(1.6rem,5.2vw,2.5rem);line-height:1.15;margin:12px 0 8px;letter-spacing:-.02em;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin:0 0 18px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.88rem}
+.stat b{font-weight:800}.stat.hot b{color:var(--pct)}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:10px 0;margin-bottom:14px;background:linear-gradient(var(--bg) 70%,transparent)}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+h2{font-size:1.15rem;margin:34px 0 12px;font-weight:800;display:flex;align-items:center;gap:8px}
+h2 small{font-weight:500;color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.cover{position:relative;display:block;aspect-ratio:1/1;background:var(--bg2);overflow:hidden}
+.cover .img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.card:hover .cover .img{transform:scale(1.04)}
+.nocover{display:grid;place-items:center;text-align:center;padding:14px;font-weight:800;color:var(--muted);background:repeating-linear-gradient(45deg,var(--bg2),var(--bg2) 10px,var(--card) 10px,var(--card) 20px)}
+.cover .nocover{display:grid;width:100%;height:100%;font-size:1.15rem;padding:56px 18px;color:var(--fg)}
+.badge-pct{position:absolute;left:12px;top:12px;background:var(--pct);color:#fff;font-weight:900;font-size:1.05rem;padding:4px 10px;border-radius:10px;box-shadow:0 4px 14px rgba(255,59,92,.45)}
+.badge-store{position:absolute;right:12px;top:12px;color:#fff;font-weight:800;font-size:.75rem;padding:4px 9px;border-radius:999px;background:var(--ps)}
+.badge-store.ns{background:var(--ns)}
+.rank{position:absolute;left:12px;bottom:8px;font-weight:900;font-size:2.4rem;line-height:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:.9}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+h3{margin:0;font-size:1.02rem;line-height:1.35;font-weight:800}
+.price{display:flex;align-items:baseline;gap:8px}.price b{font-size:1.45rem;font-weight:900;letter-spacing:-.02em}.price small{font-size:.9rem;margin-left:1px}
+.price s{color:var(--muted);font-size:.88rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(139,123,255,.15);color:var(--accent)}
+.star{font-size:.8rem;color:#f5b400;font-weight:700}.star em{font-style:normal;color:var(--muted);font-weight:500}
+.review{margin:2px 0 0;font-size:.9rem;padding:9px 11px;border-radius:12px;background:var(--bg2);border-left:3px solid var(--accent2)}
+.why{margin:0;font-size:.82rem;color:var(--muted)}
+.pkgrow{grid-template-columns:1fr auto;padding:12px 14px}
+.pkg{margin-top:8px;font-size:.82rem;font-weight:700;text-align:center;color:var(--accent);text-decoration:underline}
+.cta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.9rem;padding:11px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.row{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px 8px 8px}
+.row:hover{border-color:var(--accent)}
+.thumb{width:52px;height:52px;border-radius:10px;object-fit:cover;display:block}.row .nocover{width:52px;height:52px;border-radius:10px;font-size:0}
+.rname{font-weight:700;font-size:.9rem;line-height:1.3;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tag{font-style:normal;font-size:.7rem;font-weight:800;color:#fff;background:var(--ps);border-radius:999px;padding:1px 7px;width:max-content}.tag.ns{background:var(--ns)}
+.rprice{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px;white-space:nowrap}.rprice b{font-weight:900}.rprice i{font-style:normal;color:var(--pct);font-weight:800;font-size:.85rem}
+.rnote{font-weight:600;font-size:.76rem;color:var(--accent)}
+.archive{display:flex;flex-wrap:wrap;gap:8px}.archive a{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--accent);font-weight:700}
+.gamecover{width:min(280px,100%);border-radius:18px;display:block;margin:0 0 14px}
+.gamecta{max-width:320px;margin:16px 0 0}.hist{grid-template-columns:1fr auto;padding:12px 14px}
+h3 a:hover{color:var(--accent)}a.brand{width:max-content}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.wrap{max-width:720px}.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);display:grid;gap:14px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.f{display:grid;gap:5px;min-width:0}.f label,.f .lb{font-size:.84rem;color:var(--muted);font-weight:600}.f input,.f select{font:inherit;font-size:16px;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;min-width:0}.f input:focus,.f select:focus{outline:2px solid var(--accent);outline-offset:1px}.f small{color:var(--muted);font-size:.8rem}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.result{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}.big{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.big small{display:block;font-size:.85rem;font-weight:600;color:var(--muted);letter-spacing:0}.lines{display:grid;gap:4px;font-size:.92rem}.lines div{display:flex;justify-content:space-between;gap:12px}.lines span:last-child{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 11px;font-weight:800;font-size:.85rem}.badge.ok{background:rgba(34,197,94,.16);color:#22c55e}.badge.no{background:rgba(255,59,92,.16);color:var(--pct)}.note{color:var(--muted);font-size:.86rem;margin:0}.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}.steps a{color:var(--accent);font-weight:700}table.t{width:100%;border-collapse:collapse;font-size:.9rem}.t th,.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}.t td:last-child,.t th:last-child{text-align:right}.tscroll{overflow-x:auto}[hidden]{display:none!important}.bar{height:10px;border-radius:999px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}.bar.over i{background:var(--pct)}#b-rows tr{cursor:pointer}#b-rows td small{display:block;color:var(--muted)}.chk{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--muted);font-weight:600}.chk input{width:18px;height:18px;accent-color:var(--accent)}.chk a{color:var(--accent)}.filebtn{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}</style><script data-goatcounter="https://collectlog.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><div class="wrap">
+<a class="brand" href="../../index.html"><i></i>collectlog · 데스크 도구</a>
+<h1>모니터 거리 계산기, <span>모니터암 필요할까</span></h1>
+<p class="lead">모니터 크기와 책상 깊이를 넣으면 권장 시청 거리, 지금 책상에서 눈까지 거리, 모니터암이 필요한지, 이 책상에 맞는 최대 크기를 바로 계산해요.</p>
+<section class="calc">
+<div class="grid2">
+ <div class="f"><label for="diag">모니터 크기 (인치)</label><input id="diag" type="number" inputmode="decimal" value="27" min="10" max="65" step="0.1"></div>
+ <div class="f"><span class="lb">화면 비율</span><div class="seg" id="ratio" role="group" aria-label="화면 비율"><button type="button" data-v="16:9" aria-pressed="true">16:9</button><button type="button" data-v="21:9" aria-pressed="false">21:9</button><button type="button" data-v="32:9" aria-pressed="false">32:9</button></div></div>
+ <div class="f"><label for="res">해상도</label><select id="res"></select></div>
+ <div class="f"><label for="curve">커브</label><select id="curve"><option value="0">평면</option><option value="1800">1800R</option><option value="1500">1500R</option><option value="1000">1000R</option><option value="800">800R</option></select></div>
+ <div class="f"><span class="lb">용도</span><div class="seg" id="use" role="group" aria-label="용도"><button type="button" data-v="game" aria-pressed="true">게임</button><button type="button" data-v="work" aria-pressed="false">작업</button><button type="button" data-v="video" aria-pressed="false">영상</button></div></div>
+</div>
+<div class="grid2">
+ <div class="f"><label for="desk">책상 깊이 (cm)</label><input id="desk" type="number" inputmode="decimal" value="60" min="30" max="200"><small>앞 끝에서 벽 쪽 끝까지. 보통 60·70·80cm.</small></div>
+ <div class="f"><span class="lb">지금 받침</span><div class="seg" id="mount" role="group" aria-label="받침"><button type="button" data-v="stand" aria-pressed="true">기본 스탠드</button><button type="button" data-v="arm" aria-pressed="false">모니터암</button></div></div>
+ <div class="f"><label for="stand">스탠드일 때 화면 앞면 위치 (cm)</label><input id="stand" type="number" inputmode="decimal" value="22" min="0" max="80"><small>책상 뒤 끝에서 화면 앞면까지. 받침이 깊을수록 커져요 (보통 20~25cm, 자로 재면 정확해요).</small></div>
+ <div class="f"><label for="arm">모니터암일 때 (cm)</label><input id="arm" type="number" inputmode="decimal" value="8" min="0" max="80"><small>암은 화면을 벽 쪽 끝까지 밀 수 있어요. 화면 두께·케이블 자리만큼.</small></div>
+ <div class="f"><label for="off">책상 앞 끝에서 눈까지 (cm)</label><input id="off" type="number" inputmode="decimal" value="25" min="0" max="80"><small>바르게 앉았을 때 눈이 책상 끝보다 뒤에 있는 거리. 보통 20~30cm로 잡았어요.</small></div>
+</div>
+<div class="result" aria-live="polite">
+ <div class="big" id="r-big"></div>
+ <div id="r-badge"></div>
+ <p class="note" id="r-say"></p>
+ <div class="lines" id="r-lines"></div>
+</div>
+<div class="result">
+ <b>모니터 높이 · 듀얼</b>
+ <div class="lines" id="r-more"></div>
+ <p class="note" id="r-tip"></p>
+</div>
+</section>
+<h2>크기별 권장 거리 (16:9)</h2>
+<div class="tscroll"><table class="t"><thead><tr><th>크기</th><th>화면 가로</th><th>권장 거리</th><th>필요한 책상 깊이*</th></tr></thead><tbody id="r-table"></tbody></table></div>
+<p class="note">* 기본 스탠드 / 모니터암, 위 칸에 넣은 받침·앉은 위치 기준.</p>
+<h2>어떤 기준으로 계산하나요</h2>
+<ol class="steps">
+<li><b>권장 거리</b>: 화면 가로가 시야에서 <b>30~45°</b>를 차지하는 거리예요 (<a href="https://www.rtings.com/monitor/learn/monitor-size-guide" rel="noopener" target="_blank">RTINGS 모니터 크기 가이드</a>). 게임·영상은 몰입감 기준 <b>40°</b>(THX 권장 시야각, <a href="https://en.wikipedia.org/wiki/Optimum_HDTV_viewing_distance" rel="noopener" target="_blank">위키백과 정리</a>), 작업은 글자가 크게 보이는 범위 가까운 쪽(45°)을 추천값으로 보여 줘요.</li>
+<li><b>21:9·32:9</b>는 높이가 같은 16:9 화면 기준으로 계산해요. 높이가 같으면 양옆이 늘어난 만큼 주변 시야를 채울 뿐이라, 같은 거리에서 봐도 돼요.</li>
+<li><b>인체공학 범위</b>: 눈에서 화면까지 <b>50~100cm</b>, 화면 윗선은 눈높이이거나 조금 아래, 화면 가운데는 눈높이에서 15~20° 아래가 좋아요 (<a href="https://www.osha.gov/etools/computer-workstations/components/monitors" rel="noopener" target="_blank">미국 OSHA 컴퓨터 작업대 가이드</a>). 시야각 범위와 겹치는 부분만 권장으로 보여 줘요.</li>
+<li><b>픽셀이 안 보이는 거리</b>: 픽셀 하나가 시력 1.0 기준 1분각(1/60°)보다 작아 보이는 거리예요. 눈이 좋은 사람은 더 멀리서도 보일 수 있어서 참고로만 보세요.</li>
+<li><b>눈까지 거리</b>는 책상 깊이 − 화면 앞면 위치 + 책상 앞 끝에서 눈까지로 추정해요. 커브 모니터는 가장자리가 가운데보다 앞으로 나와서 그만큼 책상 깊이를 더 써요.</li>
+</ol>
+<footer><span>참고용 계산이에요. 실제 금액은 상황에 따라 달라질 수 있어요.</span><span><a href="../../index.html">게임 할인 모음</a> · <a href="https://blog.naver.com/collectlog">collectlog 블로그</a></span></footer>
+</div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;document.querySelectorAll('[data-store]').forEach(el=>el.classList.toggle('hide',f!=='all'&&el.dataset.store!==f));}));
+</script><script>
+const $=s=>document.querySelector(s);
+const num=id=>{const v=parseFloat(String($(id).value).replace(/,/g,''));return isFinite(v)?v:0};
+const won=n=>Math.round(n).toLocaleString('ko-KR')+'원';
+function kor(n){n=Math.round(n);if(n<10000)return n.toLocaleString('ko-KR')+'원';const eok=Math.floor(n/1e8),man=Math.floor(n%1e8/1e4),rest=n%1e4;
+ return (eok?eok.toLocaleString('ko-KR')+'억 ':'')+(man?man.toLocaleString('ko-KR')+'만 ':'')+(rest?rest.toLocaleString('ko-KR'):'')+'원'}
+function seg(el,cb){el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cb(b.dataset.v)})}
+function lines(rows){return rows.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('')}
+
+const M=(()=>{
+ const INCH=2.54,NEAR=45,FAR=30,BEST={game:40,video:40,work:45},EMIN=50,EMAX=100,DOWN=[15,20],BEZEL=1;
+ const rad=d=>d*Math.PI/180;
+ const screen=(d,pw,ph)=>{const r=pw/ph,h=d*INCH/Math.sqrt(1+r*r);return [h*r,h]};
+ const distFor=(w,deg)=>w/2/Math.tan(rad(deg)/2);
+ const refW=(w,h)=>Math.min(w,h*16/9);
+ function recommend(w,h,use){const ew=refW(w,h),near=distFor(ew,NEAR),far=distFor(ew,FAR);
+  let low=Math.max(near,EMIN),high=Math.min(far,EMAX);const ergo_ok=low<=high;if(!ergo_ok){low=near;high=far}
+  const best=Math.min(Math.max(distFor(ew,BEST[use]),low),high);return {near,far,low,high,best,ergo_ok}}
+ const pixelDist=(w,pw)=>(w/pw)/Math.tan(rad(1/60));
+ const eye=(desk,occ,off)=>desk-occ+off;
+ function maxDiag(e,pw,ph){if(e<EMIN)return 0;const r=pw/ph,ew=2*e*Math.tan(rad(NEAR)/2),h=r>=16/9?ew*9/16:ew/r;return h*Math.sqrt(1+r*r)/INCH}
+ function curve(w,R){if(!R)return [w,0];const r=R/10,t=w/(2*r);return [2*r*Math.sin(t),r*(1-Math.cos(t))]}
+ const dual=c=>2*(c+2*BEZEL);
+ const topDrop=(d,h)=>DOWN.map(a=>Math.max(0,d*Math.tan(rad(a))-h/2));
+ function verdict(now,other,mount,rec){if(now<rec.low)return mount==='stand'&&other>=rec.low?'arm':'small';if(now>rec.high)return 'far';return 'ok'}
+ return {screen,distFor,refW,recommend,pixelDist,eye,maxDiag,curve,dual,topDrop,verdict};
+})();
+
+const KEY='collectlog-monitor-distance';
+const RES={'16:9':[[1920,1080,'FHD'],[2560,1440,'QHD'],[3840,2160,'4K UHD']],'21:9':[[2560,1080,'WFHD'],[3440,1440,'WQHD'],[5120,2160,'5K2K']],'32:9':[[3840,1080,'DFHD'],[5120,1440,'DQHD'],[7680,2160,'DUHD']]};
+const st={ratio:'16:9',use:'game',mount:'stand'};
+const ids=['diag','res','curve','desk','stand','arm','off'];
+const cm=n=>Math.round(n)+'cm', cm1=n=>n.toFixed(1)+'cm';
+function fillRes(sel){$('#res').innerHTML=RES[st.ratio].map(([w,h,n])=>`<option value="${w}x${h}">${n} ${w}×${h}</option>`).join('');
+ if(sel&&[...$('#res').options].some(o=>o.value===sel))$('#res').value=sel; else $('#res').selectedIndex=1}
+function setSeg(id,v){document.querySelectorAll('#'+id+' button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===v)))}
+function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(!v)return null;
+ ['ratio','use','mount'].forEach(k=>{if(v[k])st[k]=v[k]});return v}catch(e){return null}}
+function save(){try{const v={...st};ids.forEach(i=>v[i]=$('#'+i).value);localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
+const SAY={ok:'지금 자리 그대로 괜찮아요. 모니터암은 높이·각도를 맞추고 싶을 때만 있으면 돼요.',
+ arm:'기본 스탠드로는 화면이 너무 가까워요. 모니터암으로 화면을 벽 쪽으로 밀면 권장 범위에 들어와요.',
+ small:'모니터암을 써도 화면이 가까워요. 더 작은 화면이나 더 깊은 책상이 맞아요.',
+ far:'화면이 권장보다 멀어요. 모니터를 앞으로 당기거나 (암이면 쉽게 당겨요) 한 단계 큰 화면도 괜찮아요.'};
+function calc(){
+ const [pw,ph]=$('#res').value.split('x').map(Number), d=num('#diag');
+ const [w,h]=M.screen(d,pw,ph), rec=M.recommend(w,h,st.use), R=parseFloat($('#curve').value)||0, [chord,sag]=M.curve(w,R);
+ const desk=num('#desk'), off=num('#off'), occS=num('#stand')+sag, occA=num('#arm')+sag;
+ const fS=M.eye(desk,num('#stand'),off), fA=M.eye(desk,num('#arm'),off), mS=M.maxDiag(fS,pw,ph).toFixed(1), mA=M.maxDiag(fA,pw,ph).toFixed(1);
+ const eS=M.eye(desk,occS,off), eA=M.eye(desk,occA,off), now=st.mount==='stand'?eS:eA, other=st.mount==='stand'?eA:eS;
+ const v=M.verdict(now,other,st.mount,rec);
+ $('#r-big').innerHTML=`${cm(rec.low)} ~ ${cm(rec.high)}<small>권장 시청 거리 · 추천 ${cm(rec.best)}</small>`;
+ const badge={ok:['ok','지금 거리 괜찮아요'],arm:['no','모니터암 추천'],small:['no','화면이 커요'],far:['no','조금 멀어요']}[v];
+ $('#r-badge').innerHTML=`<span class="badge ${badge[0]}">${badge[1]} · 지금 눈까지 약 ${cm(now)}</span>`;
+ let say=SAY[v];
+ if(v==='arm')say+=` (약 ${cm(eA)}, ${cm(eA-eS)} 멀어져요)`;
+ if(v==='small'){const need=Math.ceil(rec.low-Math.max(eS,eA));say+=` 이 비율(평면)이면 이 책상에선 스탠드 ${mS}인치, 모니터암 ${mA}인치까지예요. 지금 크기를 쓰려면 모니터암을 달고도 책상이 ${need}cm 더 깊어야 해요.`}
+ if(!rec.ergo_ok)say+=' 이 크기는 인체공학 권장(50~100cm)보다 멀리서 봐야 하는 큰 화면이라, 책상보다는 거실 TV처럼 쓰는 걸 생각해 보세요.';
+ $('#r-say').textContent=say;
+ $('#r-lines').innerHTML=lines([
+  ['화면 가로 × 세로',cm1(w)+' × '+cm1(h)],
+  ...(R?[['책상 위 실제 폭 (커브)',cm1(chord)],['가장자리가 앞으로 나오는 깊이',cm1(sag)]]:[]),
+  ['기본 스탠드일 때 눈까지',cm(eS)],['모니터암일 때 눈까지',cm(eA)],
+  ['최대 크기 · 스탠드',mS+'인치'],['최대 크기 · 모니터암',mA+'인치'],
+  ['픽셀이 안 보이는 거리',cm(M.pixelDist(w,pw))+' 이상']]);
+ const [d1,d2]=M.topDrop(now,h);
+ $('#r-more').innerHTML=lines([['화면 윗선 위치','눈높이에서 '+(d2<0.5?'0':Math.round(d1)+'~'+Math.round(d2))+'cm 아래'],
+  ['듀얼 모니터 필요한 책상 폭','약 '+cm(M.dual(chord))+' 이상']]);
+ $('#r-tip').textContent=(d2<0.5?'화면이 높은 편이라 윗선을 눈높이에 맞추면 충분해요. ':`바르게 앉아 정면을 볼 때 눈높이보다 화면 윗선이 ${Math.round(d1)}~${Math.round(d2)}cm 아래면 화면 가운데가 눈높이에서 15~20° 아래에 와요. `)
+  +'기본 스탠드가 이 높이까지 안 내려가거나 안 올라가면 모니터암이나 받침대로 맞추세요. 듀얼 폭은 베젤을 1cm씩 더한 값이고, 스탠드 받침이 화면보다 넓으면 더 필요해요.'
+  +(R?` 커브 ${R}R은 눈에서 ${cm(R/10)} 떨어지면 화면 어디든 거리가 같아져요.`:'');
+ $('#r-table').innerHTML=[24,27,32,34,43].map(x=>{const [tw,th]=M.screen(x,16,9),r=M.recommend(tw,th,st.use);
+  const needS=r.low-off+num('#stand'), needA=r.low-off+num('#arm');
+  return `<tr><td>${x}인치</td><td>${cm(tw)}</td><td>${cm(r.low)}~${cm(r.high)}</td><td>${cm(needS)} / ${cm(needA)}</td></tr>`}).join('');
+ save();
+}
+const saved=load();
+setSeg('ratio',st.ratio);setSeg('use',st.use);setSeg('mount',st.mount);fillRes(saved&&saved.res);
+if(saved)ids.filter(i=>i!=='res').forEach(i=>{if(saved[i]!=null&&saved[i]!=='')$('#'+i).value=saved[i]});
+seg($('#ratio'),v=>{st.ratio=v;fillRes();calc()});seg($('#use'),v=>{st.use=v;calc()});seg($('#mount'),v=>{st.mount=v;calc()});
+document.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',calc));
+calc();
+</script></body></html>

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>피규어 진열장 크기 계산기 (몇 단·몇 칸·이케아 장식장 들어가는지)</title><meta name="description" content="가진 피규어 높이와 개수로 필요한 칸 높이, 한 칸에 몇 개, 몇 단이 필요한지 계산하고 이케아 블롤리덴·밀스보·루스타·디트올프 장식장에 들어가는지 비교해요. 넨도로이드·1/7·1/8·프라이즈 프리셋.">
+<meta property="og:title" content="피규어 진열장 크기 계산기 (몇 단·몇 칸·이케아 장식장 들어가는지)">
+<meta property="og:description" content="가진 피규어 높이와 개수로 필요한 칸 높이, 한 칸에 몇 개, 몇 단이 필요한지 계산하고 이케아 블롤리덴·밀스보·루스타·디트올프 장식장에 들어가는지 비교해요. 넨도로이드·1/7·1/8·프라이즈 프리셋.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://jump99500.github.io/collectlog-deals/tools/display-case-calculator/">
+<meta property="og:url" content="https://jump99500.github.io/collectlog-deals/tools/display-case-calculator/">
+<meta name="theme-color" content="#0b0d14">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#0b0d14;--bg2:#121522;--card:#161a29;--line:#262b40;--fg:#f3f4fa;--muted:#9097b0;--accent:#8b7bff;--accent2:#ff5c8a;
+--ps:#2f6bff;--ns:#e60012;--pct:#ff3b5c;--shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5fb;--bg2:#ffffff;--card:#ffffff;--line:#e3e5ef;--fg:#131522;--muted:#5d6380;--shadow:0 8px 24px rgba(20,24,60,.08)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.55;
+background-image:radial-gradient(1200px 500px at 10% -10%,rgba(139,123,255,.18),transparent 60%),radial-gradient(900px 400px at 100% 0,rgba(255,92,138,.12),transparent 60%);background-repeat:no-repeat}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 72px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.08em;font-size:.78rem;color:var(--muted);text-transform:uppercase}
+.brand i{width:10px;height:10px;border-radius:3px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:inline-block}
+h1{font-size:clamp(1.6rem,5.2vw,2.5rem);line-height:1.15;margin:12px 0 8px;letter-spacing:-.02em;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);margin:0 0 18px;max-width:640px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.88rem}
+.stat b{font-weight:800}.stat.hot b{color:var(--pct)}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:8px;padding:10px 0;margin-bottom:14px;background:linear-gradient(var(--bg) 70%,transparent)}
+.tabs button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+h2{font-size:1.15rem;margin:34px 0 12px;font-weight:800;display:flex;align-items:center;gap:8px}
+h2 small{font-weight:500;color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.cover{position:relative;display:block;aspect-ratio:1/1;background:var(--bg2);overflow:hidden}
+.cover .img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}.card:hover .cover .img{transform:scale(1.04)}
+.nocover{display:grid;place-items:center;text-align:center;padding:14px;font-weight:800;color:var(--muted);background:repeating-linear-gradient(45deg,var(--bg2),var(--bg2) 10px,var(--card) 10px,var(--card) 20px)}
+.cover .nocover{display:grid;width:100%;height:100%;font-size:1.15rem;padding:56px 18px;color:var(--fg)}
+.badge-pct{position:absolute;left:12px;top:12px;background:var(--pct);color:#fff;font-weight:900;font-size:1.05rem;padding:4px 10px;border-radius:10px;box-shadow:0 4px 14px rgba(255,59,92,.45)}
+.badge-store{position:absolute;right:12px;top:12px;color:#fff;font-weight:800;font-size:.75rem;padding:4px 9px;border-radius:999px;background:var(--ps)}
+.badge-store.ns{background:var(--ns)}
+.rank{position:absolute;left:12px;bottom:8px;font-weight:900;font-size:2.4rem;line-height:1;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:.9}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+h3{margin:0;font-size:1.02rem;line-height:1.35;font-weight:800}
+.price{display:flex;align-items:baseline;gap:8px}.price b{font-size:1.45rem;font-weight:900;letter-spacing:-.02em}.price small{font-size:.9rem;margin-left:1px}
+.price s{color:var(--muted);font-size:.88rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(139,123,255,.15);color:var(--accent)}
+.star{font-size:.8rem;color:#f5b400;font-weight:700}.star em{font-style:normal;color:var(--muted);font-weight:500}
+.review{margin:2px 0 0;font-size:.9rem;padding:9px 11px;border-radius:12px;background:var(--bg2);border-left:3px solid var(--accent2)}
+.why{margin:0;font-size:.82rem;color:var(--muted)}
+.pkgrow{grid-template-columns:1fr auto;padding:12px 14px}
+.pkg{margin-top:8px;font-size:.82rem;font-weight:700;text-align:center;color:var(--accent);text-decoration:underline}
+.cta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.9rem;padding:11px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.row{display:grid;grid-template-columns:52px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 12px 8px 8px}
+.row:hover{border-color:var(--accent)}
+.thumb{width:52px;height:52px;border-radius:10px;object-fit:cover;display:block}.row .nocover{width:52px;height:52px;border-radius:10px;font-size:0}
+.rname{font-weight:700;font-size:.9rem;line-height:1.3;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tag{font-style:normal;font-size:.7rem;font-weight:800;color:#fff;background:var(--ps);border-radius:999px;padding:1px 7px;width:max-content}.tag.ns{background:var(--ns)}
+.rprice{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px;white-space:nowrap}.rprice b{font-weight:900}.rprice i{font-style:normal;color:var(--pct);font-weight:800;font-size:.85rem}
+.rnote{font-weight:600;font-size:.76rem;color:var(--accent)}
+.archive{display:flex;flex-wrap:wrap;gap:8px}.archive a{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-direction:column;gap:6px}
+footer a{color:var(--accent);font-weight:700}
+.gamecover{width:min(280px,100%);border-radius:18px;display:block;margin:0 0 14px}
+.gamecta{max-width:320px;margin:16px 0 0}.hist{grid-template-columns:1fr auto;padding:12px 14px}
+h3 a:hover{color:var(--accent)}a.brand{width:max-content}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.wrap{max-width:720px}.calc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);display:grid;gap:14px}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.f{display:grid;gap:5px;min-width:0}.f label,.f .lb{font-size:.84rem;color:var(--muted);font-weight:600}.f input,.f select{font:inherit;font-size:16px;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:11px 12px;width:100%;min-width:0}.f input:focus,.f select:focus{outline:2px solid var(--accent);outline-offset:1px}.f small{color:var(--muted);font-size:.8rem}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}.result{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:8px}.big{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.big small{display:block;font-size:.85rem;font-weight:600;color:var(--muted);letter-spacing:0}.lines{display:grid;gap:4px;font-size:.92rem}.lines div{display:flex;justify-content:space-between;gap:12px}.lines span:last-child{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}.badge{display:inline-block;border-radius:999px;padding:3px 11px;font-weight:800;font-size:.85rem}.badge.ok{background:rgba(34,197,94,.16);color:#22c55e}.badge.no{background:rgba(255,59,92,.16);color:var(--pct)}.note{color:var(--muted);font-size:.86rem;margin:0}.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}.steps a{color:var(--accent);font-weight:700}table.t{width:100%;border-collapse:collapse;font-size:.9rem}.t th,.t td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}.t td:last-child,.t th:last-child{text-align:right}.tscroll{overflow-x:auto}[hidden]{display:none!important}.bar{height:10px;border-radius:999px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}.bar.over i{background:var(--pct)}#b-rows tr{cursor:pointer}#b-rows td small{display:block;color:var(--muted)}.chk{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--muted);font-weight:600}.chk input{width:18px;height:18px;accent-color:var(--accent)}.chk a{color:var(--accent)}.filebtn{font:inherit;font-weight:700;font-size:.9rem;border:1px solid var(--line);background:var(--bg2);color:var(--muted);border-radius:999px;padding:8px 14px;cursor:pointer}.figs{display:grid;gap:10px}.fig{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--bg2)}.fig .s2{grid-column:span 2}.fig .s4{grid-column:span 4}.fig .full{grid-column:1/-1}.fig .foot{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;align-items:start}.fig .x{flex:none;font:inherit;font-size:.82rem;border:0;background:none;color:var(--muted);cursor:pointer;text-decoration:underline}.fig .f input,.fig .f select{background:var(--card)}.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.grid4 input{font:inherit;font-size:16px;color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 8px;width:100%;min-width:0}.t td small{display:block;color:var(--muted);font-weight:400}.t td{vertical-align:top}.t a{color:var(--accent)}</style><script data-goatcounter="https://collectlog.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head><body><div class="wrap">
+<a class="brand" href="../../index.html"><i></i>collectlog · 덕질 도구</a>
+<h1>피규어 진열장, <span>몇 단·몇 칸이면 될까</span></h1>
+<p class="lead">가진 피규어 높이와 개수를 넣으면 칸 높이, 한 칸에 몇 개, 몇 단이 필요한지 계산하고 많이 쓰는 이케아 장식장에 들어가는지 바로 비교해요.</p>
+<section class="calc">
+<b>내 피규어</b>
+<div id="rows" class="figs"></div>
+<div class="seg"><button type="button" id="add" aria-pressed="false">+ 피규어 종류 추가</button></div>
+<p class="note">프리셋은 대략 크기예요. 가진 걸 자로 재서 높이·가로·깊이를 고치면 더 정확해요. 가로·깊이는 받침까지 포함해서 재세요.</p>
+</section>
+<h2>놓는 방법</h2>
+<section class="calc">
+<div class="grid2">
+ <div class="f"><label for="top">위 여유 (cm)</label><input id="top" type="number" inputmode="decimal" value="3" min="0" step="0.5"><small>머리 위로 손 넣어 꺼낼 공간. 2~3cm면 넉넉해요.</small></div>
+ <div class="f"><label for="gap">옆 간격 (cm)</label><input id="gap" type="number" inputmode="decimal" value="2" min="0" step="0.5"><small>피규어끼리 닿지 않게 띄우는 거리.</small></div>
+ <div class="f"><label for="riser">받침 여유 (cm)</label><input id="riser" type="number" inputmode="decimal" value="0" min="0" step="0.5"><small>아크릴 받침·계단 위에 올리면 그 높이만큼.</small></div>
+ <div class="f"><label for="width">놓을 자리 안쪽 가로폭 (cm)</label><input id="width" type="number" inputmode="decimal" value="70" min="10"><small>새로 살 진열장 안쪽 폭. 이 폭 기준으로 단 수를 계산해요.</small></div>
+</div>
+<div class="seg" id="opts" role="group" aria-label="옵션">
+ <button type="button" data-v="led" aria-pressed="false">칸마다 LED 바</button>
+ <button type="button" data-v="two" aria-pressed="false">앞뒤 두 줄 (계단 받침)</button>
+</div>
+<div class="result" aria-live="polite">
+ <div class="big" id="big"></div>
+ <div class="lines" id="lines"></div>
+ <p class="note" id="tiers"></p>
+</div>
+</section>
+<h2>이 장식장에 들어갈까</h2>
+<div class="tscroll"><table class="t"><thead><tr><th>장식장 (외형 가로×깊이×높이)</th><th>결과</th></tr></thead><tbody id="cases"></tbody></table></div>
+<p class="note">외형은 이케아 공식 페이지 치수예요 (2026-11-30 확인). 공식 페이지에 안쪽 치수가 없어서, 안쪽은 외형에서 가로 4 · 깊이 5 · 높이 14cm를 뺀 <b>추정값</b>으로 계산해요. 사기 전에 매장이나 상세 사진으로 안쪽을 꼭 재 보세요.</p>
+<div class="f" style="margin-top:14px"><span class="lb">내 진열장 안쪽 (가로 × 깊이 × 높이 cm, 선반 수)</span>
+<div class="grid4"><input id="own-w" type="number" inputmode="decimal" placeholder="가로" aria-label="안쪽 가로"><input id="own-d" type="number" inputmode="decimal" placeholder="깊이" aria-label="안쪽 깊이"><input id="own-h" type="number" inputmode="decimal" placeholder="높이" aria-label="안쪽 높이"><input id="own-s" type="number" inputmode="numeric" placeholder="선반 수" aria-label="선반 수"></div>
+<small>이미 가진 진열장을 재서 넣으면 표 맨 위에 같이 비교해요. 안쪽 치수라 추정 없이 그대로 계산해요.</small></div>
+<h2>이렇게 계산해요</h2>
+<ol class="steps">
+<li><b>칸 높이</b> = 그 칸에서 제일 큰 피규어 높이 + 받침 여유 + 위 여유 (+ LED 바 1.5cm). 큰 것끼리, 작은 것끼리 같은 칸에 모아서 칸 수를 줄여요.</li>
+<li><b>한 칸에 몇 개</b> = (안쪽 가로폭 + 옆 간격) ÷ (피규어 가로 + 옆 간격). 앞뒤 두 줄이면 깊이가 두 개 들어갈 때만 두 배로 쳐요. 뒷줄은 계단 받침으로 올려야 보여요.</li>
+<li><b>필요한 높이</b> = 칸 높이를 모두 더하고 선반 두께(칸마다 1cm)를 더한 값. 이게 장식장 안쪽 높이보다 작으면 들어가요.</li>
+<li>선반 높이를 못 바꾸는 장식장은 칸이 거의 같은 높이로 나뉘어 있어서, 제일 큰 피규어에 맞춰 칸 높이가 정해져요. 표에서 '고정 선반'이라고 적힌 건 그렇게 따로 확인해요.</li>
+<li>선반당 최대하중도 같이 보여 줘요. 피규어 하나는 보통 수백 g이라 넘는 일은 드물지만, 큰 스케일·석상(레진) 피규어는 무거워요.</li>
+</ol>
+<h2>진열장 고를 때</h2>
+<ol class="steps">
+<li><b>깊이</b>: 30cm 안팎이면 1/7 한 줄, 두 줄로 놓으려면 35cm 넘는 게 편해요.</li>
+<li><b>조명</b>: 유리 선반이면 맨 위 LED 하나로도 아래까지 빛이 내려가요. 칸마다 달면 그 두께만큼 칸이 낮아져요.</li>
+<li><b>먼지</b>: 유리문이 있어도 틈으로 먼지가 조금씩 들어가요. 문틈 몰딩이나 먼지 방지 테이프를 같이 쓰는 사람이 많아요.</li>
+<li>더 자세한 고르는 법은 <a href="https://blog.naver.com/collectlog">collectlog 블로그</a>의 진열장 글에 정리해 둘게요. 모은 목록은 <a href="../collection-sheet/">수집 관리 시트</a>로.</li>
+</ol>
+<footer><span>참고용 계산이에요. 실제 금액은 상황에 따라 달라질 수 있어요.</span><span>진열장 치수 2026-11-30 이케아 공식 페이지 기준 · <a href="../../index.html">게임 할인 모음</a> · <a href="https://blog.naver.com/collectlog">collectlog 블로그</a></span></footer>
+</div><script>
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const f=b.dataset.f;document.querySelectorAll('[data-store]').forEach(el=>el.classList.toggle('hide',f!=='all'&&el.dataset.store!==f));}));
+</script><script>
+const $=s=>document.querySelector(s);
+const num=id=>{const v=parseFloat(String($(id).value).replace(/,/g,''));return isFinite(v)?v:0};
+const won=n=>Math.round(n).toLocaleString('ko-KR')+'원';
+function kor(n){n=Math.round(n);if(n<10000)return n.toLocaleString('ko-KR')+'원';const eok=Math.floor(n/1e8),man=Math.floor(n%1e8/1e4),rest=n%1e4;
+ return (eok?eok.toLocaleString('ko-KR')+'억 ':'')+(man?man.toLocaleString('ko-KR')+'만 ':'')+(rest?rest.toLocaleString('ko-KR'):'')+'원'}
+function seg(el,cb){el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cb(b.dataset.v)})}
+function lines(rows){return rows.map(([a,b])=>`<div><span>${a}</span><span>${b}</span></div>`).join('')}
+const LED_T=1.5,SHELF_T=1;const MARGIN={"w": 4, "d": 5, "h": 14};const FIGS=[{"id": "nendo", "name": "넨도로이드", "h": 10, "w": 8, "d": 8, "note": "굿스마일 공식 '약 100mm'. 받침 포함 가로·깊이는 대략"}, {"id": "popup", "name": "팝업 퍼레이드", "h": 18, "w": 10, "d": 10, "note": "굿스마일 공식 '대부분 17~18cm' (14~15cm인 것도 있음)"}, {"id": "prize", "name": "프라이즈 피규어", "h": 20, "w": 12, "d": 11, "note": "제품마다 15~25cm로 차이가 커요. 박스 표기 높이로 고치세요"}, {"id": "s8", "name": "1/8 스케일", "h": 20, "w": 12, "d": 12, "note": "키 160cm 캐릭터 ÷ 8 = 20cm. 포즈·받침에 따라 달라요"}, {"id": "s7", "name": "1/7 스케일", "h": 23, "w": 14, "d": 14, "note": "키 160cm 캐릭터 ÷ 7 ≈ 23cm"}, {"id": "s6", "name": "1/6 스케일", "h": 27, "w": 16, "d": 16, "note": "키 160cm 캐릭터 ÷ 6 ≈ 27cm"}, {"id": "s4", "name": "1/4 스케일", "h": 40, "w": 22, "d": 22, "note": "키 160cm 캐릭터 ÷ 4 = 40cm"}, {"id": "custom", "name": "직접 입력", "h": 15, "w": 10, "d": 10, "note": ""}];const CASES=[{"id": "blaliden", "name": "이케아 BLÅLIDEN 블롤리덴", "w": 35, "d": 32, "h": 151, "load": 3, "shelves": 3, "adj": true, "src": "https://www.ikea.com/gb/en/p/-00501243", "memo": "선반 3개, 높이 조절 (공식 '3 movable shelves')"}, {"id": "milsbo", "name": "이케아 MILSBO 밀스보", "w": 73, "d": 42, "h": 175, "load": 5, "shelves": 3, "adj": true, "src": "https://www.ikea.com/eg/en/products/416/00396416.html", "memo": "선반 3개, 높이 조절, 조명 따로 달 수 있게 준비됨"}, {"id": "rudsta155", "name": "이케아 RUDSTA 루스타 (42×155)", "w": 42, "d": 37, "h": 155, "load": 5, "shelves": null, "adj": false, "src": "https://www.ikea.com/sg/en/p/rudsta-glass-door-cabinet-anthracite-80450131", "memo": "선반 수·조절 여부는 공식 페이지에 없음 (고정 선반)"}, {"id": "rudsta120", "name": "이케아 RUDSTA 루스타 (80×120)", "w": 80, "d": 37, "h": 120, "load": 9, "shelves": null, "adj": false, "src": "https://www.ikea.com/kr/ko/p/rudsta-glass-door-cabinet-anthracite-30450138/", "memo": "한국 이케아 199,000원 (11/30). 선반 수는 공식 페이지에 없음 (고정 선반)"}, {"id": "detolf", "name": "이케아 DETOLF 디트올프 (단종)", "w": 43, "d": 37, "h": 163, "load": 3.5, "shelves": null, "adj": false, "src": "https://www.ikea.com.tr/en/p80269122", "memo": "지금은 단종, 중고로 많이 사요. 선반 수는 공식 페이지에 없음"}];
+function tierH(f,o){return f.h+o.riser+o.top+(o.led?LED_T:0)}
+function perTier(f,o,box){const row=Math.floor((box.w+o.gap)/(f.w+o.gap));const rows=o.two&&box.d>=2*f.d+o.gap?2:1;return Math.max(0,row*rows)}
+function pack(figs,o,box){
+ const items=[];figs.forEach(f=>{for(let i=0;i<f.n;i++)items.push(f)});
+ items.sort((a,b)=>b.h-a.h||b.w-a.w);
+ const tiers=[],bad=[];
+ for(const f of items){
+  if(f.d>box.d||f.w>box.w){bad.push(f);continue}
+  let t=tiers[tiers.length-1];
+  // 이 칸 남은 가로에 들어가면 같이 (칸 높이는 첫 = 제일 큰 피규어가 정함)
+  if(t){const rows=o.two&&box.d>=2*Math.max(t.d,f.d)+o.gap?2:1;const used=t.rowW[t.row]+(t.rowW[t.row]?o.gap:0)+f.w;
+   if(used<=box.w){t.rowW[t.row]+=(t.rowW[t.row]?o.gap:0)+f.w;t.n++;t.d=Math.max(t.d,f.d);continue}
+   if(t.row+1<rows){t.row++;t.rowW[t.row]=f.w;t.n++;t.d=Math.max(t.d,f.d);continue}}
+  tiers.push({h:tierH(f,o),n:1,d:f.d,row:0,rowW:[f.w,0]});
+ }
+ const total=tiers.reduce((s,t)=>s+t.h,0)+Math.max(0,tiers.length-1)*SHELF_T;
+ return {tiers,total,bad,count:items.length}
+}
+function fixedFit(figs,o,box,shelves){
+ // 고정 선반: 칸 수 = 선반+1, 칸 높이 = (안쪽 높이 - 선반 두께) / 칸 수 로 똑같이 나뉜다고 본다
+ const n=shelves+1, h=(box.h-shelves*SHELF_T)/n;
+ const tall=Math.max(0,...figs.filter(f=>f.n>0).map(f=>tierH(f,o)));
+ const p=pack(figs,o,{w:box.w,d:box.d,h:box.h});
+ return {n,h,ok:tall<=h&&p.tiers.length<=n&&!p.bad.length,tall,need:p.tiers.length}
+}
+
+const KEY='collectlog-display-case-v1';
+let st={rows:[{p:'s7',name:'',h:23,w:14,d:14,n:4},{p:'nendo',name:'',h:10,w:8,d:8,n:6}],top:3,gap:2,riser:0,width:70,led:false,two:false,own:{w:'',d:'',h:'',s:''}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&Array.isArray(s.rows))st=Object.assign(st,s)}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=x=>(Math.round(x*10)/10).toLocaleString('ko-KR');
+const v=x=>{const n=parseFloat(x);return isFinite(n)&&n>0?n:0};
+function rowsHtml(){return st.rows.map((r,i)=>`<div class="fig" data-i="${i}">
+ <div class="f s4"><label>종류</label><select data-k="p">${FIGS.map(f=>`<option value="${f.id}"${f.id===r.p?' selected':''}>${f.name}</option>`).join('')}</select></div>
+ <div class="f s2"><label>개수</label><input data-k="n" type="number" inputmode="numeric" min="0" value="${r.n}"></div>
+ <div class="f full"><label>이름 (선택)</label><input data-k="name" placeholder="예: 미쿠 1/7" value="${esc(r.name||'')}"></div>
+ <div class="f s2"><label>높이 cm</label><input data-k="h" type="number" inputmode="decimal" min="0" step="0.5" value="${r.h}"></div>
+ <div class="f s2"><label>가로 cm</label><input data-k="w" type="number" inputmode="decimal" min="0" step="0.5" value="${r.w}"></div>
+ <div class="f s2"><label>깊이 cm</label><input data-k="d" type="number" inputmode="decimal" min="0" step="0.5" value="${r.d}"></div>
+ <div class="foot"><small class="note">${esc((FIGS.find(f=>f.id===r.p)||{}).note||'')}</small><button type="button" class="x" data-del="${i}">지우기</button></div></div>`).join('')}
+function opts(){return {top:v(st.top)||0,gap:v(st.gap)||0,riser:v(st.riser)||0,led:!!st.led,two:!!st.two}}
+function figs(){return st.rows.map(r=>({h:v(r.h),w:v(r.w),d:v(r.d),n:Math.max(0,Math.round(v(r.n)))})).filter(f=>f.n&&f.h&&f.w&&f.d)}
+function inner(c){return {w:c.w-MARGIN.w,d:c.d-MARGIN.d,h:c.h-MARGIN.h}}
+function verdict(c,box,fs,o,estimate){
+ const p=pack(fs,o,box), size=`${c.w}×${c.d}×${c.h}`;
+ const head=`<b>${esc(c.name)}</b><small>${estimate?'외형 '+size+' · 안쪽 약 '+box.w+'×'+box.d+'×'+box.h:'안쪽 '+box.w+'×'+box.d+'×'+box.h}${c.load?' · 선반당 '+c.load+'kg':''}</small>${c.src?`<small><a href="${c.src}" rel="noopener" target="_blank">공식 페이지</a> · ${esc(c.memo)}</small>`:''}`;
+ if(!fs.length)return `<tr><td>${head}</td><td>—</td></tr>`;
+ if(p.bad.length)return `<tr><td>${head}</td><td><span class="badge no">안 들어감</span><small>깊이·가로가 넘는 피규어 ${p.bad.length}개</small></td></tr>`;
+ let res;
+ if(c.adj||c.shelves==null&&!c.fixed){
+  const need=Math.ceil(p.total/box.h-1e-9)||1, shelfNeed=p.tiers.length-1;
+  const ok=p.total<=box.h, more=ok&&c.shelves!=null&&shelfNeed>c.shelves?` · 선반 ${shelfNeed-c.shelves}개 더 필요`:'';
+  res=ok?`<span class="badge ok">들어감</span><small>${p.tiers.length}단 · 높이 ${fmt(p.total)} / ${box.h}cm${more}</small>`
+        :`<span class="badge no">안 들어감</span><small>높이 ${fmt(p.total)}cm 필요 · 이걸로 약 ${need}개</small>`;
+  if(!c.adj&&c.shelves==null&&ok){res+=`<small>선반 높이가 고정이면 칸 높이를 재서 제일 큰 칸(${fmt(Math.max(...p.tiers.map(t=>t.h)))}cm)이 들어가는지 보세요</small>`}
+ } else {
+  const r=fixedFit(fs,o,box,c.shelves);
+  res=r.ok?`<span class="badge ok">들어감</span><small>${r.n}칸 × 약 ${fmt(r.h)}cm</small>`:`<span class="badge no">안 들어감</span><small>${r.n}칸 × 약 ${fmt(r.h)}cm · 필요: ${r.need}칸, 제일 큰 칸 ${fmt(r.tall)}cm</small>`;
+ }
+ return `<tr><td>${head}</td><td>${res}</td></tr>`;
+}
+function calc(){
+ const fs=figs(), o=opts(), W=v(st.width)||70;
+ const maxD=Math.max(0,...fs.map(f=>f.d)), box={w:W,d:o.two?2*maxD+o.gap:maxD,h:1e9};
+ const p=pack(fs,o,box);
+ if(!fs.length){$('#big').innerHTML='피규어를 넣어 주세요<small>높이·가로·깊이·개수</small>';$('#lines').innerHTML='';$('#tiers').textContent='';}
+ else{
+  const tall=Math.max(...p.tiers.map(t=>t.h));
+  $('#big').innerHTML=`${p.tiers.length}단 · 높이 ${fmt(p.total)}cm<small>안쪽 가로 ${W}cm 진열장에 ${p.count}개를 놓을 때</small>`;
+  $('#lines').innerHTML=lines([
+   ['제일 높은 칸',fmt(tall)+'cm'],
+   ['한 칸에 (종류별)',fs.map(f=>perTier(f,o,box)+'개').join(' · ')],
+   ['필요한 안쪽 깊이',fmt(box.d)+'cm 이상'],
+   ['맞는 진열장 안쪽',`가로 ${W} × 깊이 ${fmt(box.d)} × 높이 ${fmt(p.total)}cm 이상`],
+   ['외형으로 치면 대략',`가로 ${W+MARGIN.w} × 깊이 ${fmt(box.d+MARGIN.d)} × 높이 ${fmt(p.total+MARGIN.h)}cm`]]);
+  $('#tiers').textContent='칸 나누기: '+p.tiers.map((t,i)=>`${i+1}단 ${fmt(t.h)}cm에 ${t.n}개`).join(' / ');
+ }
+ const ow=v(st.own.w),od=v(st.own.d),oh=v(st.own.h),os=st.own.s===''?null:Math.max(0,Math.round(parseFloat(st.own.s)||0));
+ let rows='';
+ if(ow&&od&&oh)rows+=verdict({name:'내 진열장',w:ow,d:od,h:oh,shelves:os,adj:os==null,fixed:os!=null},{w:ow,d:od,h:oh},fs,o,false);
+ rows+=CASES.map(c=>verdict(c,inner(c),fs,o,true)).join('');
+ $('#cases').innerHTML=rows;
+}
+function draw(){$('#rows').innerHTML=rowsHtml();
+ ['top','gap','riser','width'].forEach(k=>$('#'+k).value=st[k]);
+ ['w','d','h','s'].forEach(k=>$('#own-'+k).value=st.own[k]);
+ $('#opts').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(!!st[b.dataset.v])));calc()}
+$('#rows').addEventListener('input',e=>{const box=e.target.closest('.fig');if(!box)return;const r=st.rows[+box.dataset.i],k=e.target.dataset.k;
+ if(k==='p'){const f=FIGS.find(x=>x.id===e.target.value);r.p=f.id;if(f.id!=='custom'){r.h=f.h;r.w=f.w;r.d=f.d}save();draw();return}
+ r[k]=e.target.value;save();calc()});
+$('#rows').addEventListener('click',e=>{const d=e.target.dataset.del;if(d==null)return;st.rows.splice(+d,1);save();draw()});
+$('#add').addEventListener('click',()=>{st.rows.push({p:'popup',name:'',h:18,w:10,d:10,n:1});save();draw()});
+['top','gap','riser','width'].forEach(k=>$('#'+k).addEventListener('input',e=>{st[k]=e.target.value;save();calc()}));
+['w','d','h','s'].forEach(k=>$('#own-'+k).addEventListener('input',e=>{st.own[k]=e.target.value;save();calc()}));
+$('#opts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st[b.dataset.v]=!st[b.dataset.v];b.setAttribute('aria-pressed',String(st[b.dataset.v]));save();calc()});
+draw();
+</script></body></html>
