@@ -57,6 +57,8 @@ h1{margin:0;font:400 clamp(44px,13vw,62px)/1 var(--body);text-align:center;text-
 #result .big{font-size:32px;white-space:nowrap}#result .big small{font-size:17px}
 @media (max-height:620px){#home .sub,#home h1 br{display:none}#home h1{font-size:34px}.wide #home{padding-block:10px}.wide #home .menu{gap:8px}.wide .grid3{gap:8px 11px}.wide .grid3 .btn,.wide #nav .btn{padding:3px 2px 5px}.wide #sb{padding:6px 0 8px}}
 @media (prefers-reduced-motion:reduce){.glow{animation:none}}
+.links{display:flex;justify-content:center;gap:22px}#foes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.foe{display:grid;grid-template-columns:52px 1fr;gap:4px 10px;align-items:center;background:var(--plum);box-shadow:0 0 0 3px var(--ink);padding:8px 10px}.foe img{width:52px;height:52px;image-rendering:pixelated;object-fit:contain;grid-row:1/3}.foe b{font-weight:400;font-size:17px}.foe span{font-size:13.5px;color:#d9cdf0;line-height:1.25}.foe.boss{background:#5b2340}#help .it{grid-template-columns:1fr}
+.coach{animation:coach .9s infinite}@keyframes coach{50%{outline:4px solid #ffcf4d;outline-offset:4px}}#say.hold{opacity:1;animation:none;font-size:19px}
 html{height:100dvh;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
 .more{color:#d9cdf0;font-size:15px;text-align:center;text-underline-offset:4px;padding:6px}
 </style></head><body>
@@ -68,14 +70,15 @@ html{height:100dvh;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bo
 <div id="controls" hidden><div id="cards"></div><div id="pad" role="group" aria-label="이동"><div class="btn" id="lb"><i></i></div><div class="btn" id="rb"><i></i></div></div><button class="btn" id="pb"><img id="pi" alt="">냥냥펀치<span id="pips"></span></button></div>
 <section class="screen" id="home"><div><h1>롱이와 <br>캡슐 군단</h1><p class="sub">내 츄르 먹은 로봇청소기 잡으러 감</p></div>
 <div class="menu"><div id="nav"><button class="btn" id="cl" aria-label="이전 장">◀</button><div id="cn"></div><button class="btn" id="cr" aria-label="다음 장">▶</button></div><div id="nodes"></div><button class="btn hot" id="sb"></button>
-<div class="grid3"><button class="btn" id="pullbtn">뽑기<small>토큰 <span id="tok">0</span></small></button><button class="btn" id="deckbtn">편성<small id="dkn"></small></button><button class="btn" id="trainbtn">훈련<small id="trn"></small></button><button class="btn" id="nightbtn">밤샘 모드<small id="ntn"></small></button><button class="btn" id="daybtn">오늘 할 일<small id="dyn"></small></button><button class="btn" id="re">만화<small>다시 보기</small></button></div><button class="mute link">소리 끄기</button><a class="more" href="../">collectlog 도구·게임 할인 보기</a></div></section>
+<div class="grid3"><button class="btn" id="pullbtn">뽑기<small>토큰 <span id="tok">0</span></small></button><button class="btn" id="deckbtn">편성<small id="dkn"></small></button><button class="btn" id="trainbtn">훈련<small id="trn"></small></button><button class="btn" id="nightbtn">밤샘 모드<small id="ntn"></small></button><button class="btn" id="daybtn">오늘 할 일<small id="dyn"></small></button><button class="btn" id="re">만화<small>다시 보기</small></button></div><div class="links"><button class="link" id="helpbtn">게임 방법</button><button class="mute link">소리 끄기</button></div><a class="more" href="../">collectlog 도구·게임 할인 보기</a></div></section>
 <section class="screen" id="story" hidden><button class="btn" id="skip">건너뛰기</button></section>
 <section class="screen" id="gacha" hidden><div class="top"><button class="btn" id="gb">돌아가기</button><span class="coin" id="tok2" aria-label="토큰">0</span></div><canvas id="mach" width="160" height="200" aria-label="뽑기 기계"></canvas><div id="gm" role="status"></div><button class="btn hot" id="turn">레버 돌리기</button><div id="dex"></div></section>
 <section class="screen sheet" id="deck" hidden><div class="top"><button class="btn back">돌아가기</button><span id="dkc"></span></div><h2>출전할 친구 고르기</h2><div id="dinfo"></div><div id="dall"></div></section>
 <section class="screen sheet" id="train" hidden><div class="top"><button class="btn back">돌아가기</button><span id="chu"></span></div><h2>롱이 훈련</h2><p>싸우고 받은 츄르로 강해져요. 계속 남아요.</p><div id="tlist" class="list"></div></section>
 <section class="screen sheet" id="daily" hidden><div class="top"><button class="btn back">돌아가기</button><span id="dtk"></span></div><h2>오늘 할 일</h2><div id="stamps"></div><div id="mlist" class="list"></div><h2>모으는 기록</h2><div id="glist" class="list"></div></section>
+<section class="screen sheet" id="help" hidden><div class="top"><button class="btn" id="hb">돌아가기</button></div><h2>게임 방법</h2><div id="hlist" class="list"></div><h2>적 도감</h2><p>한 번 만난 적이 채워져요.</p><div id="foes"></div></section>
 <section class="screen dim" id="choose" hidden><h2>강화 하나 고르기</h2><div id="picks"></div></section>
-<section class="screen dim" id="pause" hidden><h2>잠깐 멈춤</h2><p>◀ ▶로 움직이고, 냥냥펀치는 롱이가 보는 쪽으로 나가요. 적 머리에 !가 뜨고 맞기 직전에 펀치하면 받아쳐서 시간이 느려지고 코인이 나와요. 기계 가까이에 있으면 롱이 체력이 차요.</p><button class="btn hot" id="go">계속하기</button><div class="two"><button class="btn mute">소리 끄기</button><button class="btn red" id="quit">그만두기</button></div></section>
+<section class="screen dim" id="pause" hidden><h2>잠깐 멈춤</h2><p>◀ ▶로 움직이고, 냥냥펀치는 롱이가 보는 쪽으로 나가요. 적 머리에 !가 뜨고 맞기 직전에 펀치하면 받아쳐서 시간이 느려지고 코인이 나와요. 기계 가까이에 있으면 롱이 체력이 차요.</p><button class="btn hot" id="go">계속하기</button><button class="btn" id="phelp">게임 방법 보기</button><div class="two"><button class="btn mute">소리 끄기</button><button class="btn red" id="quit">그만두기</button></div></section>
 <section class="screen dim" id="result" hidden><h2 id="rt"></h2><div id="rst"></div><p id="rs"></p><div class="big"><span id="rr"></span> <small>토큰</small> <span id="rc"></span> <small>츄르</small></div><button class="btn hot" id="rn">다음 스테이지</button><button class="btn hot" id="rshare">기록 자랑하기</button><div class="two"><button class="btn" id="ra">다시 하기</button><button class="btn" id="rh">처음 화면</button></div></section>
 </div>
 
@@ -775,7 +778,7 @@ function start(i,o={}){
   wave:[],my:{hp:0,max:Math.round(900*(1+.1*tr('mach'))*(R.mach||1)),f:0},foe:{hp:S.hp,max:S.hp,f:0},
   L:{x:105,hp:130,max:130,dir:1,st:'idle',a:0,cd:0,pn:0,n:0,tk:0,hold:0,dt:9,ch:2,rc:0,inv:0,down:0,f:0,buff:0,y:0,slow:0}};
  g.my.hp=g.my.max;g.L.hp=g.L.max=Math.round(130*(1+.12*tr('hp')));waves(S.w);
- mode='play';joy=keyJ=0;show(null);cards();say(o.night?today()[0]+': '+today()[1]:i===0&&!o.hard?'코인을 주워서 아래 카드로 친구를 부르세요':S.def?'기지는 못 부숴요. '+S.T+'초 동안 뽑기 기계를 지키세요':`${S.c+1}-${S.k+1} ${S.name}`);layout()}
+ mode='play';joy=keyJ=0;show(null);cards();g.coach=i===0&&!o.hard&&!o.night&&!save.clear?0:-1;if(g.coach<0)say(o.night?today()[0]+': '+today()[1]:i===0&&!o.hard?'코인을 주워서 아래 카드로 친구를 부르세요':S.def?'기지는 못 부숴요. '+S.T+'초 동안 뽑기 기계를 지키세요':`${S.c+1}-${S.k+1} ${S.name}`);layout()}
 function waves(w){g.wave=w.map(w=>({k:w[0],t:w[1],e:w[2]/(g.r.many||1)}))}
 // 밤샘 모드: 75초마다 장소가 바뀌고 세진다
 function night(){const t=g.t/75|0;if(t>g.tier){g.tier=t;g.bg=t%6;g.s.m=.9+t*.17;const C=CH[t%6].e,f=Math.max(.6,1-t*.04);waves([[C[0],1,5*f],[C[1],6,10*f],[C[2],4,13*f],[C[3],10,15*f],[C[4],25,40*f]]);g.s.haz=CH[t%6].haz;g.flash=.5;sfx('ding');say(`여기는 ${SCENES[g.bg].name}. 적이 더 세져요`)}
@@ -786,7 +789,7 @@ function txt(x,y,s,c,big){g.txt.push({x,y,s:String(s),c,t:0,big,vx:(Math.random(
 function fx(x,y,n,c,v=60,o={}){for(let i=0;i<n;i++){const a=Math.random()*6.28,q=v*(.3+Math.random()*.7);g.fx.push({x,y,vx:Math.cos(a)*q,vy:Math.sin(a)*q-v*.4,c:Array.isArray(c)?pick(c):c,t:0,l:.25+Math.random()*.35,z:1+(Math.random()*3|0),gr:o.gr===undefined?190:o.gr})}if(g.fx.length>260)g.fx.splice(0,g.fx.length-260)}
 const ring=(x,y,r,c)=>g.fx.push({ring:r,x,y,c,t:0,l:.28});
 const shake=v=>{if(!calm)g.shake=Math.max(g.shake,v)};
-function spawn(k,side,x){const b=side>0?U[k]:E[k],m=side>0?lv(k)*(1+.25*up('vit'))*(1+.05*tr('vit'))*(g.r.vit||1):g.s.m*(b.boss?1:1+Math.min(g.night?0:g.t/700,.4))*(g.r.hp||1),hp=b.hp*m;if(side<0&&b.boss)g.bossOn=(g.bossOn||0)+1;
+function spawn(k,side,x){const b=side>0?U[k]:E[k],m=side>0?lv(k)*(1+.25*up('vit'))*(1+.05*tr('vit'))*(g.r.vit||1):g.s.m*(b.boss?1:1+Math.min(g.night?0:g.t/700,.4))*(g.r.hp||1),hp=b.hp*m;if(side<0&&b.boss)g.bossOn=(g.bossOn||0)+1;if(side<0){const f=save.fs||(save.fs={});if(!f[k]){f[k]=1;if(!(g.coach>=0)&&!b.boss&&g.t>1)say('처음 보는 적: '+b.n+'. '+ED[k])}}
  const e={k,b,side,x:x===undefined?(side>0?HOME+14:FOE-18):x,hp,max:hp,st:'walk',t:0,f:0,an:Math.random()*6,lane:Math.random()*7|0,kbs:b.kb,vx:0,y:b.fly||0,born:side>0?.45:0,ram:5,slow:0,jy:0};g.ents.push(e);return e}
 function call(k){if(mode!=='play'||!g||g.over)return;const b=U[k];if((g.cd[k]||0)>0||g.coin<cost(k)){sfx('no');return}
  g.calls=(g.calls||0)+1;g.coin-=cost(k);g.cd[k]=ccd(k);spawn(k,1);if(b.two){const e=spawn(k,1,HOME+6);e.born=.6}if(Math.random()<.25*up('twin')){const e=spawn(k,1,HOME+4);e.born=.65;txt(HOME+10,52,'x2','#ffcf4d',1)}sfx('call')}
@@ -842,7 +845,7 @@ function skill(e){const m=g.s.m;
   e.st='walk';e.cool=1}}
 function parried(e){hurt(e,e.max*.04,{big:1});if(e.hp>0){knock(e,70);e.cool=1.8}}
 // ---------- 한 틱 ----------
-function step(dt){const L=g.L;g.t+=dt;
+function step(dt){const L=g.L;g.t+=dt;if(g.coach>=0)coach();
  if(g.over){g.over+=dt;if(g.over>1.5&&mode==='play'){finish();return}}
  else if(g.def&&g.t>=g.s.T){g.ents.forEach(e=>{if(e.side<0)fx(e.x,10,8,['#a8a0b8'],70)});g.ents=g.ents.filter(e=>e.side>0);end(true,FOE);return}
  else{
@@ -949,7 +952,7 @@ function hud(){const L=g.L,max=2+up('dash'),s=[g.coin|0,g.my.hp|0,g.foe.hp|0,L.c
 const IMG={};function icon(k,sil){const id=k+!!sil;if(IMG[id])return IMG[id];const i=frames(k,'walk')[0].n,o=cv(i.width,i.height),q=o.getContext('2d');q.drawImage(i,0,0);if(sil){q.globalCompositeOperation='source-in';q.fillStyle='#19122a';q.fillRect(0,0,o.width,o.height)}return IMG[id]=o.toDataURL()}
 function cards(){hc='';$('cards').innerHTML='';for(let i=0;i<6;i++){const k=save.deck[i],b=document.createElement('button');b.className='card r'+(k?U[k].r:0);if(!k){b.disabled=true;b.setAttribute('aria-label','빈 자리');b.innerHTML=`<img alt="" src="${icon('bean',1)}"><span class="cost">-</span>`;$('cards').append(b);continue}
   b.id='c-'+k;b.setAttribute('aria-label',`${U[k].n} 소환, 코인 ${cost(k)}`);b.innerHTML=`<img alt="" src="${icon(k)}"><span class="cost">${cost(k)}</span><span class="cool"></span>`;b.onpointerdown=e=>{e.preventDefault();audio();call(k)};b.onclick=e=>{if(e.detail===0)call(k)};$('cards').append(b)}}
-const SCR=['home','gacha','choose','pause','result','story','deck','train','daily'],MENU=['home','gacha','story','deck','train','daily'];
+const SCR=['home','gacha','choose','pause','result','story','deck','train','daily','help'],MENU=['home','gacha','story','deck','train','daily','help'];
 function show(n){if(n)lift();SCR.forEach(i=>$(i).hidden=i!==n);$('controls').hidden=$('hud').hidden=MENU.includes(n);if(n)$(n).scrollTop=0}
 function choose(){mode='choose';joy=0;const a=UP.filter(u=>up(u[0])<u[3]).sort(()=>Math.random()-.5).slice(0,3);if(!a.length){mode='play';return}sfx('open');$('picks').innerHTML='';
  a.forEach((u,i)=>{const b=document.createElement('button');b.className='pick';b.id='pick'+i;b.innerHTML=`<b>${u[1]}</b><span>${u[2]}</span><em>${'●'.repeat(up(u[0])+1)}${'○'.repeat(u[3]-up(u[0])-1)}</em>`;const t0=performance.now();b.onclick=()=>{if(performance.now()-t0<350)return;g.up[u[0]]=up(u[0])+1;const L=g.L;if(u[0]==='churu'){L.max+=40;L.hp=L.max;if(L.down)L.down=.01}if(u[0]==='dash')L.ch++;if(u[0]==='fix')g.my.hp=Math.min(g.my.max,g.my.hp+g.my.max*.3);sfx('call');mode='play';show(null)};$('picks').append(b)});show('choose')}
@@ -1029,7 +1032,7 @@ const HC=()=>hard?save.hclear:save.clear,ST=()=>hard?save.hstar:save.star,allSta
 const BEFORE={0:'0',5:'1',14:'2',15:'3',20:'4',29:'5'},AFTER={4:'0w',9:'1w',14:'2w',19:'3w',24:'4w',29:'5w'},ORDER=['0','0w','1','1w','2','2r','2w','3','3w','4','4w','5','5w'];
 function launch(i){g=null;const go=()=>start(i,{hard});!hard&&BEFORE[i]?once(BEFORE[i],go):go()}
 function replay(){const q=ORDER.filter(k=>save.seen.includes(k));g=null;const go=()=>{const k=q.shift();if(!k)return home();talk(k,go)};go()}
-function home(){mode='home';g=null;show('home');$('say').classList.remove('on');const c=HC();if(node<0||node/5|0!==sel){node=sel*5+(c>=sel*5&&c<sel*5+5?c-sel*5:0)}
+function home(){coachEnd();mode='home';g=null;show('home');$('say').classList.remove('on');const c=HC();if(node<0||node/5|0!==sel){node=sel*5+(c>=sel*5&&c<sel*5+5?c-sel*5:0)}
  const s=SCENES[sel],lock=sel*5>c,n=[0,1,2,3,4].reduce((a,k)=>a+(ST()[sel*5+k]||0),0);
  $('cn').innerHTML=`${sel+1}장 ${lock?'???':s.name}<small>별 ${n}/15${hard?' · 악몽':''}</small>`;if(save.clear>=NS)$('cn').append(el(hard?'보통으로':'악몽 난이도','',()=>{hard=!hard;sel=Math.min(5,HC()/5|0);node=-1;home()}));
  $('cl').disabled=sel===0;$('cr').disabled=sel===5;$('nodes').innerHTML='';
@@ -1063,7 +1066,7 @@ function daily(){newDay();mode='daily';show('daily');$('dtk').textContent='토�
  GOAL.forEach(([k,n,t])=>{const l=save.goal[k]||0,m=t[Math.min(l,t.length-1)];row('glist',n,gv(k),m,80*(l+1),l>=t.length,()=>save.goal[k]=l+1)});layout()}
 // ---------- 결과 ----------
 function finish(){const i=g.i,a=AFTER[i];if(g.won&&!g.night&&!g.hard&&a&&!save.seen.includes(a)){talk(a,fin);return}fin()}
-function fin(){mode='result';tk=null;cnt('kill',g.kills);cnt('parry',g.parry);cnt('boss',g.bk||0);cnt('punch',g.pn||0);cnt('call',g.calls||0);let r,c,n=0,nw='';
+function fin(){coachEnd();mode='result';tk=null;cnt('kill',g.kills);cnt('parry',g.parry);cnt('boss',g.bk||0);cnt('punch',g.pn||0);cnt('call',g.calls||0);let r,c,n=0,nw='';
  if(g.night){const t=g.t|0,rec=t>save.best;r=Math.round(Math.min(300,t*.5)*(g.r.tok||1));c=5+(t/15|0);if(rec)save.best=t;$('rt').textContent=mmss(t)+' 버텼어요';$('rs').textContent=`${rec?'새 기록! ':'최고 '+mmss(save.best)+' · '}${g.kills}마리 정리 · 대왕 ${g.bk||0}마리`;sfx(rec?'win':'lose');$('rst').innerHTML=''}
  else{const S=g.hard?save.hstar:save.star,ck=g.hard?'hclear':'clear',first=g.won&&g.i>=save[ck],old=S[g.i]||0;if(g.won){cnt('win');n=1+(g.my.hp>=g.my.max*.6)+(g.naps===0);S[g.i]=Math.max(old,n)}
   r=g.won?(first?(g.s.k===4?200:110):45)+Math.max(0,n-old)*15:20+Math.min(25,g.kills>>1);r=Math.round(r*(g.hard?1.4:1));c=g.won?10+g.s.c*3+(g.s.k===4?8:0):4+Math.min(6,g.kills/8|0);if(g.hard)c=Math.round(c*1.6);if(first){save[ck]=g.i+1;if(!g.hard&&g.i===14&&!save.own.king){save.own.king=1;if(save.deck.length<6)save.deck.push('king');nw=' 청소기 대왕이 친구가 됐어요!'}if(!g.hard&&g.i===NS-1)nw=' 악몽 난이도가 열렸어요!';if(!g.hard&&g.i===4)nw=' 밤샘 모드가 열렸어요!'}
@@ -1074,5 +1077,37 @@ function fin(){mode='result';tk=null;cnt('kill',g.kills);cnt('parry',g.parry);cn
  if(nx){sel=(i+1)/5|0;node=i+1}show('result');layout()}
 document.querySelectorAll('.back').forEach(b=>b.onclick=()=>home());$('deckbtn').onclick=()=>{audio();deck()};$('trainbtn').onclick=()=>{audio();train()};$('daybtn').onclick=()=>{audio();daily()};$('nightbtn').onclick=()=>{audio();start(0,{night:true})};
 home();requestAnimationFrame(frame);
+// ---------- 게임 방법·적 도감 ----------
+const HELP=[['이기는 법','오른쪽 끝 적 기지를 부수면 이겨요. 왼쪽 뽑기 기계가 부서지면 져요. 파란 버티기 판은 시간이 다 될 때까지 기계를 지키면 돼요.'],
+ ['움직이기','◀ ▶ 버튼을 누르고 있으면 걸어요. 누른 채로 손가락을 옆으로 밀어도 방향이 바뀌어요. 키보드는 ← → 또는 A D.'],
+ ['냥냥펀치','롱이가 보는 쪽으로 돌진하며 여러 번 때리고 마지막 한 방이 세요. 버튼 아래 점이 남은 횟수, 다 쓰면 2초마다 하나씩 다시 차요. 펀치하는 동안엔 잠깐 안 맞아요. 키보드는 스페이스.'],
+ ['받아치기','적 머리에 노란 !가 뜨면 곧 때린다는 뜻이에요. 그때 펀치하면 GOOD! 주변 적이 밀려나고, 시간이 느려지고, 펀치 한 번이 돌아오고, 코인이 떨어지고, 3초 동안 세져요.'],
+ ['친구 부르기','코인은 저절로 쌓이고, 쓰러진 적이 떨어뜨린 코인은 롱이가 지나가면 주워요. 아래 카드를 누르면 그 친구가 나와요. 카드마다 값과 다시 부를 때까지 걸리는 시간이 달라요. 키보드는 1~6.'],
+ ['롱이가 지치면','체력이 다 떨어지면 7초 동안 자요. 왼쪽 뽑기 기계 옆에 있으면 체력이 빨리 차요.'],
+ ['레벨 업','적을 잡으면 경험치가 쌓이고, 레벨이 오르면 강화 셋 중 하나를 골라요. 그 판에서만 써요.'],
+ ['대왕','5스테이지마다 대왕이 나와요. 기지 체력이 줄면 졸개와 함께 몰려나오고, 대왕이 살아 있는 동안엔 기지가 안 부서져요. 빨간 바닥이 깔리면 돌진이 오니 비키거나 받아치세요.'],
+ ['별 3개','이기면 하나, 뽑기 기계 체력이 60% 넘게 남으면 하나, 롱이가 한 번도 안 자면 하나.'],
+ ['뽑기와 편성','판이 끝나면 토큰을 받아요. 뽑기로 새 친구를 얻고, 같은 친구가 또 나오면 레벨이 올라요. 편성에서 데려갈 친구를 6명까지 골라요.'],
+ ['훈련','판이 끝나면 츄르도 받아요. 롱이와 친구들을 계속 강하게 만들어요.'],
+ ['밤샘 모드','1장 5스테이지를 깨면 열려요. 끝없이 버티는 판이고, 날마다 규칙이 바뀌어요.'],
+ ['오늘 할 일','매일 바뀌는 미션 3개와 출석 도장이 있어요. 모으는 기록을 채우면 토큰을 더 받아요.']];
+const ED={dust:'침대 밑에서 굴러 나옴. 약하지만 떼로 옴',mini:'벽에 자주 부딪힘. 생각보다 단단함',wire:'빠르게 달려와 휘감음',moth:'날아다니며 먼지 공을 던짐',box:'느리지만 아주 단단함. 주변까지 같이 때림',
+ duck:'삑삑거리며 빠르게 밀고 옴',soap:'멀리서 거품을 쏨. 맞으면 느려짐',brush:'빠르고 아픔. 가까이 오기 전에 정리',toast:'빵을 튕겨 멀리 쏨',gnat:'약하지만 아주 빠르고 많음',pan:'단단하고, 맞으면 뒤로 밀려남',
+ drone:'하늘에서 폭탄을 떨어뜨림',spk:'쿵쿵 울려 주변을 밀어냄',cam:'멀리서 일직선 빔. 줄 서 있으면 다 맞음',boxk:'1장 대왕. 땅을 세게 내려침',mothq:'2장 대왕. 나방을 부르고 먼지 비를 뿌림',
+ vac:'3장 대왕. 롱이 츄르를 먹은 범인. 빨간 바닥을 따라 돌진',mop:'4장 대왕. 돌진하고 물비를 뿌림. 맞으면 느려짐',pot:'5장 대왕. 김 빔, 내려치기, 초파리 부르기',hub:'마지막 대왕. 모든 기술을 씀'};
+let helpFrom='home';
+function help(){helpFrom=mode==='pause'?'pause':'home';if(mode!=='pause')mode='help';show('help');if(!$('hlist').children.length)HELP.forEach(([h,d])=>{const r=document.createElement('div');r.className='it';r.innerHTML=`<b>${h}</b><span>${d}</span>`;$('hlist').append(r)});
+ const f=$('foes'),reach=Math.min(5,save.clear/5|0),seen=[];f.innerHTML='';CH.forEach((c,i)=>[...c.e,c.b].forEach(k=>{if(!seen.includes(k)){seen.push(k);const o=i<=reach||save.fs&&save.fs[k],b=E[k].boss,r=document.createElement('div');r.className='foe'+(b?' boss':'');const im=new Image();im.alt='';im.src=icon(k,!o);r.append(im);r.insertAdjacentHTML('beforeend',`<b>${o?E[k].n:'???'}</b><span>${o?ED[k]:(i+1)+'장에서 만나요'}</span>`);f.append(r)}}))}
+$('helpbtn').onclick=()=>{audio();help()};$('phelp').onclick=help;$('hb').onclick=()=>{if(helpFrom==='pause'&&g){mode='pause';show('pause')}else home()};
+// ---------- 첫 판 안내: 해 보면 다음으로 (오래 안 하면 넘어감) ----------
+const COACH=[['pad','◀ ▶를 누르고 있으면 롱이가 걸어요',()=>Math.abs(g.L.x-105)>45,14],
+ ['cards','아래 카드를 누르면 코인으로 친구가 나와요',()=>g.calls>0,14],
+ ['pb','냥냥펀치! 보는 쪽으로 돌진하며 때려요. 아래 점이 남은 횟수예요',()=>g.pn>0,14],
+ ['pb','적 머리에 노란 !가 뜨는 순간 펀치하면 받아치기',()=>g.parry>0,16],
+ [null,'오른쪽 끝 기지를 부수면 이겨요. 다치면 왼쪽 기계 옆에서 쉬어요',()=>0,7]];
+function coach(){const c=COACH[g.coach];if(!c){coachEnd();return}if(g.ct===undefined){g.ct=g.t;clearCoach();if(c[0])$(c[0]).classList.add('coach');$('say').textContent=c[1];$('say').classList.add('hold')}
+ if(c[2]()||g.t-g.ct>c[3]){g.coach++;g.ct=undefined;if(!COACH[g.coach])coachEnd()}}
+function clearCoach(){document.querySelectorAll('.coach').forEach(e=>e.classList.remove('coach'))}
+function coachEnd(){if(g)g.coach=-1;clearCoach();$('say').classList.remove('hold')}
 
 </script></body></html>
