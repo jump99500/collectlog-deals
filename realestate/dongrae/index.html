@@ -93,8 +93,8 @@ async function init(){
 }
 
 function renderList(){
-  const q=$("q").value.replace(/\s/g,"");
-  const hit=META.complexes.filter(c=>!q||(c.name+c.dong).replace(/\s/g,"").includes(q));
+  const q=$("q").value.replace(/\s/g,"").toLowerCase();
+  const hit=META.complexes.filter(c=>!q||(c.name+c.dong).replace(/\s/g,"").toLowerCase().includes(q));
   $("list").innerHTML=hit.slice(0,80).map(c=>`<a class="item" href="#${encodeURIComponent(c.id)}"><span><b>${esc(c.name)}</b><br><small>${esc(c.dong)}${c.built?` · ${c.built}년`:""}</small></span><small>거래 ${c.n.toLocaleString()}건<br>최근 ${fmtD(c.last)}</small></a>`).join("")
     ||`<div class="empty">찾는 단지가 없어요</div>`;
 }
