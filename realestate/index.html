@@ -40,6 +40,11 @@ th:first-child,td:first-child{text-align:left}
 .more{margin-top:8px}
 footer{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);color:var(--ink2);font-size:12px}
 footer b{color:var(--ink)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:6px}
+.gu{display:block;text-align:center;padding:10px 4px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600}
+.gu small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.dongs{max-height:136px;overflow:auto}
+.chip small{color:inherit;opacity:.7}
 .city{font-size:13px;color:var(--muted);margin:18px 0 2px}
 .empty{color:var(--muted);padding:30px 0;text-align:center}
 </style>
@@ -48,13 +53,16 @@ footer b{color:var(--ink)}
 <main>
 <section id="regions" hidden>
   <h1>아파트 실거래가 그래프</h1>
-  <p class="sub">지역을 고르세요 · 국토교통부 실거래가 2006년~</p>
+  <p class="sub">구를 고르거나 단지 이름으로 찾으세요 · 국토교통부 실거래가 2006년~</p>
+  <input type="search" id="gq" placeholder="단지 이름 (전체 지역)" autocomplete="off">
+  <div class="list" id="glist"></div>
   <div id="rlist"></div>
 </section>
 <section id="home">
   <button class="back" id="toRegions">← 지역</button>
   <h1 id="title">실거래가 그래프</h1>
   <p class="sub" id="sub"></p>
+  <div class="chips dongs" id="dongs" role="group" aria-label="동"></div>
   <input type="search" id="q" placeholder="단지 이름이나 동 (예: 명장, 래미안)" autocomplete="off">
   <div class="list" id="list"></div>
 </section>
@@ -75,7 +83,7 @@ footer b{color:var(--ink)}
 <script>
 const RANGES=[["6m","6개월",6],["1y","1년",12],["5y","5년",60],["10y","10년",120],["all","전체",0]];
 const $=id=>document.getElementById(id);
-let REGIONS,META,CODE,C,CID,area,range="1y",shown=20;
+let REGIONS,META,CODE,C,CID,area,DONG="",SEARCH,range="1y",shown=20;
 
 const eok=v=>{const e=Math.floor(v/1e4),r=v%1e4;return e&&r?`${e}억 ${r.toLocaleString()}`:e?`${e}억`:`${r.toLocaleString()}만`};
 const short=v=>!v?"0":v>=1e4?(v/1e4).toFixed(v%1e4?1:0).replace(/\.0$/,"")+"억":v.toLocaleString()+"만";
@@ -88,6 +96,8 @@ const FOOT=`출처: 국토교통부 아파트 매매 실거래가(공공데이�
 async function init(){
   REGIONS=await (await fetch("data/regions.json")).json();
   $("q").addEventListener("input",renderList);
+  $("gq").addEventListener("input",globalSearch);
+  $("dongs").onclick=e=>{const b=e.target.closest("[data-d]");if(b){DONG=b.dataset.d;renderList()}};
   $("back").onclick=()=>{location.hash=CODE};
   $("toRegions").onclick=()=>{location.hash=""};
   $("more").onclick=()=>{shown+=30;renderTable()};
@@ -98,7 +108,8 @@ async function init(){
 function show(id){for(const k of ["regions","home","detail"])$(k).hidden=k!=id;window.scrollTo(0,0)}
 function renderRegions(){
   const by={};for(const r of REGIONS)(by[r.city]??=[]).push(r);
-  $("rlist").innerHTML=Object.entries(by).map(([city,rs])=>`<div class="city">${esc(city)}</div>`+rs.map(r=>`<a class="item" href="#${r.code}"><span><b>${esc(r.gu)}</b><br><small>단지 ${r.complexes}곳</small></span><small>거래 ${r.n.toLocaleString()}건<br>${r.updated} 기준</small></a>`).join("")).join("");
+  $("rlist").innerHTML=Object.entries(by).map(([city,rs])=>`<div class="city">${esc(city)}</div><div class="grid2">`+[...rs].sort((a,b)=>a.gu.localeCompare(b.gu,"ko")).map(r=>`<a class="gu" href="#${r.code}">${esc(r.gu)}<small>단지 ${r.complexes}곳</small></a>`).join("")+"</div>").join("");
+  globalSearch();
   $("foot").textContent=FOOT;
 }
 async function loadRegion(code){
@@ -109,13 +120,28 @@ async function loadRegion(code){
   const o=META.office;
   $("foot").innerHTML=(o?`<b>${esc(o.name)}</b><br>대표 ${esc(o.rep)} · 등록번호 ${esc(o.reg)}<br>${esc(o.addr)}<br>☎ ${esc(o.tel)}<br><br>`:"")+esc(FOOT)+(o?" 정확한 시세·매물은 사무소로 문의해 주세요.":"");
   $("toRegions").hidden=REGIONS.length<2;
-  $("q").value="";
+  $("q").value="";DONG="";
 }
 
+const norm=t=>t.replace(/\s/g,"").toLowerCase();
+async function globalSearch(){
+  const q=norm($("gq").value);
+  if(!q){$("glist").innerHTML="";return}
+  SEARCH??=await (await fetch("data/search.json")).json();
+  if(q!=norm($("gq").value))return;
+  const name=Object.fromEntries(REGIONS.map(r=>[r.code,`${r.city} ${r.gu}`]));
+  const hit=SEARCH.filter(c=>norm(c[2]+c[3]).includes(q));
+  $("glist").innerHTML=hit.slice(0,60).map(c=>`<a class="item" href="#${c[0]}/${encodeURIComponent(c[1])}"><span><b>${esc(c[2])}</b><br><small>${esc(name[c[0]]||"")} ${esc(c[3])}</small></span><small>거래 ${c[4].toLocaleString()}건</small></a>`).join("")
+    ||`<div class="empty">찾는 단지가 없어요</div>`;
+}
 function renderList(){
-  const q=$("q").value.replace(/\s/g,"").toLowerCase();
-  const hit=META.complexes.filter(c=>!q||(c.name+c.dong).replace(/\s/g,"").toLowerCase().includes(q));
-  $("list").innerHTML=hit.slice(0,80).map(c=>`<a class="item" href="#${CODE}/${encodeURIComponent(c.id)}"><span><b>${esc(c.name)}</b><br><small>${esc(c.dong)}${c.built?` · ${c.built}년`:""}</small></span><small>거래 ${c.n.toLocaleString()}건<br>최근 ${fmtD(c.last)}</small></a>`).join("")
+  const counts={};for(const c of META.complexes)counts[c.dong]=(counts[c.dong]||0)+1;
+  if(DONG&&!counts[DONG])DONG="";
+  $("dongs").innerHTML=[["","전체",META.complexes.length],...Object.keys(counts).sort((a,b)=>a.localeCompare(b,"ko")).map(d=>[d,d,counts[d]])]
+    .map(([k,l,n])=>`<button class="chip" data-d="${esc(k)}" aria-pressed="${k==DONG}">${esc(l)} <small>${n}</small></button>`).join("");
+  const q=norm($("q").value);
+  const hit=META.complexes.filter(c=>(!DONG||c.dong==DONG)&&(!q||norm(c.name+c.dong).includes(q)));
+  $("list").innerHTML=hit.slice(0,300).map(c=>`<a class="item" href="#${CODE}/${encodeURIComponent(c.id)}"><span><b>${esc(c.name)}</b><br><small>${esc(c.dong)}${c.built?` · ${c.built}년`:""}</small></span><small>거래 ${c.n.toLocaleString()}건<br>최근 ${fmtD(c.last)}</small></a>`).join("")
     ||`<div class="empty">찾는 단지가 없어요</div>`;
 }
 
