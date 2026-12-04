@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>아파트 실거래가 그래프</title>
 <style>
-:root{--bg:#fff;--card:#f3f5f8;--ink:#141a22;--ink2:#4a5462;--muted:#6b7583;--line:#dfe3e8;--grid:#e6e9ed;--accent:#1747a6;--dot:#5b8ae0;--soft:rgba(91,138,224,.5)}
-@media (prefers-color-scheme:dark){:root{--bg:#121519;--card:#1c2027;--ink:#f1f3f6;--ink2:#c3cad3;--muted:#a3acb8;--line:#343b45;--grid:#2c323b;--accent:#ffb547;--dot:#6f9cf2;--soft:rgba(111,156,242,.6)}}
+:root{--bg:#fff;--card:#f3f5f8;--ink:#141a22;--ink2:#4a5462;--muted:#6b7583;--line:#dfe3e8;--grid:#e6e9ed;--accent:#1747a6;--trend:#e8590c;--dot:#2b6fe0;--soft:#2b6fe0}
+@media (prefers-color-scheme:dark){:root{--bg:#121519;--card:#1c2027;--ink:#f1f3f6;--ink2:#c3cad3;--muted:#a3acb8;--line:#343b45;--grid:#2c323b;--accent:#7fb0ff;--trend:#ffb547;--dot:#5c9dff;--soft:#5c9dff}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 main{max-width:760px;margin:0 auto;padding:16px}
@@ -32,8 +32,8 @@ svg{display:block;width:100%;height:auto;touch-action:pan-y}
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:8px;white-space:nowrap;display:none}
 .legend{color:var(--ink2);font-size:13px;display:flex;gap:14px;margin:4px 0 0}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--soft);margin-right:4px;vertical-align:-1px}
-.legend i.l{width:18px;height:3px;border-radius:0;background:var(--accent);vertical-align:3px}
-.legend i.o{background:none;border:1.5px solid var(--dot)}
+.legend i.l{width:18px;height:3px;border-radius:0;background:var(--trend);vertical-align:3px}
+.legend i.o{background:none;border:2px solid var(--dot)}
 table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
 th,td{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500}
 th:first-child,td:first-child{text-align:left}
@@ -178,10 +178,10 @@ function drawChart(){
   const keys=Object.keys(b).map(Number).sort((a,b)=>a-b);
   const pts=keys.map(k=>[x(new Date(Math.floor(k/100),k%100-1,15).getTime()),y(median(b[k]))]);
   const pl=pts.map(p=>p.map(v=>v.toFixed(1)).join(",")).join(" ");
-  const line=pts.length>1?`<polyline points="${pl}" fill="none" stroke="var(--bg)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${pl}" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`:"";
-  const r=ds.length>300?3.5:ds.length>80?4.5:5.5;
-  const dots=ds.map(d=>{const cx=x(toDate(d[0]).getTime()).toFixed(1),cy=y(d[1]).toFixed(1);return d[3]?`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--dot)" stroke-width="2"/>`:`<circle cx="${cx}" cy="${cy}" r="${r}" fill="var(--soft)"/>`}).join("");
-  const svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(C.name)} 전용 ${area}㎡ 실거래가">${g}${dots}${line}<line id="cross" class="grid" y1="${T}" y2="${H-B}" stroke-dasharray="3 3" visibility="hidden"/><circle id="hl" r="6" fill="var(--accent)" stroke="var(--bg)" stroke-width="2" visibility="hidden"/></svg>`;
+  const line=pts.length>1?`<polyline points="${pl}" fill="none" stroke="var(--bg)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${pl}" fill="none" stroke="var(--trend)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`:"";
+  const r=ds.length>300?3.5:ds.length>80?4.5:5.5,ring=ds.length>300?1:1.5;
+  const dots=ds.map(d=>{const cx=x(toDate(d[0]).getTime()).toFixed(1),cy=y(d[1]).toFixed(1);return d[3]?`<circle cx="${cx}" cy="${cy}" r="${r}" fill="var(--bg)" stroke="var(--dot)" stroke-width="2"/>`:`<circle cx="${cx}" cy="${cy}" r="${r}" fill="var(--dot)" stroke="var(--bg)" stroke-width="${ring}"/>`}).join("");
+  const svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(C.name)} 전용 ${area}㎡ 실거래가">${g}${dots}${line}<line id="cross" class="grid" y1="${T}" y2="${H-B}" stroke-dasharray="3 3" visibility="hidden"/><circle id="hl" r="7" fill="var(--trend)" stroke="var(--bg)" stroke-width="2" visibility="hidden"/></svg>`;
   box.querySelectorAll("svg").forEach(s=>s.remove());box.insertAdjacentHTML("afterbegin",svg);
   const s=box.querySelector("svg"),tip=$("tip"),xy=ds.map(d=>[x(toDate(d[0]).getTime()),y(d[1]),d]);
   const move=e=>{const rc=s.getBoundingClientRect(),px=(e.clientX-rc.left)*W/rc.width,py=(e.clientY-rc.top)*H/rc.height;
