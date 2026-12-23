@@ -98,6 +98,11 @@
 "date": "2026-11-14",
 "pct": 77,
 "price": 14900
+},
+{
+"date": "2026-12-23",
+"pct": 77,
+"price": 14900
 }
 ],
 "store": "닌텐도 e숍",
@@ -136,6 +141,11 @@
 "prices": [
 {
 "date": "2026-12-12",
+"pct": 81,
+"price": 9000
+},
+{
+"date": "2026-12-23",
 "pct": 81,
 "price": 9000
 }
@@ -188,6 +198,11 @@
 "date": "2026-12-12",
 "pct": 90,
 "price": 5260
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 5260
 }
 ],
 "store": "닌텐도 e숍",
@@ -211,6 +226,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 17400
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 17400
 }
@@ -276,6 +296,11 @@
 "prices": [
 {
 "date": "2026-11-08",
+"pct": 91,
+"price": 5580
+},
+{
+"date": "2026-12-23",
 "pct": 91,
 "price": 5580
 }
@@ -381,6 +406,21 @@
 "title": "테일즈 오브 베스페리아 REMASTER",
 "url": "https://store.nintendo.co.kr/70010000013581"
 },
+"ns-70010000013601": {
+"base": 41250,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/i/file_3_44.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 55,
+"price": 18500
+}
+],
+"store": "닌텐도 e숍",
+"title": "레미로어 ~소녀와 이세계와 마도서~",
+"url": "https://store.nintendo.co.kr/70010000013601"
+},
 "ns-70010000013625": {
 "base": 49800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/b/5b5a77457bb3d57ca4c810e014216a74fd41b6e025bc1ca564b3be4fed9738a1.jpg",
@@ -398,6 +438,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 65,
+"price": 17430
+},
+{
+"date": "2026-12-23",
 "pct": 65,
 "price": 17430
 }
@@ -438,6 +483,11 @@
 "prices": [
 {
 "date": "2026-12-12",
+"pct": 80,
+"price": 9960
+},
+{
+"date": "2026-12-23",
 "pct": 80,
 "price": 9960
 }
@@ -490,6 +540,11 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 20940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 20940
 }
 ],
 "store": "닌텐도 e숍",
@@ -520,6 +575,11 @@
 "date": "2026-11-21",
 "pct": 74,
 "price": 16880
+},
+{
+"date": "2026-12-23",
+"pct": 73,
+"price": 17400
 }
 ],
 "store": "닌텐도 e숍",
@@ -593,6 +653,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 82,
+"price": 13480
+},
+{
+"date": "2026-12-23",
 "pct": 82,
 "price": 13480
 }
@@ -699,6 +764,11 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 16320
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16320
 }
 ],
 "store": "닌텐도 e숍",
@@ -748,6 +818,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 75,
+"price": 12450
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 12450
 }
@@ -884,6 +959,11 @@
 "date": "2026-11-14",
 "pct": 91,
 "price": 5480
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 5980
 }
 ],
 "review": "육성 중독성 호평, 노가다 많다는 평",
@@ -928,6 +1008,21 @@
 "title": "나의 히어로 원즈 저스티스2",
 "url": "https://store.nintendo.co.kr/70010000018821"
 },
+"ns-70010000018834": {
+"base": 49800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/i/file_10_3.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 19920
+}
+],
+"store": "닌텐도 e숍",
+"title": "러브러브 스위츠 ~너와 나의 비밀 레시피~",
+"url": "https://store.nintendo.co.kr/70010000018834"
+},
 "ns-70010000019161": {
 "base": 59800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/4/540c873f96ce6b547f200baad90cf9c2fc2fa87e686855404aa5322b5f62b23a.jpg",
@@ -945,6 +1040,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 90,
+"price": 5980
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 5980
 }
@@ -1022,6 +1122,11 @@
 "date": "2026-11-14",
 "pct": 75,
 "price": 16200
+},
+{
+"date": "2026-12-23",
+"pct": 82,
+"price": 11660
 }
 ],
 "store": "닌텐도 e숍",
@@ -1070,6 +1175,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 90,
+"price": 5880
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 5880
 }
@@ -1174,6 +1284,11 @@
 "date": "2026-11-14",
 "pct": 80,
 "price": 11960
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11960
 }
 ],
 "store": "닌텐도 e숍",
@@ -1222,6 +1337,36 @@
 "title": "가면라이더 메모리 오브 히어로즈",
 "url": "https://store.nintendo.co.kr/70010000021858"
 },
+"ns-70010000022319": {
+"base": 64800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/_/i/_i_ii_.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 12960
+}
+],
+"store": "닌텐도 e숍",
+"title": "랑그릿사 I & II",
+"url": "https://store.nintendo.co.kr/70010000022319"
+},
+"ns-70010000022677": {
+"base": 48000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/9/29c50b84992a87596e438359c008461e16d50459a8eb84fee8eeda8dc3ef7cb2.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9600
+}
+],
+"store": "닌텐도 e숍",
+"title": "Sniper Elite 3 Ultimate Edition",
+"url": "https://store.nintendo.co.kr/70010000022677"
+},
 "ns-70010000022755": {
 "base": 59800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/i/file_122.jpg",
@@ -1257,6 +1402,21 @@
 "title": "디즈니 썸썸 페스티벌",
 "url": "https://store.nintendo.co.kr/70010000022755"
 },
+"ns-70010000023371": {
+"base": 59800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/6/f62f926bf9ebfdf0d6ca9b2b3dcc7c149738c2d1476fca262e31b774373d66dc.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17940
+}
+],
+"store": "닌텐도 e숍",
+"title": "마계전기 디스가이아4 Return",
+"url": "https://store.nintendo.co.kr/70010000023371"
+},
 "ns-70010000023989": {
 "base": 44800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/5/5505190a722ea8b9e042f5e54ceadd2cc64be4260a44ed6cb0dd14b266838c18_1.jpg",
@@ -1282,6 +1442,21 @@
 "title": "닌자 박스",
 "url": "https://store.nintendo.co.kr/70010000023989"
 },
+"ns-70010000024515": {
+"base": 49800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/_/4/_4__2_3.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 14940
+}
+],
+"store": "닌텐도 e숍",
+"title": "버블보블 4 프렌즈",
+"url": "https://store.nintendo.co.kr/70010000024515"
+},
 "ns-70010000025168": {
 "base": 59800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/1/41b4ce33c0e4548f7a66ae334d4568d5079c9846dce230ad766e1ee3cee4a165.jpg",
@@ -1299,6 +1474,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 17940
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 17940
 }
@@ -1326,6 +1506,11 @@
 "date": "2026-11-14",
 "pct": 80,
 "price": 9770
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9770
 }
 ],
 "store": "닌텐도 e숍",
@@ -1349,6 +1534,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 75,
+"price": 11000
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 11000
 }
@@ -1381,6 +1571,21 @@
 "store": "닌텐도 e숍",
 "title": "오버패스",
 "url": "https://store.nintendo.co.kr/70010000026627"
+},
+"ns-70010000026931": {
+"base": 48000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/a/9a815b22a72138638cc719fbdd513abc91366532db3a3157d9e374a85a45be60.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 7200
+}
+],
+"store": "닌텐도 e숍",
+"title": "Zombie Army Trilogy",
+"url": "https://store.nintendo.co.kr/70010000026931"
 },
 "ns-70010000027052": {
 "base": 43000,
@@ -1426,6 +1631,11 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 20940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 20940
 }
 ],
 "store": "닌텐도 e숍",
@@ -1449,6 +1659,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 16470
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 16470
 }
@@ -1501,6 +1716,11 @@
 "date": "2026-11-14",
 "pct": 80,
 "price": 9600
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 7200
 }
 ],
 "store": "닌텐도 e숍",
@@ -1551,6 +1771,11 @@
 "date": "2026-11-14",
 "pct": 80,
 "price": 9600
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 7200
 }
 ],
 "store": "닌텐도 e숍",
@@ -1621,6 +1846,11 @@
 "date": "2026-11-14",
 "pct": 81,
 "price": 17580
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 18400
 }
 ],
 "store": "닌텐도 e숍",
@@ -1727,6 +1957,21 @@
 "title": "에이오 테니스 2",
 "url": "https://store.nintendo.co.kr/70010000029878"
 },
+"ns-70010000029970": {
+"base": 44800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/n/i/nintendoeshop_banner_template_kr.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 13440
+}
+],
+"store": "닌텐도 e숍",
+"title": "오니가 우는 나라",
+"url": "https://store.nintendo.co.kr/70010000029970"
+},
 "ns-70010000030608": {
 "base": 49800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/0/801d0982dfa2aabe29c83016b3f85243b7e009b5a389610077ec1a19744d14ab.jpg",
@@ -1744,6 +1989,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 60,
+"price": 19920
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 19920
 }
@@ -1796,6 +2046,11 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 20340
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 20340
 }
 ],
 "store": "닌텐도 e숍",
@@ -1827,8 +2082,24 @@
 "title": "이모탈 렐름: 뱀파이어 워 (Immortal Realms: Vampire Wars)",
 "url": "https://store.nintendo.co.kr/70010000031907"
 },
+"ns-70010000031948": {
+"base": 59800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/4/e4e6c1aa80cbd00db03d580a76c76074b26bc624dbd45bfc627b5c41d9b96c15.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 71,
+"price": 17340
+}
+],
+"store": "닌텐도 e숍",
+"title": "MAD RAT DEAD",
+"url": "https://store.nintendo.co.kr/70010000031948"
+},
 "ns-70010000032837": {
 "base": 72000,
+"genre": "턴제 시뮬레이션 RPG",
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/2/0206a5b703d9cd314c2b2f4944ff2c137c479e315d1741a387d1bcf3be28916e.jpg",
 "platform": "Switch",
 "prices": [
@@ -1846,8 +2117,14 @@
 "date": "2026-12-12",
 "pct": 73,
 "price": 19280
+},
+{
+"date": "2026-12-23",
+"pct": 73,
+"price": 19280
 }
 ],
+"review": "분량이 아주 많다는 평, 난이도는 쉬운 편이라는 평",
 "store": "닌텐도 e숍",
 "title": "슈퍼로봇대전 30",
 "url": "https://store.nintendo.co.kr/70010000032837"
@@ -1871,11 +2148,31 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 17940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17940
 }
 ],
 "store": "닌텐도 e숍",
 "title": "목장이야기 올리브 타운과 희망의 대지",
 "url": "https://store.nintendo.co.kr/70010000033280"
+},
+"ns-70010000033793": {
+"base": 44800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/1/71cc5970e0968a20cc06241935ea8401b9da4d3ab9de58e61fb6d78142969637.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 13440
+}
+],
+"store": "닌텐도 e숍",
+"title": "제물과 눈의 세츠나",
+"url": "https://store.nintendo.co.kr/70010000033793"
 },
 "ns-70010000033888": {
 "base": 64900,
@@ -2032,6 +2329,21 @@
 "title": "Immortals Fenyx Rising",
 "url": "https://store.nintendo.co.kr/70010000034686"
 },
+"ns-70010000035241": {
+"base": 44800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/3/b3e24fc0ad7f118daa011ccea013723e7c06f8dba64fd2cab497e59e5ed66bab.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 13440
+}
+],
+"store": "닌텐도 e숍",
+"title": "로스트 스피어",
+"url": "https://store.nintendo.co.kr/70010000035241"
+},
 "ns-70010000035482": {
 "base": 59800,
 "genre": "리듬 게임",
@@ -2055,6 +2367,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 76,
+"price": 14380
+},
+{
+"date": "2026-12-23",
 "pct": 76,
 "price": 14380
 }
@@ -2213,6 +2530,21 @@
 "title": "Ni no Kuni™ II: Revenant Kingdom PRINCE'S EDITION",
 "url": "https://store.nintendo.co.kr/70010000037236"
 },
+"ns-70010000037289": {
+"base": 54800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/e/5e9336d8de7745aa4ef98372e52c4a5681aece77332efa0c74546155f683e2fa.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16440
+}
+],
+"store": "닌텐도 e숍",
+"title": "마계전기DISGAEA６",
+"url": "https://store.nintendo.co.kr/70010000037289"
+},
 "ns-70010000037351": {
 "base": 40700,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/5/4543f649bb9cf823a8402bfde55522ee154690a0ff387f8a5dbe0fceed65c8ed.jpg",
@@ -2242,6 +2574,21 @@
 "store": "닌텐도 e숍",
 "title": "Speed 3: Grand Prix 스피드 3: 그랑프리",
 "url": "https://store.nintendo.co.kr/70010000037351"
+},
+"ns-70010000037360": {
+"base": 41000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/a/bagel_-_eshop_banner_hero_banner__.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 10250
+}
+],
+"store": "닌텐도 e숍",
+"title": "Overcooked! All You Can Eat",
+"url": "https://store.nintendo.co.kr/70010000037360"
 },
 "ns-70010000037402": {
 "base": 49800,
@@ -2353,6 +2700,21 @@
 "title": "디즈니 매지컬 월드 2: 인챈티드 에디션",
 "url": "https://store.nintendo.co.kr/70010000037712"
 },
+"ns-70010000037741": {
+"base": 56000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/d/2d988d7b0287b447f9031ed2abfa410cdd2cf756a133f744aa33766e5944a585.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16800
+}
+],
+"store": "닌텐도 e숍",
+"title": "R-TYPE FINAL2",
+"url": "https://store.nintendo.co.kr/70010000037741"
+},
 "ns-70010000037814": {
 "base": 64800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/2/e21532a540c5278103c446a83b3ce2b4614dbe1e68f15a54a929adb65cb1585c.jpg",
@@ -2370,6 +2732,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 19440
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 19440
 }
@@ -2422,6 +2789,11 @@
 "date": "2026-11-14",
 "pct": 80,
 "price": 10000
+},
+{
+"date": "2026-12-23",
+"pct": 96,
+"price": 2000
 }
 ],
 "store": "닌텐도 e숍",
@@ -2452,6 +2824,21 @@
 "store": "닌텐도 e숍",
 "title": "ASSASSIN’S CREED® THE EZIO COLLECTION",
 "url": "https://store.nintendo.co.kr/70010000038688"
+},
+"ns-70010000039677": {
+"base": 54800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/a/4adcaff6105fbada194c6ceeaa18297bee13ad4bd0648f72ab90995f90af15c0.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16440
+}
+],
+"store": "닌텐도 e숍",
+"title": "void tRrLM(); //보이드 테라리움",
+"url": "https://store.nintendo.co.kr/70010000039677"
 },
 "ns-70010000039786": {
 "base": 45500,
@@ -2522,6 +2909,11 @@
 "date": "2026-11-14",
 "pct": 60,
 "price": 16800
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 16800
 }
 ],
 "store": "닌텐도 e숍",
@@ -2572,11 +2964,31 @@
 "date": "2026-11-14",
 "pct": 60,
 "price": 16800
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 16800
 }
 ],
 "store": "닌텐도 e숍",
 "title": "영웅전설 섬의 궤적 II: Kai -The Erebonian Civil War-",
 "url": "https://store.nintendo.co.kr/70010000040394"
+},
+"ns-70010000040404": {
+"base": 44800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/e/3ea6dc994c120a031cad8c07e03e28c78d258bf3f102fc49136db4209cf00278.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 13440
+}
+],
+"store": "닌텐도 e숍",
+"title": "소닉 프론티어",
+"url": "https://store.nintendo.co.kr/70010000040404"
 },
 "ns-70010000041113": {
 "base": 52800,
@@ -2595,6 +3007,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 65,
+"price": 18480
+},
+{
+"date": "2026-12-23",
 "pct": 65,
 "price": 18480
 }
@@ -2622,6 +3039,11 @@
 "date": "2026-11-14",
 "pct": 75,
 "price": 12380
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9900
 }
 ],
 "store": "닌텐도 e숍",
@@ -2642,6 +3064,11 @@
 "date": "2026-11-11",
 "pct": 80,
 "price": 13330
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 6660
 }
 ],
 "store": "닌텐도 e숍",
@@ -2695,6 +3122,21 @@
 "title": "디지몬 서바이브",
 "url": "https://store.nintendo.co.kr/70010000042188"
 },
+"ns-70010000042348": {
+"base": 46400,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/7/875a656d7caf7c1a1dec74522943fcf06eb700fa8ccc94cd36b4c3c192f29109.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 18560
+}
+],
+"store": "닌텐도 e숍",
+"title": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+"url": "https://store.nintendo.co.kr/70010000042348"
+},
 "ns-70010000042394": {
 "base": 59800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/4/a4a0d99438540ce19e0fc084f516a1ece5a39199f055768f52e70052b45d0f05.jpg",
@@ -2714,11 +3156,31 @@
 "date": "2026-11-14",
 "pct": 88,
 "price": 6980
+},
+{
+"date": "2026-12-23",
+"pct": 88,
+"price": 7170
 }
 ],
 "store": "닌텐도 e숍",
 "title": "디지몬 월드 넥스트 오더",
 "url": "https://store.nintendo.co.kr/70010000042394"
+},
+"ns-70010000042432": {
+"base": 49800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/2/e26c396817990b771bd1ef5b92bb85c275f9306975649cebe08484b6d8f53221.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 14940
+}
+],
+"store": "닌텐도 e숍",
+"title": "나쁜 왕과 훌륭한 용사",
+"url": "https://store.nintendo.co.kr/70010000042432"
 },
 "ns-70010000042722": {
 "base": 71300,
@@ -2747,7 +3209,7 @@
 },
 "ns-70010000043097": {
 "base": 69800,
-"genre": "턴제 JRPG",
+"genre": "턴제 RPG",
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/0/206a3b6840d9f5a709db879bdf003de07b184b8065473a0447eb2ed3b350fee7.jpg",
 "platform": "Switch",
 "prices": [
@@ -2770,9 +3232,14 @@
 "date": "2026-11-21",
 "pct": 70,
 "price": 20940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 20940
 }
 ],
-"review": "휴대용으로 하기 좋다는 평",
+"review": "분량·스토리 극찬, 길어서 반복된다는 평도",
 "store": "닌텐도 e숍",
 "title": "페르소나5 더 로열 (PERSONA5 THE ROYAL)",
 "url": "https://store.nintendo.co.kr/70010000043097"
@@ -2791,6 +3258,11 @@
 "date": "2026-11-11",
 "pct": 70,
 "price": 16440
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 5480
 }
 ],
 "store": "닌텐도 e숍",
@@ -2879,6 +3351,11 @@
 "date": "2026-12-12",
 "pct": 75,
 "price": 12450
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 12450
 }
 ],
 "review": "스토리·대사 극찬이라는 평",
@@ -2898,6 +3375,11 @@
 },
 {
 "date": "2026-11-11",
+"pct": 70,
+"price": 23340
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 23340
 }
@@ -2977,6 +3459,11 @@
 "date": "2026-12-12",
 "pct": 75,
 "price": 11450
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 11450
 }
 ],
 "store": "닌텐도 e숍",
@@ -3000,6 +3487,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 75,
+"price": 11450
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 11450
 }
@@ -3052,6 +3544,21 @@
 "store": "닌텐도 e숍",
 "title": "데몬 게이즈 엑스트라（DEMON GAZE EXTRA）",
 "url": "https://store.nintendo.co.kr/70010000045821"
+},
+"ns-70010000046063": {
+"base": 59800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/7/e7c02638bd0c61f59fdd1882637d1d5a043fe746039670268139f73b21377675.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11960
+}
+],
+"store": "닌텐도 e숍",
+"title": "Zombie Army 4: Dead War",
+"url": "https://store.nintendo.co.kr/70010000046063"
 },
 "ns-70010000046716": {
 "base": 45000,
@@ -3107,6 +3614,21 @@
 "store": "닌텐도 e숍",
 "title": "테일즈 오브 심포니아 리마스터",
 "url": "https://store.nintendo.co.kr/70010000047263"
+},
+"ns-70010000047654": {
+"base": 59800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/4/d4ad4011debbc4cea4bab8aa2b6f8d50baf96a659b48cd3e1af2ec12cd02270a.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 83,
+"price": 10000
+}
+],
+"store": "닌텐도 e숍",
+"title": "COTTOn Rock'n'Roll　-SUPERLLATIVE NIGHT DREAMS-",
+"url": "https://store.nintendo.co.kr/70010000047654"
 },
 "ns-70010000048047": {
 "base": 59800,
@@ -3202,6 +3724,11 @@
 "date": "2026-11-14",
 "pct": 60,
 "price": 19920
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 19920
 }
 ],
 "store": "닌텐도 e숍",
@@ -3233,8 +3760,24 @@
 "title": "Super Mega Baseball™ 4 Standard Edition",
 "url": "https://store.nintendo.co.kr/70010000048938"
 },
+"ns-70010000048975": {
+"base": 59800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/0/c0aa4b58614a091b8b9a2fb39358d7bb8bbceb190429821e15a960b1de02ff94.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17940
+}
+],
+"store": "닌텐도 e숍",
+"title": "콥스 이터 모험가의 밥상",
+"url": "https://store.nintendo.co.kr/70010000048975"
+},
 "ns-70010000049038": {
 "base": 64800,
+"genre": "레고 액션 어드벤처",
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/5/e52844f237f452c187db5daec14c3300f45d7be100c1dcff88c7188c8b9b48a9_7.jpg",
 "platform": "Switch",
 "prices": [
@@ -3247,8 +3790,14 @@
 "date": "2026-11-11",
 "pct": 85,
 "price": 9720
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 6480
 }
 ],
+"review": "혼자 하기엔 무난, 둘이 하면 화면이 끊긴다는 평",
 "store": "닌텐도 e숍",
 "title": "LEGO® Star Wars™: 스카이워커 사가 (The Skywalker Saga)",
 "url": "https://store.nintendo.co.kr/70010000049038"
@@ -3260,6 +3809,11 @@
 "prices": [
 {
 "date": "2026-12-12",
+"pct": 70,
+"price": 12600
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 12600
 }
@@ -3334,11 +3888,31 @@
 "date": "2026-11-14",
 "pct": 63,
 "price": 18500
+},
+{
+"date": "2026-12-23",
+"pct": 63,
+"price": 18500
 }
 ],
 "store": "닌텐도 e숍",
 "title": "Valis: The Fantasm Soldier Collection",
 "url": "https://store.nintendo.co.kr/70010000050033"
+},
+"ns-70010000050042": {
+"base": 42000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/2/7239b3315c7b6a558d22191d1d4f78f37ff32175d06470365876eb73efe83ae7_1678781497.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 8400
+}
+],
+"store": "닌텐도 e숍",
+"title": "안개탐정Tales of the Neon Sea",
+"url": "https://store.nintendo.co.kr/70010000050042"
 },
 "ns-70010000050213": {
 "base": 48700,
@@ -3463,6 +4037,11 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 14940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 14940
 }
 ],
 "store": "닌텐도 e숍",
@@ -3519,6 +4098,21 @@
 "title": "레고® 닌자고® 무비 비디오 게임 [The LEGO® NINJAGO® Movie Videogame]",
 "url": "https://store.nintendo.co.kr/70010000050982"
 },
+"ns-70010000051111": {
+"base": 43800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/7/07289b2695bfa49115d02cd961a86fe56a415a11b918fdab8bba5fc23fb7a332.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 8760
+}
+],
+"store": "닌텐도 e숍",
+"title": "나유타의 궤적 아드 아스트라",
+"url": "https://store.nintendo.co.kr/70010000051111"
+},
 "ns-70010000053746": {
 "base": 44800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/1/81cfbde8cbd51e8174006219a9982b8834443db4947c4ef2f13cb425664718cd_1684224962.jpg",
@@ -3536,6 +4130,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 60,
+"price": 17920
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 17920
 }
@@ -3638,6 +4237,36 @@
 "store": "닌텐도 e숍",
 "title": "울트라 괴수 몬스터팜(Ultra Kaiju Monster Rancher)",
 "url": "https://store.nintendo.co.kr/70010000054032"
+},
+"ns-70010000054039": {
+"base": 43200,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/a/2ad8ca8de06091a5d5e777968d930b49f7a337936868ec814c9fb3bcfc679911.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 8640
+}
+],
+"store": "닌텐도 e숍",
+"title": "Dovetail Games Bassmaster® Fishing 2022: Super Deluxe Edition",
+"url": "https://store.nintendo.co.kr/70010000054039"
+},
+"ns-70010000054077": {
+"base": 54800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/6/8647261ba33927fa8ae601518751065f38105f8cd405ab398dc23904c1bd6dd4.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16440
+}
+],
+"store": "닌텐도 e숍",
+"title": "요마와리 3: 떠도는 밤",
+"url": "https://store.nintendo.co.kr/70010000054077"
 },
 "ns-70010000054133": {
 "base": 49800,
@@ -3932,6 +4561,11 @@
 "date": "2026-12-12",
 "pct": 75,
 "price": 17450
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 17450
 }
 ],
 "store": "닌텐도 e숍",
@@ -3957,11 +4591,31 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 17940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17940
 }
 ],
 "store": "닌텐도 e숍",
 "title": "LOOP8 루프 에이트",
 "url": "https://store.nintendo.co.kr/70010000057440"
+},
+"ns-70010000057896": {
+"base": 69800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/3/13f9459ab549b6054fb00ac9f684fb588c341cc38124372ba16ed1e5093d5435_1680638485.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 86,
+"price": 10000
+}
+],
+"store": "닌텐도 e숍",
+"title": "BUCCANYAR",
+"url": "https://store.nintendo.co.kr/70010000057896"
 },
 "ns-70010000057982": {
 "base": 41800,
@@ -3982,6 +4636,11 @@
 "date": "2026-11-14",
 "pct": 55,
 "price": 18810
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 12540
 }
 ],
 "store": "닌텐도 e숍",
@@ -4005,6 +4664,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 96,
+"price": 1990
+},
+{
+"date": "2026-12-23",
 "pct": 96,
 "price": 1990
 }
@@ -4038,6 +4702,21 @@
 "title": "WRC 제너레이션 - FIA 월드 랠리 챔피언십",
 "url": "https://store.nintendo.co.kr/70010000058667"
 },
+"ns-70010000058856": {
+"base": 79800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/3/33006dbf7e959c81cc5aaee871ce3100504d1419a1da0f998a777b8d590d922c_1678781560.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 7980
+}
+],
+"store": "닌텐도 e숍",
+"title": "Fitness Boxing Fist of the North Star",
+"url": "https://store.nintendo.co.kr/70010000058856"
+},
 "ns-70010000059043": {
 "base": 44800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/c/2c1b2483461cd0ece56a28a0fa9b52d451b5a0ecf6fdade50aed3b22b6c108a1_1680638498.jpg",
@@ -4055,6 +4734,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 13440
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 13440
 }
@@ -4080,6 +4764,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 17940
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 17940
 }
@@ -4152,6 +4841,11 @@
 "date": "2026-12-12",
 "pct": 80,
 "price": 9800
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9800
 }
 ],
 "store": "닌텐도 e숍",
@@ -4170,6 +4864,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 70,
+"price": 12500
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 12500
 }
@@ -4273,6 +4972,11 @@
 "date": "2026-11-11",
 "pct": 90,
 "price": 7980
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 7980
 }
 ],
 "review": "호그와트 구현 호평, 후반 반복적이란 평",
@@ -4346,6 +5050,11 @@
 "date": "2026-12-12",
 "pct": 75,
 "price": 17450
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 17450
 }
 ],
 "store": "닌텐도 e숍",
@@ -4354,7 +5063,7 @@
 },
 "ns-70010000064542": {
 "base": 59800,
-"genre": "라이프 어드벤처",
+"genre": "미니게임 어드벤처",
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/b/abe84eb5ad477161f4ec561d7bb95944fe9bf452ae60306b69a20123f2be5947.jpg",
 "platform": "Switch",
 "prices": [
@@ -4377,9 +5086,14 @@
 "date": "2026-12-12",
 "pct": 75,
 "price": 14780
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 14780
 }
 ],
-"review": "원작 팬용, 미니게임은 좋고 본편은 얇다는 평",
+"review": "원작 팬에게 좋다는 평, 미니게임은 금방 반복된다는 평",
 "store": "닌텐도 e숍",
 "title": "스파이 패밀리 오퍼레이션 다이어리",
 "url": "https://store.nintendo.co.kr/70010000064542"
@@ -4403,11 +5117,31 @@
 "date": "2026-11-14",
 "pct": 75,
 "price": 12380
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9900
 }
 ],
 "store": "닌텐도 e숍",
 "title": "Solar Ash",
 "url": "https://store.nintendo.co.kr/70010000064572"
+},
+"ns-70010000065230": {
+"base": 40000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/d/5/d50df836b4e0ecb88ffcbf52839e119b3b5a0bb04531c8b43a9767ccb5e79887_1697098316.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 20000
+}
+],
+"store": "닌텐도 e숍",
+"title": "Animal Hospital",
+"url": "https://store.nintendo.co.kr/70010000065230"
 },
 "ns-70010000065374": {
 "base": 48800,
@@ -4530,6 +5264,11 @@
 "date": "2026-11-11",
 "pct": 85,
 "price": 6120
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 6120
 }
 ],
 "store": "닌텐도 e숍",
@@ -4580,6 +5319,11 @@
 "date": "2026-11-11",
 "pct": 60,
 "price": 19920
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 19920
 }
 ],
 "store": "닌텐도 e숍",
@@ -4605,11 +5349,31 @@
 "date": "2026-11-14",
 "pct": 65,
 "price": 14980
+},
+{
+"date": "2026-12-23",
+"pct": 65,
+"price": 14980
 }
 ],
 "store": "닌텐도 e숍",
 "title": "구혼의 쿠온",
 "url": "https://store.nintendo.co.kr/70010000068796"
+},
+"ns-70010000068798": {
+"base": 52800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/1/e17ed13b4eebc834ff5ffd01fe283253d7724eba2db6bd6634ad42ece02d9434_1698394313.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 65,
+"price": 18480
+}
+],
+"store": "닌텐도 e숍",
+"title": "환일의 요하네 -BLAZE in the DEEPBLUE-",
+"url": "https://store.nintendo.co.kr/70010000068798"
 },
 "ns-70010000068985": {
 "base": 59800,
@@ -4677,6 +5441,21 @@
 "store": "닌텐도 e숍",
 "title": "건담 브레이커 4",
 "url": "https://store.nintendo.co.kr/70010000072351"
+},
+"ns-70010000072851": {
+"base": 42000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/6/e62fc436fb7d9c598f808d6056a51e60376d8abd77c20e2613c60d0cb48634e7_1712650407.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 16800
+}
+],
+"store": "닌텐도 e숍",
+"title": "C.A.R.D.S. RPG: The Misty Battlefield",
+"url": "https://store.nintendo.co.kr/70010000072851"
 },
 "ns-70010000072950": {
 "base": 49800,
@@ -4783,6 +5562,21 @@
 "title": "에이스 컴뱃 7: 스카이즈 언노운 디럭스 에디션（ACE COMBAT™7: SKIES UNKNOWN DELUXE EDITION）",
 "url": "https://store.nintendo.co.kr/70010000074353"
 },
+"ns-70010000076068": {
+"base": 42900,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/7/67da325aa5572c965a2e470bab261273b269a83e1f29ad9d09a0194e7eefcfaa.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 67,
+"price": 14150
+}
+],
+"store": "닌텐도 e숍",
+"title": "GYLT",
+"url": "https://store.nintendo.co.kr/70010000076068"
+},
 "ns-70010000077389": {
 "base": 54800,
 "img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/a/1a42108b5573691b59d9f4d4cb8b36fb6e86ddabaad8f06d180195aeb4607e43.jpg",
@@ -4822,11 +5616,46 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 16440
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16440
 }
 ],
 "store": "닌텐도 e숍",
 "title": "파마기아 (FARMAGIA)",
 "url": "https://store.nintendo.co.kr/70010000078252"
+},
+"ns-70010000078299": {
+"base": 47600,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/4/240603_hlr_untitled-1.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9520
+}
+],
+"store": "닌텐도 e숍",
+"title": "Hot Lap Racing",
+"url": "https://store.nintendo.co.kr/70010000078299"
+},
+"ns-70010000078365": {
+"base": 40910,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/9/19f2af8ffe1fadddae53257204194c8024a8e93dee31813ad3583a71cf6efaaa.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 8180
+}
+],
+"store": "닌텐도 e숍",
+"title": "34 Sports Games - World Edition",
+"url": "https://store.nintendo.co.kr/70010000078365"
 },
 "ns-70010000078409": {
 "base": 49800,
@@ -4852,6 +5681,21 @@
 "store": "닌텐도 e숍",
 "title": "가든 라이프: 코지 시뮬레이터 (Garden Life: A Cozy Simulator)",
 "url": "https://store.nintendo.co.kr/70010000078409"
+},
+"ns-70010000078519": {
+"base": 41590,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/d/ad2d0c4ab675e5e651e6cef578944643fcf32377f0c52a9a4cd1726509e87c13.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 6230
+}
+],
+"store": "닌텐도 e숍",
+"title": "Fantasy Friends: Dream Worlds",
+"url": "https://store.nintendo.co.kr/70010000078519"
 },
 "ns-70010000078837": {
 "base": 41500,
@@ -4882,6 +5726,21 @@
 "store": "닌텐도 e숍",
 "title": "Celestia: Chain of Fate",
 "url": "https://store.nintendo.co.kr/70010000078837"
+},
+"ns-70010000081868": {
+"base": 54800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/e/ae5b38b0a3ab4db5d062d7a378a57cabbb182a5a832c695bcba9c932371a6c48.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 8220
+}
+],
+"store": "닌텐도 e숍",
+"title": "Monster Jam™ Showdown",
+"url": "https://store.nintendo.co.kr/70010000081868"
 },
 "ns-70010000082555": {
 "base": 42000,
@@ -4957,11 +5816,31 @@
 "date": "2026-12-12",
 "pct": 75,
 "price": 10000
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 10000
 }
 ],
 "store": "닌텐도 e숍",
 "title": "Tintin 기자 : 파라오의 시가 (Tintin Reporter - Cigars of the Pharaoh)",
 "url": "https://store.nintendo.co.kr/70010000086037"
+},
+"ns-70010000086063": {
+"base": 40000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/9/59d1846206b6d758c77f62f44c6357ee838920e5e566a3386736dc5ad0825f1e.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 12000
+}
+],
+"store": "닌텐도 e숍",
+"title": "Raiden NOVA",
+"url": "https://store.nintendo.co.kr/70010000086063"
 },
 "ns-70010000086196": {
 "base": 55400,
@@ -4975,6 +5854,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 80,
+"price": 11000
+},
+{
+"date": "2026-12-23",
 "pct": 80,
 "price": 11000
 }
@@ -5070,6 +5954,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 75,
+"price": 12280
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 12280
 }
@@ -5197,11 +6086,31 @@
 "date": "2026-11-14",
 "pct": 60,
 "price": 19920
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 19920
 }
 ],
 "store": "닌텐도 e숍",
 "title": "소닉×섀도우 제너레이션즈",
 "url": "https://store.nintendo.co.kr/70010000095836"
+},
+"ns-70010000096317": {
+"base": 75800,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/4/b45caac72205b1acaf9393656868c9d4c9c7f5dfd33ee0116cef925e640bee25_1.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 22740
+}
+],
+"store": "닌텐도 e숍",
+"title": "DAEMON X MACHINA TITANIC SCION",
+"url": "https://store.nintendo.co.kr/70010000096317"
 },
 "ns-70010000096883": {
 "base": 54800,
@@ -5252,6 +6161,11 @@
 "date": "2026-11-14",
 "pct": 67,
 "price": 19730
+},
+{
+"date": "2026-12-23",
+"pct": 84,
+"price": 9560
 }
 ],
 "store": "닌텐도 e숍",
@@ -5302,11 +6216,31 @@
 "date": "2026-11-14",
 "pct": 82,
 "price": 8960
+},
+{
+"date": "2026-12-23",
+"pct": 82,
+"price": 8960
 }
 ],
 "store": "닌텐도 e숍",
 "title": "FINAL FANTASY VII REMAKE INTERGRADE",
 "url": "https://store.nintendo.co.kr/70010000100833"
+},
+"ns-70010000105581": {
+"base": 48890,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/b/ebc4ade9276ada8328e0098344af8da84aefb4cb88478a5973921b716beb5375.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 12220
+}
+],
+"store": "닌텐도 e숍",
+"title": "PGA TOUR 2K25",
+"url": "https://store.nintendo.co.kr/70010000105581"
 },
 "ns-70010000105628": {
 "base": 42990,
@@ -5325,6 +6259,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 60,
+"price": 17190
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 17190
 }
@@ -5352,6 +6291,11 @@
 "date": "2026-12-12",
 "pct": 60,
 "price": 17990
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 17990
 }
 ],
 "store": "닌텐도 e숍",
@@ -5375,6 +6319,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 60,
+"price": 17990
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 17990
 }
@@ -5402,11 +6351,31 @@
 "date": "2026-11-14",
 "pct": 85,
 "price": 9420
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 9420
 }
 ],
 "store": "닌텐도 e숍",
 "title": "FINAL FANTASY VII REBIRTH",
 "url": "https://store.nintendo.co.kr/70010000112486"
+},
+"ns-70010000122317": {
+"base": 40000,
+"img": "https://store.nintendo.co.kr/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/0/00f1fc4d636515d2e12f945a8caec43a6642bb7c27d078aefd94592f4a6d8b28_1.jpg",
+"platform": "Switch",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 20000
+}
+],
+"store": "닌텐도 e숍",
+"title": "Dark Auction - Nintendo Switch 2 Edition",
+"url": "https://store.nintendo.co.kr/70010000122317"
 },
 "ns-70010000135565": {
 "base": 49900,
@@ -5420,6 +6389,11 @@
 },
 {
 "date": "2026-12-12",
+"pct": 98,
+"price": 1000
+},
+{
+"date": "2026-12-23",
 "pct": 98,
 "price": 1000
 }
@@ -5492,6 +6466,11 @@
 "date": "2026-11-14",
 "pct": 70,
 "price": 20940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 20940
 }
 ],
 "store": "닌텐도 e숍",
@@ -5515,6 +6494,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 20940
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 20940
 }
@@ -5582,6 +6566,11 @@
 },
 {
 "date": "2026-11-14",
+"pct": 70,
+"price": 16440
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 16440
 }
@@ -5680,6 +6669,21 @@
 "title": "Tom Clancy's The Division - Digital Standard Edition",
 "url": "https://store.playstation.com/ko-kr/product/EP0001-CUSA01262_00-ASIA000000000006"
 },
+"ps-ep0001-cusa01262_00-thedivisionde000": {
+"base": 59000,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2122/27f21f2c9e1f0d2c18e9449e931c4fcffa49fecd279b452a.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11800
+}
+],
+"store": "PS스토어",
+"title": "톰 클랜시의 더 디비전 - 데피니티브 에디션",
+"url": "https://store.playstation.com/ko-kr/product/EP0001-CUSA01262_00-THEDIVISIONDE000"
+},
 "ps-ep0001-cusa02376_00-ac4acunacsynemea": {
 "base": 106000,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202405/1404/686ba0c69fd95986121fa96ff3e42e3cfabc62435ddd3301.png",
@@ -5702,6 +6706,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 75,
+"price": 26500
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 26500
 }
@@ -5732,6 +6741,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 70,
+"price": 16500
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 16500
 }
@@ -5824,6 +6838,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 17000
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 17000
 }
 ],
 "store": "PS스토어",
@@ -5884,6 +6903,11 @@
 "date": "2026-11-28",
 "pct": 85,
 "price": 13500
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 13500
 }
 ],
 "store": "PS스토어",
@@ -5912,6 +6936,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 85,
+"price": 9300
+},
+{
+"date": "2026-12-23",
 "pct": 85,
 "price": 9300
 }
@@ -5974,6 +7003,11 @@
 "date": "2026-11-28",
 "pct": 70,
 "price": 10500
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 10500
 }
 ],
 "store": "PS스토어",
@@ -6032,6 +7066,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 85,
+"price": 9900
+},
+{
+"date": "2026-12-23",
 "pct": 85,
 "price": 9900
 }
@@ -6094,6 +7133,11 @@
 "date": "2026-11-28",
 "pct": 85,
 "price": 14850
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 14850
 }
 ],
 "store": "PS스토어",
@@ -6147,6 +7191,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 85,
+"price": 14850
+},
+{
+"date": "2026-12-23",
 "pct": 85,
 "price": 14850
 }
@@ -6207,6 +7256,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 80,
+"price": 13200
+},
+{
+"date": "2026-12-23",
 "pct": 80,
 "price": 13200
 }
@@ -6294,6 +7348,11 @@
 "date": "2026-11-28",
 "pct": 80,
 "price": 23800
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 23800
 }
 ],
 "store": "PS스토어",
@@ -6354,6 +7413,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 8750
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 7000
 }
 ],
 "store": "PS스토어",
@@ -6385,6 +7449,11 @@
 "date": "2026-11-28",
 "pct": 85,
 "price": 10800
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 7200
 }
 ],
 "review": "3부작 한 번에 하기 좋다는 평, 1편 조작은 옛날 느낌이라는 평",
@@ -6424,6 +7493,21 @@
 "title": "Castlevania Requiem:Symphony of the Night ＆ Rondo of Blood",
 "url": "https://store.playstation.com/ko-kr/product/EP0101-CUSA13590_00-ASIA000000000000"
 },
+"ps-ep0114-cusa05179_00-kfgame0000000001": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1113/yMqKCbhbYRuFvXyBUKdXlA8N.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 3480
+}
+],
+"store": "PS스토어",
+"title": "Killing Floor 2",
+"url": "https://store.playstation.com/ko-kr/product/EP0114-CUSA05179_00-KFGAME0000000001"
+},
 "ps-ep0114-cusa05179_00-ultied0000000000": {
 "base": 79800,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1912/Ja4yD4kA97RoOtjCblWbhx9H.png",
@@ -6453,6 +7537,21 @@
 "store": "PS스토어",
 "title": "Killing Floor 2 - Ultimate Edition",
 "url": "https://store.playstation.com/ko-kr/product/EP0114-CUSA05179_00-ULTIED0000000000"
+},
+"ps-ep0114-ppsa01862_00-maneater00000001": {
+"base": 44800,
+"img": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA14538_00/7/i_1dbc60bd015bfb1ecb0990b9484ad19b4ba86ea0e8d183138bfbf89d78d18d98/i/icon0.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 6720
+}
+],
+"store": "PS스토어",
+"title": "Maneater PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/EP0114-PPSA01862_00-MANEATER00000001"
 },
 "ps-ep0114-ppsa01862_00-mantruthbundle00": {
 "base": 54800,
@@ -6538,6 +7637,11 @@
 "date": "2026-11-18",
 "pct": 65,
 "price": 16030
+},
+{
+"date": "2026-12-23",
+"pct": 67,
+"price": 15114
 }
 ],
 "store": "PS스토어",
@@ -6600,11 +7704,46 @@
 "date": "2026-11-28",
 "pct": 85,
 "price": 8715
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 8715
 }
 ],
 "store": "PS스토어",
 "title": "LEGO® Harry Potter™ Collection",
 "url": "https://store.playstation.com/ko-kr/product/EP1018-PPSA22946_00-HARRYPOTTER17000"
+},
+"ps-ep1805-ppsa12544_00-hksilksongps5000": {
+"base": 25800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2503/a560ebf6368c109fb1d883bb2231f5ca2597e9aec435d742.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 25,
+"price": 19350
+}
+],
+"store": "PS스토어",
+"title": "Hollow Knight: Silksong",
+"url": "https://store.playstation.com/ko-kr/product/EP1805-PPSA12544_00-HKSILKSONGPS5000"
+},
+"ps-ep2145-ppsa03333_00-6764284395353561": {
+"base": 44800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2514/UNCbgYxFPUf0W37mUwfHEAP4.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 11200
+}
+],
+"store": "PS스토어",
+"title": "Nobody Saves the World + Frozen Hearth 번들",
+"url": "https://store.playstation.com/ko-kr/product/EP2145-PPSA03333_00-6764284395353561"
 },
 "ps-ep2145-ppsa03333_00-9677515631057326": {
 "base": 27800,
@@ -6630,6 +7769,11 @@
 "date": "2026-11-18",
 "pct": 70,
 "price": 8340
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 6950
 }
 ],
 "store": "PS스토어",
@@ -6665,6 +7809,96 @@
 "store": "PS스토어",
 "title": "쥬라기 월드 에볼루션 2: 디럭스 에디션",
 "url": "https://store.playstation.com/ko-kr/product/EP2377-PPSA03286_00-7656201194715564"
+},
+"ps-ep2377-ppsa03286_00-jwevolution2aaaa": {
+"base": 64800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202107/2708/3nFPfpiESryGz7lr73acKrlz.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 16200
+}
+],
+"store": "PS스토어",
+"title": "쥬라기 월드 에볼루션 2",
+"url": "https://store.playstation.com/ko-kr/product/EP2377-PPSA03286_00-JWEVOLUTION2AAAA"
+},
+"ps-ep2377-ppsa03286_00-psdominionbundle": {
+"base": 89800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2912/CpZi4XhHWcLtJZ3aGet9c9gV.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 17960
+}
+],
+"store": "PS스토어",
+"title": "쥬라기 월드 에볼루션 2: 도미니언 번들",
+"url": "https://store.playstation.com/ko-kr/product/EP2377-PPSA03286_00-PSDOMINIONBUNDLE"
+},
+"ps-ep2483-cusa05967_00-rhsddps4000000ae": {
+"base": 42000,
+"img": "https://image.api.playstation.com/vulcan/img/cfn/11307H5sbxT_ZNq1HxQfxB3TTzQ091tZMMwsv8jvAqptQ1jk1DsI4MK8-qp_PfzSUBXgwdV45roz0K71uRwo0pHALCERrp-i.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 12600
+}
+],
+"store": "PS스토어",
+"title": "다키스트 던전 : 엔세스트럴 에디션 (한국어, 중국어(간체자))",
+"url": "https://store.playstation.com/ko-kr/product/EP2483-CUSA05967_00-RHSDDPS4000000AE"
+},
+"ps-ep2483-cusa05967_00-rhsddps4bnd00001": {
+"base": 27000,
+"img": "https://image.api.playstation.com/cdn/UP2619/CUSA05254_00/uYDGxnU7jjAybziaU1ZYl1wELfpJj7Ia.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 4050
+}
+],
+"store": "PS스토어",
+"title": "다키스트 던전 (한국어, 중국어(간체자))",
+"url": "https://store.playstation.com/ko-kr/product/EP2483-CUSA05967_00-RHSDDPS4BND00001"
+},
+"ps-ep2520-ppsa19417_00-0407635045707470": {
+"base": 22800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202403/2510/0453d14e7b057b8d721a5aa9ba8fa169915445ff610ff467.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 40,
+"price": 13680
+}
+],
+"store": "PS스토어",
+"title": "Core Keeper",
+"url": "https://store.playstation.com/ko-kr/product/EP2520-PPSA19417_00-0407635045707470"
+},
+"ps-ep2907-ppsa24864_00-0657719756865376": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1110/b0815b75af7073ee06d73f71eef4d84f8b1c64b07a34cb53.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 13920
+}
+],
+"store": "PS스토어",
+"title": "The Midnight Walk",
+"url": "https://store.playstation.com/ko-kr/product/EP2907-PPSA24864_00-0657719756865376"
 },
 "ps-ep3617-ppsa05592_00-road96gen9game00": {
 "base": 22800,
@@ -6901,6 +8135,11 @@
 "date": "2026-11-18",
 "pct": 85,
 "price": 7470
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 4980
 }
 ],
 "review": "염동력 전투·분위기 호평, 길 찾기 헷갈린다는 평",
@@ -6960,6 +8199,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 90,
+"price": 2930
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 2930
 }
@@ -7052,6 +8296,11 @@
 "date": "2026-11-18",
 "pct": 80,
 "price": 5560
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 5560
 }
 ],
 "store": "PS스토어",
@@ -7088,6 +8337,21 @@
 "title": "Kingdom Come: Deliverance - Saga Bundle",
 "url": "https://store.playstation.com/ko-kr/product/EP4062-PPSA21704_00-KCDSAGAGAMEBSIEE"
 },
+"ps-ep4062-ppsa21704_00-kingdom2goldsiee": {
+"base": 99800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202510/3014/75f3538bc7965480f3e561221250f656b9a9c9e276a816ec.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 29940
+}
+],
+"store": "PS스토어",
+"title": "Kingdom Come: Deliverance II Royal Edition",
+"url": "https://store.playstation.com/ko-kr/product/EP4062-PPSA21704_00-KINGDOM2GOLDSIEE"
+},
 "ps-ep4062-ppsa23799_00-timesplittersone": {
 "base": 10800,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202407/3114/49002ac068b64a1f2ec3f88ebc053bd61526779309c3f59f.png",
@@ -7110,6 +8374,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 75,
+"price": 2700
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 2700
 }
@@ -7140,6 +8409,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 75,
+"price": 2700
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 2700
 }
@@ -7187,6 +8461,11 @@
 "date": "2026-12-12",
 "pct": 90,
 "price": 2580
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 2580
 }
 ],
 "store": "PS스토어",
@@ -7202,11 +8481,31 @@
 "date": "2026-12-12",
 "pct": 90,
 "price": 2580
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 2580
 }
 ],
 "store": "PS스토어",
 "title": "METRO 2033 Redux",
 "url": "https://store.playstation.com/ko-kr/product/EP4062-PPSA38292_00-METRO2033R0PS5WW"
+},
+"ps-ep4064-cusa10870_00-asia000000000000": {
+"base": 29600,
+"img": "https://image.api.playstation.com/cdn/EP4064/CUSA10870_00/xWWemobK1Xc5DLDDWaeHgQPX4qUlNjYKEBVfjXfEwb3sIvR5aMNaFfJo9tfvhVDY.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 7400
+}
+],
+"store": "PS스토어",
+"title": "Overcooked! 2",
+"url": "https://store.playstation.com/ko-kr/product/EP4064-CUSA10870_00-ASIA000000000000"
 },
 "ps-ep4064-ppsa09076_00-0353469669820048": {
 "base": 30200,
@@ -7237,6 +8536,21 @@
 "store": "PS스토어",
 "title": "DREDGE - Digital Deluxe Edition",
 "url": "https://store.playstation.com/ko-kr/product/EP4064-PPSA09076_00-0353469669820048"
+},
+"ps-ep4064-ppsa09076_00-0619528414081649": {
+"base": 27800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202301/1712/N67SrtQhAeoOQbSqku6vdpDM.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 11120
+}
+],
+"store": "PS스토어",
+"title": "DREDGE",
+"url": "https://store.playstation.com/ko-kr/product/EP4064-PPSA09076_00-0619528414081649"
 },
 "ps-ep4064-ppsa09076_00-dredgecompx00000": {
 "base": 40900,
@@ -7269,6 +8583,36 @@
 "store": "PS스토어",
 "title": "DREDGE: Complete Edition",
 "url": "https://store.playstation.com/ko-kr/product/EP4064-PPSA09076_00-DREDGECOMPX00000"
+},
+"ps-ep4064-ppsa09522_00-killerfrequency0": {
+"base": 31100,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202304/0514/9b72d5ad5ab5f3d6081b7139aed77c3a11161d3ad8f068aa.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 6220
+}
+],
+"store": "PS스토어",
+"title": "Killer Frequency",
+"url": "https://store.playstation.com/ko-kr/product/EP4064-PPSA09522_00-KILLERFREQUENCY0"
+},
+"ps-ep4133-ppsa04451_00-smarinesiiedgold": {
+"base": 115000,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2714/7c75fffd066b02a1133a569d0d757e960a61fa5501f54a10.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 28750
+}
+],
+"store": "PS스토어",
+"title": "Warhammer 40,000: Space Marine 2 - 1-Year Anniversary Edition",
+"url": "https://store.playstation.com/ko-kr/product/EP4133-PPSA04451_00-SMARINESIIEDGOLD"
 },
 "ps-ep4133-ppsa04451_00-spacemarinesii00": {
 "base": 79800,
@@ -7354,11 +8698,31 @@
 "date": "2026-11-18",
 "pct": 50,
 "price": 19900
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 15920
 }
 ],
 "store": "PS스토어",
 "title": "MudRunner - American Wilds Edition [PS4 & PS5]",
 "url": "https://store.playstation.com/ko-kr/product/EP4133-PPSA34751_00-MUDRUNNERAMWLDED"
+},
+"ps-ep4389-cusa14910_00-dah1remakeeu0000": {
+"base": 44800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202006/1809/asPyYrCEHcsY0fbs83KGO4l2.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 13440
+}
+],
+"store": "PS스토어",
+"title": "디스트로이 올 휴먼!",
+"url": "https://store.playstation.com/ko-kr/product/EP4389-CUSA14910_00-DAH1REMAKEEU0000"
 },
 "ps-ep4389-ppsa23806_00-darksiders2ps5gp": {
 "base": 34800,
@@ -7444,6 +8808,11 @@
 "date": "2026-11-18",
 "pct": 70,
 "price": 10440
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 10440
 }
 ],
 "store": "PS스토어",
@@ -7482,7 +8851,7 @@
 },
 "ps-ep4837-ppsa04158_00-gs3maingamepack0": {
 "base": 39800,
-"img": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1410/KwoCdV1Juhep39EFodzTDJjZ.png",
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0609/8f02c74808098d771e2ec5c69231c6c9721b50b27c5182c3.png",
 "platform": "PS4/PS5",
 "prices": [
 {
@@ -7504,11 +8873,31 @@
 "date": "2026-11-18",
 "pct": 70,
 "price": 11940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 11940
 }
 ],
 "store": "PS스토어",
 "title": "Goat Simulator 3",
 "url": "https://store.playstation.com/ko-kr/product/EP4837-PPSA04158_00-GS3MAINGAMEPACK0"
+},
+"ps-ep4910-cusa15633_00-asia000000000000": {
+"base": 22800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0710/2IPwGJUEuB8taemij9Gm7iFd.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 4560
+}
+],
+"store": "PS스토어",
+"title": "CarX 드리프트 레이싱 온라인",
+"url": "https://store.playstation.com/ko-kr/product/EP4910-CUSA15633_00-ASIA000000000000"
 },
 "ps-ep6311-cusa27146_00-psychonauts2siee": {
 "base": 79800,
@@ -7534,6 +8923,11 @@
 "date": "2026-11-28",
 "pct": 80,
 "price": 15960
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 19950
 }
 ],
 "store": "PS스토어",
@@ -7565,12 +8959,32 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 12450
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 12450
 }
 ],
 "review": "글 잘 쓴 게임 극찬, 글이 많아 느리다는 평",
 "store": "PS스토어",
 "title": "Disco Elysium - The Final Cut",
 "url": "https://store.playstation.com/ko-kr/product/EP6757-PPSA03329_00-0902745586622586"
+},
+"ps-ep6853-ppsa15247_00-trdnbase00000000": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0415/b31d6413170d4371896ffa02e96e8a0afdb251f7acabdc74.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 17400
+}
+],
+"store": "PS스토어",
+"title": "Teardown",
+"url": "https://store.playstation.com/ko-kr/product/EP6853-PPSA15247_00-TRDNBASE00000000"
 },
 "ps-ep6960-ppsa03777_00-1170445898702423": {
 "base": 31800,
@@ -7597,12 +9011,62 @@
 "date": "2026-11-18",
 "pct": 88,
 "price": 3816
+},
+{
+"date": "2026-12-23",
+"pct": 88,
+"price": 3816
 }
 ],
 "review": "패링 손맛 호평, 초반엔 전투가 뻣뻣하다는 평",
 "store": "PS스토어",
 "title": "Tails of Iron",
 "url": "https://store.playstation.com/ko-kr/product/EP6960-PPSA03777_00-1170445898702423"
+},
+"ps-ep7072-ppsa07905_00-stillwakes00deep": {
+"base": 39800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1412/222e2b7c624a2025ec34a5a36fa61f3dbc77afddbf31e5fa.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 9950
+}
+],
+"store": "PS스토어",
+"title": "Still Wakes the Deep",
+"url": "https://store.playstation.com/ko-kr/product/EP7072-PPSA07905_00-STILLWAKES00DEEP"
+},
+"ps-ep7072-ppsa07905_00-stwdanddlcbundle": {
+"base": 44800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202505/2116/604890dc6cc43f7fb4fb22ad42fa869f7b177e338ef23628.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 17920
+}
+],
+"store": "PS스토어",
+"title": "Still Wakes the Deep - The Complete Collection",
+"url": "https://store.playstation.com/ko-kr/product/EP7072-PPSA07905_00-STWDANDDLCBUNDLE"
+},
+"ps-ep7579-cusa42062_00-catquesttrilogy0": {
+"base": 49800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202407/1212/5671bbb1117442eb56478dc84010bfe3eee9a3e58d58308c.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 65,
+"price": 17430
+}
+],
+"store": "PS스토어",
+"title": "Cat Quest: The Fur-tastic Trilogy",
+"url": "https://store.playstation.com/ko-kr/product/EP7579-CUSA42062_00-CATQUESTTRILOGY0"
 },
 "ps-ep7579-ppsa15064_00-cq300000000ps5eu": {
 "base": 22800,
@@ -7658,6 +9122,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 30,
+"price": 15960
+},
+{
+"date": "2026-12-23",
 "pct": 30,
 "price": 15960
 }
@@ -7726,6 +9195,21 @@
 "title": "GUILTY GEAR Xrd -SIGN- 제품판",
 "url": "https://store.playstation.com/ko-kr/product/HP0036-CUSA01354_00-0000000000000000"
 },
+"ps-hp0082-cusa00302_00-000000tombraider": {
+"base": 27800,
+"img": "https://image.api.playstation.com/cdn/HP0082/CUSA00302_00/pfeJBzBZmHSwIAYywymlsCumZIVtbcWo.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 2780
+}
+],
+"store": "PS스토어",
+"title": "TOMB RAIDER DEFINITIVE EDITION 제품판",
+"url": "https://store.playstation.com/ko-kr/product/HP0082-CUSA00302_00-000000TOMBRAIDER"
+},
 "ps-hp0082-cusa01188_00-ffx0ffx20asiaps4": {
 "base": 27800,
 "img": "https://image.api.playstation.com/cdn/HP0082/CUSA01188_00/5wO4ZvMR2ET7ZgFt0M6ImJ7BU0VVOq3pjAbpy2WfXY2M7DEiZ8sAh0IhFoX04rrm.png",
@@ -7748,6 +9232,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 60,
+"price": 11120
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 11120
 }
@@ -7811,6 +9300,11 @@
 "date": "2026-11-28",
 "pct": 70,
 "price": 17820
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17820
 }
 ],
 "review": "DLC 포함 가성비 호평, 서브퀘 반복적",
@@ -7841,6 +9335,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 70,
+"price": 8340
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 8340
 }
@@ -7969,6 +9468,11 @@
 "date": "2026-11-18",
 "pct": 60,
 "price": 17920
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 17920
 }
 ],
 "review": "스토리·음악 극찬, 서브퀘 반복은 아쉽다는 평",
@@ -7999,6 +9503,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 70,
+"price": 17940
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 17940
 }
@@ -8087,6 +9596,11 @@
 "date": "2026-11-18",
 "pct": 82,
 "price": 7164
+},
+{
+"date": "2026-12-23",
+"pct": 82,
+"price": 7164
 }
 ],
 "store": "PS스토어",
@@ -8115,6 +9629,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 70,
+"price": 17940
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 17940
 }
@@ -8179,6 +9698,11 @@
 "date": "2026-11-18",
 "pct": 82,
 "price": 8964
+},
+{
+"date": "2026-12-23",
+"pct": 82,
+"price": 8964
 }
 ],
 "store": "PS스토어",
@@ -8238,6 +9762,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 85,
+"price": 9420
+},
+{
+"date": "2026-12-23",
 "pct": 85,
 "price": 9420
 }
@@ -8333,6 +9862,11 @@
 "date": "2026-11-18",
 "pct": 40,
 "price": 13680
+},
+{
+"date": "2026-12-23",
+"pct": 40,
+"price": 13680
 }
 ],
 "store": "PS스토어",
@@ -8341,7 +9875,7 @@
 },
 "ps-hp0101-ppsa10644_00-maingame00000000": {
 "base": 87700,
-"genre": "서바이벌 호러",
+"genre": "심리 호러",
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2000/IgwsFz9BiBrFvyV7pIWpoVgd.png",
 "platform": "PS5",
 "prices": [
@@ -8364,12 +9898,32 @@
 "date": "2026-11-18",
 "pct": 72,
 "price": 24556
+},
+{
+"date": "2026-12-23",
+"pct": 72,
+"price": 24556
 }
 ],
-"review": "원작 분위기 잘 살린 리메이크라는 평",
+"review": "분위기·스토리 호평, 전투는 반복된다는 평",
 "store": "PS스토어",
 "title": "SILENT HILL 2",
 "url": "https://store.playstation.com/ko-kr/product/HP0101-PPSA10644_00-MAINGAME00000000"
+},
+"ps-hp0102-cusa09431_00-asiaplaceholder0": {
+"base": 34800,
+"img": "https://image.api.playstation.com/cdn/HP0102/CUSA09431_00/aejyflAkUe0MSwSwj0o0xVEOdqFIBkki166LqY28WlYNOOd387vNLBpX2P4baLFO.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 82,
+"price": 6264
+}
+],
+"store": "PS스토어",
+"title": "드래곤즈 도그마 : 다크 어리즌",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-CUSA09431_00-ASIAPLACEHOLDER0"
 },
 "ps-hp0102-cusa09554_00-asiaplaceholder0": {
 "base": 19800,
@@ -8393,6 +9947,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 60,
+"price": 7920
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 7920
 }
@@ -8426,6 +9985,11 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 11200
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 11200
 }
 ],
 "review": "사냥 손맛 호평, PC판 최적화 불만은 있었다는 평",
@@ -8457,11 +10021,228 @@
 "date": "2026-11-18",
 "pct": 68,
 "price": 17536
+},
+{
+"date": "2026-12-23",
+"pct": 68,
+"price": 17536
 }
 ],
 "store": "PS스토어",
 "title": "Monster Hunter World: Iceborne Master Edition Digital Deluxe",
 "url": "https://store.playstation.com/ko-kr/product/HP0102-CUSA09554_00-ICEBORNMEDX00000"
+},
+"ps-hp0102-cusa09844_00-bh4hd0000000asia": {
+"base": 25800,
+"img": "https://image.api.playstation.com/cdn/HP0102/CUSA09844_00/Se1L5cqVxUFn1OjDTewi8wFdBBXEmC8SNpSgSAVXyFqDTvGBPsChuFudQ8XYLDzm.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 6450
+}
+],
+"store": "PS스토어",
+"title": "biohazard 4 (2005)",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-CUSA09844_00-BH4HD0000000ASIA"
+},
+"ps-hp0102-cusa09845_00-re5hdps40000asia": {
+"base": 26600,
+"img": "https://image.api.playstation.com/cdn/HP0102/CUSA09845_00/kTeCAkSdrcnz7tKsvIblJAwX86b7sz473SvcwTWr7xT0prXd3l8bWAxLRT0b266J.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 6650
+}
+],
+"store": "PS스토어",
+"title": "바이오하자드 5",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-CUSA09845_00-RE5HDPS40000ASIA"
+},
+"ps-hp0102-cusa09846_00-0000000000000000": {
+"base": 65300,
+"img": "https://image.api.playstation.com/cdn/HP0102/CUSA09846_00/lDAb9yWS2C1XbCI075VFuob05FfCq1lkPSGC4yAYbGNigg4EsNxhrxgY3LkCXuiD.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 16325
+}
+],
+"store": "PS스토어",
+"title": "바이오하자드 트리플 팩",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-CUSA09846_00-0000000000000000"
+},
+"ps-hp0102-cusa09846_00-bh6hdps40000asia": {
+"base": 25200,
+"img": "https://image.api.playstation.com/cdn/HP0102/CUSA09846_00/b670ZQ4VoH3cgbKbkFGkvctsgAO89pBGRQv8jbjtqPiIv5NFXrb41mhhxbGGUC1Y.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 6300
+}
+],
+"store": "PS스토어",
+"title": "바이오하자드 6",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-CUSA09846_00-BH6HDPS40000ASIA"
+},
+"ps-hp0102-ppsa01559_00-villagefullgamex": {
+"base": 46800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/qzLA7yc2Z85jeqOgLK8Fn1fG.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 11700
+}
+],
+"store": "PS스토어",
+"title": "Biohazard Village PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA01559_00-VILLAGEFULLGAMEX"
+},
+"ps-hp0102-ppsa01559_00-villagegdedition": {
+"base": 58800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202207/0706/KRrs6jXGb99spqBVLM7RidNz.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17640
+}
+],
+"store": "PS스토어",
+"title": "Biohazard Village Gold Edition PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA01559_00-VILLAGEGDEDITION"
+},
+"ps-hp0102-ppsa03954_00-bh3roff000000001": {
+"base": 46800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0206/RlmBFJ8BzNjm5PgeOkHfOHDJ.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9360
+}
+],
+"store": "PS스토어",
+"title": "BIOHAZARD RE:3",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA03954_00-BH3ROFF000000001"
+},
+"ps-hp0102-ppsa03954_00-bhb0000000000002": {
+"base": 69800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0311/OSv5rEHwTNKpvqwQ3ATyul9I.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 13960
+}
+],
+"store": "PS스토어",
+"title": "RACCOON CITY EDITION",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA03954_00-BHB0000000000002"
+},
+"ps-hp0102-ppsa04290_00-bh20000deluxe001": {
+"base": 56700,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0608/rDYaXChXL3TVGldhOaCmExaG.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11340
+}
+],
+"store": "PS스토어",
+"title": "BIOHAZARD RE:2 Deluxe Edition",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA04290_00-BH20000DELUXE001"
+},
+"ps-hp0102-ppsa04290_00-bh2r000000000001": {
+"base": 45600,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/74t47gKie2FkfZLyjcYTUwlK.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9120
+}
+],
+"store": "PS스토어",
+"title": "BIOHAZARD RE:2",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA04290_00-BH2R000000000001"
+},
+"ps-hp0102-ppsa04407_00-bh7g000000000001": {
+"base": 42200,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/FEk0uN3fDNKW7sLWNTLKWU3Z.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 10550
+}
+],
+"store": "PS스토어",
+"title": "BIOHAZARD 7 resident evil Gold Edition",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA04407_00-BH7G000000000001"
+},
+"ps-hp0102-ppsa09418_00-re4goldedition00": {
+"base": 53800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202401/2906/4411771c60b5d9670c168b7395f144fdc4e5458801164c20.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16140
+}
+],
+"store": "PS스토어",
+"title": "BIOHAZARD RE:4 Gold Edition PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA09418_00-RE4GOLDEDITION00"
+},
+"ps-hp0102-ppsa09418_00-re4rmaingame0000": {
+"base": 44800,
+"genre": "서바이벌 호러 액션",
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0706/sQxpWZY4aougLy7kyeROfoxZ.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 11200
+}
+],
+"review": "전투·보스전·분위기 호평, 원작과 비슷하다는 평",
+"store": "PS스토어",
+"title": "BIOHAZARD RE:4 PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0102-PPSA09418_00-RE4RMAINGAME0000"
+},
+"ps-hp0106-cusa02391_00-pkgtoukiden00000": {
+"base": 33600,
+"img": "https://image.api.playstation.com/cdn/HP0106/CUSA02391_00/U9Eala0OIGHSfsQPwGtnZY91Lne58IMg2HZjSyhesr6zaVsshQZObihhb8hoSkkV.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 16800
+}
+],
+"store": "PS스토어",
+"title": "토귀전 극",
+"url": "https://store.playstation.com/ko-kr/product/HP0106-CUSA02391_00-PKGTOUKIDEN00000"
 },
 "ps-hp0177-cusa03873_00-odinspherele0000": {
 "base": 54800,
@@ -8518,6 +10299,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 55,
+"price": 13815
+},
+{
+"date": "2026-12-23",
 "pct": 55,
 "price": 13815
 }
@@ -8582,6 +10368,11 @@
 "date": "2026-11-28",
 "pct": 70,
 "price": 16440
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16440
 }
 ],
 "review": "그림체·협동 플레이 호평",
@@ -8613,6 +10404,11 @@
 "date": "2026-11-28",
 "pct": 70,
 "price": 32400
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 32400
 }
 ],
 "store": "PS스토어",
@@ -8641,6 +10437,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 70,
+"price": 32400
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 32400
 }
@@ -8674,6 +10475,11 @@
 "date": "2026-11-28",
 "pct": 70,
 "price": 17940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17940
 }
 ],
 "review": "퍼즐·멀티 엔딩 호평, 난도 높다는 평",
@@ -8705,6 +10511,11 @@
 "date": "2026-11-18",
 "pct": 30,
 "price": 13860
+},
+{
+"date": "2026-12-23",
+"pct": 30,
+"price": 13860
 }
 ],
 "store": "PS스토어",
@@ -8733,6 +10544,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 40,
+"price": 11880
+},
+{
+"date": "2026-12-23",
 "pct": 40,
 "price": 11880
 }
@@ -8766,6 +10582,11 @@
 "date": "2026-11-28",
 "pct": 50,
 "price": 19400
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 19400
 }
 ],
 "review": "스토리·캐릭터 극찬, 시리즈 입문작이라는 평",
@@ -8795,6 +10616,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 70,
+"price": 20940
+},
+{
+"date": "2026-12-23",
 "pct": 70,
 "price": 20940
 }
@@ -8835,6 +10661,21 @@
 "title": "지구방위군 5",
 "url": "https://store.playstation.com/ko-kr/product/HP0367-CUSA12546_00-ASIAFULLGAME0000"
 },
+"ps-hp0404-cusa02577_00-disgaea500000001": {
+"base": 27800,
+"img": "https://image.api.playstation.com/cdn/HP0404/CUSA02577_00/8e3OdyRsMryxF8oLaxZ7wAXFH488VXuK2QveasQz07SbHfUL0mZpJBBE6IS4OvUn.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 8340
+}
+],
+"store": "PS스토어",
+"title": "마계전기 디스가이아 5",
+"url": "https://store.playstation.com/ko-kr/product/HP0404-CUSA02577_00-DISGAEA500000001"
+},
 "ps-hp0576-cusa05306_00-asiaplaceholder0": {
 "base": 23500,
 "img": "https://image.api.playstation.com/cdn/HP0576/CUSA05306_00/mXOufiFCNXMwRiCo9F6aPEYG1lG96RVAFNsCxmKKQE7LvYYhJeqvC94rAF9W4Qig.png",
@@ -8857,6 +10698,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 85,
+"price": 3525
+},
+{
+"date": "2026-12-23",
 "pct": 85,
 "price": 3525
 }
@@ -9043,6 +10889,11 @@
 "date": "2026-11-18",
 "pct": 80,
 "price": 10960
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 10960
 }
 ],
 "store": "PS스토어",
@@ -9078,6 +10929,36 @@
 "store": "PS스토어",
 "title": "철권7 - 디피니티브 에디션",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA05898_00-DEFINITIVE000000"
+},
+"ps-hp0700-cusa06059_00-riseoftombraider": {
+"base": 38300,
+"img": "https://image.api.playstation.com/cdn/HP0700/CUSA06059_00/1pKIuEt3r7LNYoFmaMpFJWadafxq69LNNulfsCU5nzumaGPuRIF8eEV4XQoqlRxx.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 3830
+}
+],
+"store": "PS스토어",
+"title": "Rise of the Tomb Raider: 20 Year Celebration",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA06059_00-RISEOFTOMBRAIDER"
+},
+"ps-hp0700-cusa06134_00-narutouns4rtb000": {
+"base": 54800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0509/ab533b00e6bf37ecadb986b84d01c6b7d7752fdd2a1fb09d.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 8220
+}
+],
+"store": "PS스토어",
+"title": "나루토 -질풍전- 나루티밋 스톰 4 로드 투 보루토",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA06134_00-NARUTOUNS4RTB000"
 },
 "ps-hp0700-cusa07163_00-ace7topgunmeue22": {
 "base": 99800,
@@ -9133,6 +11014,11 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 4950
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 4950
 }
 ],
 "store": "PS스토어",
@@ -9168,6 +11054,21 @@
 "store": "PS스토어",
 "title": "소드 아트 온라인 -페이탈 불릿- Complete Edition",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA09152_00-SAOFBCOMPLETE000"
+},
+"ps-hp0700-cusa09843_00-asiaplaceholder1": {
+"base": 91800,
+"img": "https://image.api.playstation.com/cdn/HP0700/CUSA09843_00/foeJl0JNjouETHbB3vb6EM25ucFsPcW2hvZQsCdDpOBHqLatafxdYbgyzg9J64HE.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 13770
+}
+],
+"store": "PS스토어",
+"title": "SOULCALIBUR VI 디지털 디럭스 에디션",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA09843_00-ASIAPLACEHOLDER1"
 },
 "ps-hp0700-cusa10474_00-asiadx0000000000": {
 "base": 86800,
@@ -9223,11 +11124,31 @@
 "date": "2026-11-18",
 "pct": 90,
 "price": 6480
+},
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 6480
 }
 ],
 "store": "PS스토어",
 "title": "코드 베인",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA10474_00-ASIAFULLGAME0000"
+},
+"ps-hp0700-cusa11187_00-set0000000000015": {
+"base": 44800,
+"img": "https://image.api.playstation.com/vulcan/img/cfn/11307kGDEQ-Af4VjkwzfffuEE2DIn5-r1kMp86kg5PyUc7morSMv04cMbucnKivYNnLJl5Y11Ys7pXuLan1YW7zg1XsxKtb0.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 4480
+}
+],
+"store": "PS스토어",
+"title": "Shadow of the Tomb Raider: Definitive Edition",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA11187_00-SET0000000000015"
 },
 "ps-hp0700-cusa13137_00-asiafullgame0000": {
 "base": 39800,
@@ -9321,6 +11242,21 @@
 "title": "기동전사 건담 익스트림 버서스 맥시 부스트 온 Starter Edition",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-CUSA26414_00-EXTREMEVSMBONPKG"
 },
+"ps-hp0700-ppsa01929_00-0000000000000000": {
+"base": 64800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1108/y5hY47rTI30AJm0hl0eEWsfE.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 90,
+"price": 6480
+}
+],
+"store": "PS스토어",
+"title": "스칼렛 스트링스 PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA01929_00-0000000000000000"
+},
 "ps-hp0700-ppsa01929_00-scrltnxsdx000000": {
 "base": 82800,
 "genre": "액션 RPG",
@@ -9385,6 +11321,21 @@
 "title": "스칼렛 스트링스 얼티밋 에디션  PS4&PS5",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA01929_00-SCRLTNXSULT00000"
 },
+"ps-hp0700-ppsa02167_00-bleachrofs000000": {
+"base": 69800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202410/0203/8e754c14a0bd7304a51d4b29ef5343287a57d8313d7f11d1.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 20940
+}
+],
+"store": "PS스토어",
+"title": "BLEACH 리버스 오브 소울즈 PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA02167_00-BLEACHROFS000000"
+},
 "ps-hp0700-ppsa02167_00-bros0ultedition0": {
 "base": 114800,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202410/0210/535c62faa74e05d67d33d5b409916c6bf3d75b39f2210caf.png",
@@ -9445,6 +11396,21 @@
 "title": "죠죠의 기묘한 모험 올 스타 배틀 R 디지털 디럭스 에디션 PS4 & PS5",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA02258_00-JASBRDXEDITION00"
 },
+"ps-hp0700-ppsa02258_00-jasbrmaingame000": {
+"base": 59800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1310/mI6NSKgnuv24uffuTlh7GsLi.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11960
+}
+],
+"store": "PS스토어",
+"title": "죠죠의 기묘한 모험 올 스타 배틀 R PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA02258_00-JASBRMAINGAME000"
+},
 "ps-hp0700-ppsa02258_00-jasbrutedition00": {
 "base": 89800,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0109/fcd0545c4e5c138a3fed7e7bd35c82372010da35d6608118.png",
@@ -9474,6 +11440,21 @@
 "store": "PS스토어",
 "title": "죠죠의 기묘한 모험 올 스타 배틀 R 디지털 얼티밋 에디션 PS4 & PS5",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA02258_00-JASBRUTEDITION00"
+},
+"ps-hp0700-ppsa08082_00-atremaster001ps5": {
+"base": 29800,
+"img": "https://image.api.playstation.com/vulcan/img/cfn/11307p5Aapso5GSqDsGlV9B6fIriccbYKOtW2IiPvxfcDrX4qnzjYxlXukD7mNLjc5rMTmmRo6oaI6oNyTQcYicoZ8E_jphE.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 40,
+"price": 17880
+}
+],
+"store": "PS스토어",
+"title": "드래곤볼 Z 카카로트 PS4&PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA08082_00-ATREMASTER001PS5"
 },
 "ps-hp0700-ppsa09788_00-asiaplaceholder1": {
 "base": 49800,
@@ -9531,6 +11512,11 @@
 "date": "2026-11-18",
 "pct": 84,
 "price": 4768
+},
+{
+"date": "2026-12-23",
+"pct": 84,
+"price": 4768
 }
 ],
 "store": "PS스토어",
@@ -9539,6 +11525,7 @@
 },
 "ps-hp0700-ppsa27500_00-asiafullgame0000": {
 "base": 49800,
+"genre": "무쌍 액션",
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2009/f93269dfc41bffddf7ae25db87d969d14205b0b87ac24c86.png",
 "platform": "PS4/PS5",
 "prices": [
@@ -9561,8 +11548,14 @@
 "date": "2026-11-18",
 "pct": 80,
 "price": 9960
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9960
 }
 ],
+"review": "캐릭터 많고 시원하다는 평, 반복된다는 평도",
 "store": "PS스토어",
 "title": "원피스 해적무쌍 4 PS4 & PS5",
 "url": "https://store.playstation.com/ko-kr/product/HP0700-PPSA27500_00-ASIAFULLGAME0000"
@@ -9633,6 +11626,11 @@
 "date": "2026-11-18",
 "pct": 50,
 "price": 19200
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 19200
 }
 ],
 "store": "PS스토어",
@@ -9694,6 +11692,11 @@
 "date": "2026-11-18",
 "pct": 80,
 "price": 8900
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 8900
 }
 ],
 "review": "1편보다 훨씬 낫다는 평, 공포보다 액션 쪽이라는 평",
@@ -9723,6 +11726,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 80,
+"price": 11960
+},
+{
+"date": "2026-12-23",
 "pct": 80,
 "price": 11960
 }
@@ -9785,6 +11793,11 @@
 "date": "2026-11-18",
 "pct": 20,
 "price": 8640
+},
+{
+"date": "2026-12-23",
+"pct": 20,
+"price": 8640
 }
 ],
 "store": "PS스토어",
@@ -9813,6 +11826,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 20,
+"price": 8640
+},
+{
+"date": "2026-12-23",
 "pct": 20,
 "price": 8640
 }
@@ -9943,6 +11961,36 @@
 "title": "Fallout 4: Game of the Year Edition",
 "url": "https://store.playstation.com/ko-kr/product/HP1003-PPSA09020_00-FALLOUT4GOTY0000"
 },
+"ps-hp1003-ppsa17191_00-hibikidlxbundle0": {
+"base": 45600,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202402/0616/6dfcd56772bc8443b3248122a8e1b3ccd5b6fcce011ae0da.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 18240
+}
+],
+"store": "PS스토어",
+"title": "Hi-Fi RUSH Deluxe Edition",
+"url": "https://store.playstation.com/ko-kr/product/HP1003-PPSA17191_00-HIBIKIDLXBUNDLE0"
+},
+"ps-hp1003-ppsa17191_00-hifirush00000000": {
+"base": 34200,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202402/0615/6c0f8d23c70f7a4c925958886f53181ba43ca5145d471209.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 13680
+}
+],
+"store": "PS스토어",
+"title": "Hi-Fi RUSH",
+"url": "https://store.playstation.com/ko-kr/product/HP1003-PPSA17191_00-HIFIRUSH00000000"
+},
 "ps-hp1018-ppsa01866_00-legoswtss0000000": {
 "base": 71300,
 "genre": "레고 액션 어드벤처",
@@ -9966,6 +12014,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 90,
+"price": 7130
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 7130
 }
@@ -9997,6 +12050,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 90,
+"price": 10430
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 10430
 }
@@ -10092,6 +12150,11 @@
 "date": "2026-11-18",
 "pct": 50,
 "price": 17400
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 17400
 }
 ],
 "review": "짧고 분위기 좋다는 평",
@@ -10121,6 +12184,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 60,
+"price": 11120
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 11120
 }
@@ -10218,6 +12286,21 @@
 "store": "PS스토어",
 "title": "쉔무  I ＆ II",
 "url": "https://store.playstation.com/ko-kr/product/HP4823-CUSA12542_00-ASIAPLACEHOLDER0"
+},
+"ps-hp5028-ppsa02215_00-littlenights2000": {
+"base": 29800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202011/2609/6627I9YU8oaYUJxp1tsAt7R3.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 67,
+"price": 9834
+}
+],
+"store": "PS스토어",
+"title": "리틀 나이트메어 2 PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/HP5028-PPSA02215_00-LITTLENIGHTS2000"
 },
 "ps-hp5028-ppsa10740_00-littlenightmares": {
 "base": 19800,
@@ -10363,6 +12446,11 @@
 "date": "2026-11-28",
 "pct": 30,
 "price": 19460
+},
+{
+"date": "2026-12-23",
+"pct": 30,
+"price": 19460
 }
 ],
 "store": "PS스토어",
@@ -10451,6 +12539,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 50,
+"price": 11400
+},
+{
+"date": "2026-12-23",
 "pct": 50,
 "price": 11400
 }
@@ -10686,6 +12779,21 @@
 "title": "God of War",
 "url": "https://store.playstation.com/ko-kr/product/HP9000-CUSA07413_00-00000000GODOFWAR"
 },
+"ps-hp9000-cusa07413_00-godofwardde00000": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/img/rnd/202010/2217/RnDzysOs81fdvhdQAHYtxjFT.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 17400
+}
+],
+"store": "PS스토어",
+"title": "God of War Digital Deluxe Edition",
+"url": "https://store.playstation.com/ko-kr/product/HP9000-CUSA07413_00-GODOFWARDDE00000"
+},
 "ps-hp9000-cusa07675_00-fullgame00000000": {
 "base": 27800,
 "img": "https://image.api.playstation.com/vulcan/img/rnd/202010/2320/mVdlpN89TmaYhDWUZ8azXrrO.png",
@@ -10838,6 +12946,21 @@
 "title": "완다와 거상™",
 "url": "https://store.playstation.com/ko-kr/product/HP9000-CUSA08804_00-SOTC0000000000AS"
 },
+"ps-hp9000-cusa09893_00-asiaplaceholder1": {
+"base": 16000,
+"img": "https://image.api.playstation.com/vulcan/img/rnd/202011/0714/vuF88yWPSnDfmFJVTyNJpVwW.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 8000
+}
+],
+"store": "PS스토어",
+"title": "Marvel's Spider-Man Game Of The Year Edition",
+"url": "https://store.playstation.com/ko-kr/product/HP9000-CUSA09893_00-ASIAPLACEHOLDER1"
+},
 "ps-hp9000-cusa13819_00-dreams0000000000": {
 "base": 44800,
 "img": "https://image.api.playstation.com/vulcan/img/rnd/202010/2913/CBnfDBJI1T1BAfl2kOeTNQr7.png",
@@ -10898,6 +13021,21 @@
 "title": "Child Of Light",
 "url": "https://store.playstation.com/ko-kr/product/JP0001-CUSA00385_00-CHILDOFLIGHT0001"
 },
+"ps-jp0005-cusa01290_00-asiaspherele0000": {
+"base": 54800,
+"img": "https://image.api.playstation.com/cdn/JP0005/CUSA01290_00/wsIDjhadfXgZaGbU4FJNiKEJy40C8o91pWLX0QVa9PzIa1f0D5dszKGOUxHCcigD.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 16440
+}
+],
+"store": "PS스토어",
+"title": "Odin Sphere Leifthrasir (일어판)",
+"url": "https://store.playstation.com/ko-kr/product/JP0005-CUSA01290_00-ASIASPHERELE0000"
+},
 "ps-jp0036-ppsa02180_00-ggstps5jp0000100": {
 "base": 39900,
 "img": "https://image.api.playstation.com/vulcan/img/rnd/202101/2010/qE8bOi1sF4TMVuUJxESUDU2G.png",
@@ -10927,6 +13065,21 @@
 "store": "PS스토어",
 "title": "길티기어 -스트라이브- PS4 & PS5",
 "url": "https://store.playstation.com/ko-kr/product/JP0036-PPSA02180_00-GGSTPS5JP0000100"
+},
+"ps-jp0036-ppsa30856_00-absolumdotemups5": {
+"base": 27800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1316/af3fc0d9c232ba7765f3fc9bc89ff7a1ee4f139025ec8f87.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 40,
+"price": 16680
+}
+],
+"store": "PS스토어",
+"title": "압솔룸",
+"url": "https://store.playstation.com/ko-kr/product/JP0036-PPSA30856_00-ABSOLUMDOTEMUPS5"
 },
 "ps-jp0082-cusa01330_00-asiafinalfantasy": {
 "base": 18800,
@@ -11014,6 +13167,11 @@
 "date": "2026-11-18",
 "pct": 70,
 "price": 17940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 17940
 }
 ],
 "store": "PS스토어",
@@ -11042,6 +13200,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 72,
+"price": 26124
+},
+{
+"date": "2026-12-23",
 "pct": 72,
 "price": 26124
 }
@@ -11110,6 +13273,21 @@
 "title": "Devil May Cry HD Collection ＆ 4SE Bundle",
 "url": "https://store.playstation.com/ko-kr/product/JP0102-CUSA09261_00-ASIA000000000000"
 },
+"ps-jp0102-cusa11520_00-aat123fullgame00": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202105/1309/i8kEjfn9Zjt37dTuAWgfr6PP.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 8700
+}
+],
+"store": "PS스토어",
+"title": "Phoenix Wright: Ace Attorney Trilogy(역전재판 123 나루호도 셀렉션)",
+"url": "https://store.playstation.com/ko-kr/product/JP0102-CUSA11520_00-AAT123FULLGAME00"
+},
 "ps-jp0106-cusa00254_00-asiaxlgamejp0000": {
 "base": 33600,
 "img": "https://image.api.playstation.com/cdn/JP0106/CUSA00254_00/RuDyfuDXUJysenMbAmbDNPtHFdTKZiIU.png",
@@ -11132,6 +13310,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 50,
+"price": 16800
+},
+{
+"date": "2026-12-23",
 "pct": 50,
 "price": 16800
 }
@@ -11194,6 +13377,11 @@
 "date": "2026-11-18",
 "pct": 30,
 "price": 13860
+},
+{
+"date": "2026-12-23",
+"pct": 30,
+"price": 13860
 }
 ],
 "store": "PS스토어",
@@ -11222,6 +13410,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 20,
+"price": 15840
+},
+{
+"date": "2026-12-23",
 "pct": 20,
 "price": 15840
 }
@@ -11294,6 +13487,7 @@
 },
 "ps-jp0177-ppsa06433_00-likeadragon8000a": {
 "base": 79800,
+"genre": "턴제 RPG",
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202309/0601/135fac816bb015a7880b5063f8c7498340e09ff444d89ecc.png",
 "platform": "PS4/PS5",
 "prices": [
@@ -11316,8 +13510,14 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 19950
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 15960
 }
 ],
+"review": "전투·즐길 거리 호평, 전개가 늘어진다는 평",
 "store": "PS스토어",
 "title": "용과 같이8 PS4 & PS5",
 "url": "https://store.playstation.com/ko-kr/product/JP0177-PPSA06433_00-LIKEADRAGON8000A"
@@ -11396,6 +13596,11 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 14950
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11960
 }
 ],
 "store": "PS스토어",
@@ -11426,6 +13631,11 @@
 "date": "2026-11-18",
 "pct": 40,
 "price": 19200
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 16000
 }
 ],
 "store": "PS스토어",
@@ -11456,6 +13666,11 @@
 "date": "2026-11-18",
 "pct": 40,
 "price": 13680
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 11400
 }
 ],
 "store": "PS스토어",
@@ -11522,6 +13737,21 @@
 "title": "Risk of Rain 2",
 "url": "https://store.playstation.com/ko-kr/product/JP0550-PPSA06518_00-RISKOFRAIN2SIEJ0"
 },
+"ps-jp0700-cusa01057_00-asia000000000000": {
+"base": 59800,
+"img": "https://image.api.playstation.com/cdn/JP0700/CUSA01057_00/OlDr4R1nM4UzxWvLaakUFwq9FtBWV1moiyXI2smNeRSfksDMoxPVbxfmRYKAi8fR.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11960
+}
+],
+"store": "PS스토어",
+"title": "드래곤볼 제노버스 (일어판)",
+"url": "https://store.playstation.com/ko-kr/product/JP0700-CUSA01057_00-ASIA000000000000"
+},
 "ps-jp0700-cusa01516_00-ps4ge2rageburst0": {
 "base": 54000,
 "img": "https://image.api.playstation.com/cdn/JP0700/CUSA01516_00/YxIa9F0UMxgEVp9xaZNI46HB9TOLhVL3wp90NBTqmAOPAo3b1G3Ow0bCLWFFD6Ue.png",
@@ -11574,6 +13804,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 75,
+"price": 4000
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 4000
 }
@@ -11638,6 +13873,11 @@
 "date": "2026-11-18",
 "pct": 84,
 "price": 10368
+},
+{
+"date": "2026-12-23",
+"pct": 86,
+"price": 9072
 }
 ],
 "store": "PS스토어",
@@ -11673,6 +13913,21 @@
 "store": "PS스토어",
 "title": "Ni no Kuni™ II: Revenant Kingdom - The Prince's Edition (일어판)",
 "url": "https://store.playstation.com/ko-kr/product/JP0720-CUSA08583_00-ASIANNK2GAMEPE00"
+},
+"ps-jp1561-cusa17156_00-0000000000000000": {
+"base": 39800,
+"img": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA17156_00/6/i_6dad126ba0b99c3c04c7c23e5df85dcc2e7dc96f60362e05661a23a461ed68ad/i/icon0.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 9950
+}
+],
+"store": "PS스토어",
+"title": "고스트버스터즈: 더 비디오 게임 리마스터드",
+"url": "https://store.playstation.com/ko-kr/product/JP1561-CUSA17156_00-0000000000000000"
 },
 "ps-jp4443-ppsa25414_00-0905368681809535": {
 "base": 39800,
@@ -11734,6 +13989,21 @@
 "title": "Blasphemous 2",
 "url": "https://store.playstation.com/ko-kr/product/JP4875-PPSA17759_00-0498248698981905"
 },
+"ps-jp4875-ppsa17759_00-blasphemous2mce0": {
+"base": 39800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202410/1714/920ee80be835d73957e928fe8d73d7d0db7efc272c2c78b6.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 9950
+}
+],
+"store": "PS스토어",
+"title": "Blasphemous 2 - Mea Culpa Edition",
+"url": "https://store.playstation.com/ko-kr/product/JP4875-PPSA17759_00-BLASPHEMOUS2MCE0"
+},
 "ps-up0002-cusa03005_00-asiacodbo3game02": {
 "base": 75000,
 "img": "https://image.api.playstation.com/cdn/UP0002/CUSA03005_00/Fdpwywo18BCRI2DqQpRxbYIpxyHFlPaSgvDKK0DodxkQsVMkGWmQ0g8OIPxaLdx5.png",
@@ -11756,6 +14026,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 75,
+"price": 18750
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 18750
 }
@@ -11818,6 +14093,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 5750
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5750
 }
 ],
 "store": "PS스토어",
@@ -11878,6 +14158,11 @@
 "date": "2026-11-18",
 "pct": 60,
 "price": 18800
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 11750
 }
 ],
 "store": "PS스토어",
@@ -11968,6 +14253,11 @@
 "date": "2026-11-28",
 "pct": 70,
 "price": 6660
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 6660
 }
 ],
 "store": "PS스토어",
@@ -12028,6 +14318,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 5875
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5875
 }
 ],
 "store": "PS스토어",
@@ -12058,6 +14353,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 5750
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5750
 }
 ],
 "store": "PS스토어",
@@ -12086,6 +14386,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 80,
+"price": 6800
+},
+{
+"date": "2026-12-23",
 "pct": 80,
 "price": 6800
 }
@@ -12146,6 +14451,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 75,
+"price": 11750
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 11750
 }
@@ -12299,6 +14609,11 @@
 "date": "2026-11-28",
 "pct": 80,
 "price": 11800
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11800
 }
 ],
 "review": "전투·스타워즈 분위기 호평, 지도가 헷갈린다는 평",
@@ -12308,7 +14623,7 @@
 },
 "ps-up0006-ppsa02342_00-ittakestworetail": {
 "base": 47000,
-"genre": "2인 협동 어드벤처",
+"genre": "2인 전용 협동 액션",
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0815/7CRynuLSAb0vysSC4TmZy5e4.png",
 "platform": "PS4/PS5",
 "prices": [
@@ -12331,9 +14646,14 @@
 "date": "2026-11-28",
 "pct": 80,
 "price": 9400
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 9400
 }
 ],
-"review": "협동 게임 최고라는 평, 실력 차에 따라 난이도 갈린다는 평",
+"review": "스테이지마다 바뀌는 놀거리 호평, 이야기는 뻔하다는 평",
 "store": "PS스토어",
 "title": "It Takes Two PS4™와 PS5™",
 "url": "https://store.playstation.com/ko-kr/product/UP0006-PPSA02342_00-ITTAKESTWORETAIL"
@@ -12361,6 +14681,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 90,
+"price": 8300
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 8300
 }
@@ -12462,6 +14787,51 @@
 "title": "Life is Strange Remastered Collection",
 "url": "https://store.playstation.com/ko-kr/product/UP0082-CUSA23980_00-1951785847228082"
 },
+"ps-up0102-cusa01068_00-asia000000000001": {
+"base": 19500,
+"img": "https://image.api.playstation.com/cdn/UP0102/CUSA01068_00/wlI4d96GQoHJ3Gnw7YSudqrfUiDuc0FCZIMKf9uCDyYHgAmicGy5gGdnOl7GCK2W.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 4875
+}
+],
+"store": "PS스토어",
+"title": "biohazard　HD REMASTER",
+"url": "https://store.playstation.com/ko-kr/product/UP0102-CUSA01068_00-ASIA000000000001"
+},
+"ps-up0102-cusa02337_00-asia000000000009": {
+"base": 50500,
+"img": "https://image.api.playstation.com/cdn/UP0102/CUSA02337_00/42sbVCa0ODHWp6Vyk5GKmc6NNyi8aLi09fglY4FWXc11ryS609z2u7pW8n5tzITQ.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 12625
+}
+],
+"store": "PS스토어",
+"title": "바이오하자드 : 디럭스 오리진즈 번들",
+"url": "https://store.playstation.com/ko-kr/product/UP0102-CUSA02337_00-ASIA000000000009"
+},
+"ps-up0102-cusa06314_00-asia000000000000": {
+"base": 39200,
+"img": "https://image.api.playstation.com/cdn/UP0102/CUSA06314_00/jZ052xFfE3zYOQo0sLuz5ew2T9cmLm7BAOFh5Ysd0kcd8F01cQUaGTRXTOwBt1VA.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 9800
+}
+],
+"store": "PS스토어",
+"title": "Biohazard Revelations 1 ＆ 2 Bundle",
+"url": "https://store.playstation.com/ko-kr/product/UP0102-CUSA06314_00-ASIA000000000000"
+},
 "ps-up0102-cusa08216_00-dmc5pverbundle01": {
 "base": 33000,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3011/rYaiuh9eo4KaCjUjwQsA2xMP.png",
@@ -12552,6 +14922,21 @@
 "title": "Devil May Cry HD Collection",
 "url": "https://store.playstation.com/ko-kr/product/UP0102-CUSA09407_00-ASIAPLACEHOLDER0"
 },
+"ps-up0102-cusa11300_00-asiafullgame0000": {
+"base": 19800,
+"img": "https://image.api.playstation.com/cdn/UP0102/CUSA11300_00/wxJrM1ewvIviw7uJx7SKHttbSWbWlpgfkcCzheDYMgRya1O4FLUBpsGJk2S7qhYg.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 7920
+}
+],
+"store": "PS스토어",
+"title": "귀무자（Onimusha: Warlords）",
+"url": "https://store.playstation.com/ko-kr/product/UP0102-CUSA11300_00-ASIAFULLGAME0000"
+},
 "ps-up0102-ppsa01442_00-dmc5seasia000001": {
 "base": 47300,
 "genre": "스타일리시 액션",
@@ -12583,6 +14968,51 @@
 "store": "PS스토어",
 "title": "Devil May Cry 5 Special Edition",
 "url": "https://store.playstation.com/ko-kr/product/UP0102-PPSA01442_00-DMC5SEASIA000001"
+},
+"ps-up0102-ppsa04400_00-bh70000000000001": {
+"base": 23800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/yvHbcowBJqnaK6l3ari1WLS0.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 9520
+}
+],
+"store": "PS스토어",
+"title": "BIOHAZARD 7 resident evil",
+"url": "https://store.playstation.com/ko-kr/product/UP0102-PPSA04400_00-BH70000000000001"
+},
+"ps-up0102-ppsa07831_00-classicdino00001": {
+"base": 11500,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1307/J8z8zZWGd6Kr7IY9kLbzZoi1.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 5750
+}
+],
+"store": "PS스토어",
+"title": "Dino Crisis",
+"url": "https://store.playstation.com/ko-kr/product/UP0102-PPSA07831_00-CLASSICDINO00001"
+},
+"ps-up0151-cusa04196_00-rainworld0000000": {
+"base": 27800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202212/3015/8uhUduWChINJs5O8hEyfUPPL.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 65,
+"price": 9730
+}
+],
+"store": "PS스토어",
+"title": "Rain World",
+"url": "https://store.playstation.com/ko-kr/product/UP0151-CUSA04196_00-RAINWORLD0000000"
 },
 "ps-up0177-cusa07023_00-asiaplaceholder0": {
 "base": 20000,
@@ -12636,6 +15066,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 60,
+"price": 19920
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 19920
 }
@@ -12758,6 +15193,11 @@
 "date": "2026-11-18",
 "pct": 70,
 "price": 9450
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 9450
 }
 ],
 "store": "PS스토어",
@@ -12823,6 +15263,21 @@
 "store": "PS스토어",
 "title": "Borderlands: The Handsome Collection",
 "url": "https://store.playstation.com/ko-kr/product/UP1001-CUSA01401_00-ASIA000000000000"
+},
+"ps-up1001-cusa01401_00-asia000000000003": {
+"base": 59000,
+"img": "https://image.api.playstation.com/vulcan/img/cfn/11307UDB3cNG99fHe9reNug_2z_ljAIkHRPxEbdf43Z-3RQoDAQQALFCJhjMoY0ZHW7UMrAJto0TbmYTXEpzMgejwKM2iF9E.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 11800
+}
+],
+"store": "PS스토어",
+"title": "보더랜드 레전더리 컬렉션",
+"url": "https://store.playstation.com/ko-kr/product/UP1001-CUSA01401_00-ASIA000000000003"
 },
 "ps-up1001-cusa03817_00-tftbl0000000game": {
 "base": 22800,
@@ -12920,6 +15375,11 @@
 "date": "2026-11-28",
 "pct": 80,
 "price": 6340
+},
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 6340
 }
 ],
 "store": "PS스토어",
@@ -12948,6 +15408,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 90,
+"price": 6500
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 6500
 }
@@ -13010,6 +15475,11 @@
 "date": "2026-11-28",
 "pct": 85,
 "price": 13335
+},
+{
+"date": "2026-12-23",
+"pct": 85,
+"price": 13335
 }
 ],
 "store": "PS스토어",
@@ -13068,6 +15538,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 85,
+"price": 6750
+},
+{
+"date": "2026-12-23",
 "pct": 85,
 "price": 6750
 }
@@ -13193,9 +15668,14 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 17625
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 17625
 }
 ],
-"review": "스토리·디테일 극찬, 초반이 느리다는 평",
+"review": "스토리·세계 극찬, 템포가 느리다는 평도",
 "store": "PS스토어",
 "title": "Red Dead Redemption 2",
 "url": "https://store.playstation.com/ko-kr/product/UP1004-CUSA03041_00-REDEMPTIONFULL02"
@@ -13253,6 +15733,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 80,
+"price": 10960
+},
+{
+"date": "2026-12-23",
 "pct": 80,
 "price": 10960
 }
@@ -13316,6 +15801,11 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 5700
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5700
 }
 ],
 "store": "PS스토어",
@@ -13344,6 +15834,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 75,
+"price": 5975
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 5975
 }
@@ -13408,6 +15903,11 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 7375
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 7375
 }
 ],
 "store": "PS스토어",
@@ -13436,6 +15936,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 75,
+"price": 7200
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 7200
 }
@@ -13468,6 +15973,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 13000
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 13000
 }
 ],
 "store": "PS스토어",
@@ -13496,6 +16006,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 90,
+"price": 5490
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 5490
 }
@@ -13590,6 +16105,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 5700
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5700
 }
 ],
 "store": "PS스토어",
@@ -13620,6 +16140,11 @@
 "date": "2026-11-28",
 "pct": 75,
 "price": 7375
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 7375
 }
 ],
 "store": "PS스토어",
@@ -13648,6 +16173,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 83,
+"price": 10166
+},
+{
+"date": "2026-12-23",
 "pct": 83,
 "price": 10166
 }
@@ -13708,6 +16238,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 90,
+"price": 8670
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 8670
 }
@@ -13778,6 +16313,36 @@
 "title": "호그와트 레거시: 디지털 디럭스 에디션",
 "url": "https://store.playstation.com/ko-kr/product/UP1018-PPSA01593_00-HOGWARTSLGCYDELX"
 },
+"ps-up1023-cusa09130_00-sakuna0000000000": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202009/1512/RXUZ8smAdavIj457ezRtAhUe.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 17400
+}
+],
+"store": "PS스토어",
+"title": "천수의 사쿠나히메",
+"url": "https://store.playstation.com/ko-kr/product/UP1023-CUSA09130_00-SAKUNA0000000000"
+},
+"ps-up1192-cusa05882_00-asia000000000000": {
+"base": 37100,
+"img": "https://image.api.playstation.com/cdn/UP1192/CUSA05882_00/wUCxvSzjDneqUlJBnZfhp6YolV9womL7MIy8wFB1VVb3pYIm7V1kdrdOvJL95M0C.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 80,
+"price": 7420
+}
+],
+"store": "PS스토어",
+"title": "AMNESIA: COLLECTION",
+"url": "https://store.playstation.com/ko-kr/product/UP1192-CUSA05882_00-ASIA000000000000"
+},
 "ps-up1260-ppsa09425_00-0863551605945340": {
 "base": 37800,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2814/0UJhKmBamV5MzeIfAZQSYK4H.png",
@@ -13832,6 +16397,11 @@
 "date": "2026-11-18",
 "pct": 80,
 "price": 7960
+},
+{
+"date": "2026-12-23",
+"pct": 81,
+"price": 7562
 }
 ],
 "store": "PS스토어",
@@ -13862,11 +16432,61 @@
 "date": "2026-11-18",
 "pct": 55,
 "price": 7200
+},
+{
+"date": "2026-12-23",
+"pct": 55,
+"price": 7200
 }
 ],
 "store": "PS스토어",
 "title": "Ultimate Chicken Horse",
 "url": "https://store.playstation.com/ko-kr/product/UP1665-CUSA08580_00-ASIA000000000000"
+},
+"ps-up1822-ppsa34970_00-hollowknightps50": {
+"base": 19800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1505/1425e65d043da63396a10ccf87d5e4af50175464e64cda30.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 9900
+}
+],
+"store": "PS스토어",
+"title": "할로우 나이트",
+"url": "https://store.playstation.com/ko-kr/product/UP1822-PPSA34970_00-HOLLOWKNIGHTPS50"
+},
+"ps-up1983-cusa09290_00-asia000000000000": {
+"base": 22800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2821/0458ec769c2e91bfd25b5c23545d96834eaa11318b386230.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 11400
+}
+],
+"store": "PS스토어",
+"title": "Moss VR (게임)",
+"url": "https://store.playstation.com/ko-kr/product/UP1983-CUSA09290_00-ASIA000000000000"
+},
+"ps-up1983-ppsa09591_00-0837747811525906": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2822/38b38af6f44f8533d52867d4f90dbff09c27353931b2f960.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 17400
+}
+],
+"store": "PS스토어",
+"title": "Moss and Moss II VR Bundle",
+"url": "https://store.playstation.com/ko-kr/product/UP1983-PPSA09591_00-0837747811525906"
 },
 "ps-up2005-cusa03443_00-asia000000000000": {
 "base": 18900,
@@ -13906,6 +16526,11 @@
 "prices": [
 {
 "date": "2026-12-12",
+"pct": 90,
+"price": 4480
+},
+{
+"date": "2026-12-23",
 "pct": 90,
 "price": 4480
 }
@@ -14127,6 +16752,21 @@
 "title": "Octodad: Dadliest Catch 제품판",
 "url": "https://store.playstation.com/ko-kr/product/UP2104-CUSA00196_00-ASIAOCTODADDADLI"
 },
+"ps-up2107-cusa00158_00-asiastarveps4v01": {
+"base": 17500,
+"img": "https://image.api.playstation.com/cdn/UP2107/CUSA00158_00/lNoIawlhTQIVZrIfpQljXqwJpCzufOYX.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 4375
+}
+],
+"store": "PS스토어",
+"title": "Don't Starve 제품판",
+"url": "https://store.playstation.com/ko-kr/product/UP2107-CUSA00158_00-ASIASTARVEPS4V01"
+},
 "ps-up2113-cusa00325_00-asiaoutlastfulga": {
 "base": 23300,
 "img": "https://image.api.playstation.com/cdn/UP2113/CUSA00325_00/ZPdwpkuOrExYTAMhXmGYbUVcTMKXfAlz.png",
@@ -14157,6 +16797,21 @@
 "title": "Outlast 제품판",
 "url": "https://store.playstation.com/ko-kr/product/UP2113-CUSA00325_00-ASIAOUTLASTFULGA"
 },
+"ps-up2154-cusa01319_00-0326127884382982": {
+"base": 16800,
+"img": "https://image.api.playstation.com/gs2-sec/acpkgo/prod/CUSA01319_00/1/i_fc5427ee4b05b06bca78c80625920183a7df4166b2b937daa19335d1dae8ddc8/i/icon0.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 6720
+}
+],
+"store": "PS스토어",
+"title": "Grim Fandango Remastered",
+"url": "https://store.playstation.com/ko-kr/product/UP2154-CUSA01319_00-0326127884382982"
+},
 "ps-up2293-cusa11587_00-slimerancher0001": {
 "base": 22800,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202010/0220/w5OuzDEu6HNzT2K4e5HRI7vJ.png",
@@ -14179,6 +16834,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 75,
+"price": 5700
+},
+{
+"date": "2026-12-23",
 "pct": 75,
 "price": 5700
 }
@@ -14211,6 +16871,11 @@
 "date": "2026-11-18",
 "pct": 75,
 "price": 5700
+},
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5700
 }
 ],
 "store": "PS스토어",
@@ -14241,6 +16906,11 @@
 "date": "2026-11-18",
 "pct": 40,
 "price": 16680
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 13900
 }
 ],
 "store": "PS스토어",
@@ -14271,6 +16941,11 @@
 "date": "2026-11-18",
 "pct": 25,
 "price": 17100
+},
+{
+"date": "2026-12-23",
+"pct": 35,
+"price": 14820
 }
 ],
 "store": "PS스토어",
@@ -14389,6 +17064,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 85,
+"price": 5220
+},
+{
+"date": "2026-12-23",
 "pct": 85,
 "price": 5220
 }
@@ -14549,6 +17229,51 @@
 "title": "Enter the Gungeon (게임)",
 "url": "https://store.playstation.com/ko-kr/product/UP3643-CUSA01608_00-ASIA000000000000"
 },
+"ps-up3643-ppsa05303_00-2564955967631989": {
+"base": 22800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202109/2308/CDCJRAEgwDQjqith6UwJMP8q.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5700
+}
+],
+"store": "PS스토어",
+"title": "Death's Door",
+"url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA05303_00-2564955967631989"
+},
+"ps-up3643-ppsa06464_00-0518549670578205": {
+"base": 49800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0822/758376cb601bedee03006d30dc895b0424260bbcca6c0bbb.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 19920
+}
+],
+"store": "PS스토어",
+"title": "Cult of the Lamb: Sinful Edition",
+"url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA06464_00-0518549670578205"
+},
+"ps-up3643-ppsa06464_00-6576653892496327": {
+"base": 27800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1518/ea3296f59652aea59db01dd6668c93f1dd23102f84d18807.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 13900
+}
+],
+"store": "PS스토어",
+"title": "Cult of the Lamb",
+"url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA06464_00-6576653892496327"
+},
 "ps-up3643-ppsa06464_00-9947002736455524": {
 "base": 34800,
 "img": "https://image.api.playstation.com/vulcan/ap/rnd/202207/2202/aGSHhGqddvFEBT0M9jj5KRgX.png",
@@ -14578,6 +17303,36 @@
 "store": "PS스토어",
 "title": "Cult of the Lamb: Cultist Edition",
 "url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA06464_00-9947002736455524"
+},
+"ps-up3643-ppsa07022_00-3600510866394395": {
+"base": 22800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202206/1621/OEZOTYnG11FGrewAwYdJ3EQF.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 65,
+"price": 7980
+}
+],
+"store": "PS스토어",
+"title": "Inscryption",
+"url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA07022_00-3600510866394395"
+},
+"ps-up3643-ppsa09682_00-0207957797879829": {
+"base": 22800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202309/1318/4b7fd90ba11d243c7eacfd6caaa9bb3183d0c6a6e97bc17a.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 65,
+"price": 7980
+}
+],
+"store": "PS스토어",
+"title": "Hotline Miami Collection",
+"url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA09682_00-0207957797879829"
 },
 "ps-up3643-ppsa09682_00-4803096615716929": {
 "base": 10800,
@@ -14638,6 +17393,21 @@
 "store": "PS스토어",
 "title": "GRIS + Neva Bundle",
 "url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA09803_00-0069912658469958"
+},
+"ps-up3643-ppsa09803_00-0213898888783272": {
+"base": 21000,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202210/2621/erwvzuQhwWYIg8EJYkxawE8a.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 5250
+}
+],
+"store": "PS스토어",
+"title": "GRIS | PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/UP3643-PPSA09803_00-0213898888783272"
 },
 "ps-up3643-ppsa15319_00-0262243401895881": {
 "base": 39800,
@@ -14755,6 +17525,11 @@
 "date": "2026-11-18",
 "pct": 50,
 "price": 9900
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 9900
 }
 ],
 "store": "PS스토어",
@@ -14815,6 +17590,11 @@
 "date": "2026-11-18",
 "pct": 30,
 "price": 15960
+},
+{
+"date": "2026-12-23",
+"pct": 30,
+"price": 15960
 }
 ],
 "store": "PS스토어",
@@ -14843,6 +17623,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 60,
+"price": 9120
+},
+{
+"date": "2026-12-23",
 "pct": 60,
 "price": 9120
 }
@@ -14875,6 +17660,11 @@
 "date": "2026-11-18",
 "pct": 60,
 "price": 9120
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 9120
 }
 ],
 "store": "PS스토어",
@@ -14905,11 +17695,61 @@
 "date": "2026-11-18",
 "pct": 50,
 "price": 11400
+},
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 11400
 }
 ],
 "store": "PS스토어",
 "title": "Thank Goodness You're Here!",
 "url": "https://store.playstation.com/ko-kr/product/UP3971-PPSA15433_00-0210876635651678"
+},
+"ps-up3971-ppsa33764_00-walkwalkwalkwalk": {
+"base": 22800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0421/fe1c88d7fe0aecfb99948e04096ed2e59479d65add3044e7.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 25,
+"price": 17100
+}
+],
+"store": "PS스토어",
+"title": "Big Walk",
+"url": "https://store.playstation.com/ko-kr/product/UP3971-PPSA33764_00-WALKWALKWALKWALK"
+},
+"ps-up4040-cusa00740_00-asia000000000000": {
+"base": 25000,
+"img": "https://image.api.playstation.com/vulcan/img/cfn/11307N0iGE7EGX4sftU83NY2OGsHtPRIWzE-X7yK9HOudXCUMYV_j6OvHzUdDLcWQNeS_YhotfcHf0qUrVoVIAk6rxUYI4HQ.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 50,
+"price": 12500
+}
+],
+"store": "PS스토어",
+"title": "테라리아",
+"url": "https://store.playstation.com/ko-kr/product/UP4040-CUSA00740_00-ASIA000000000000"
+},
+"ps-up4040-cusa07953_00-asia000000000000": {
+"base": 44800,
+"img": "https://image.api.playstation.com/vulcan/img/cfn/1130741TwToUlpK9XvLJahNG6TKjkx4c9bf17WLNZNF8F1pAw9AQSIk6hHvdbzk-y-okKHTsUa_G-nqh-7Jhb_X-rbY216mU.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 11200
+}
+],
+"store": "PS스토어",
+"title": "블러드스테인드: 리추얼 오브 더 나이트",
+"url": "https://store.playstation.com/ko-kr/product/UP4040-CUSA07953_00-ASIA000000000000"
 },
 "ps-up4108-cusa00397_00-asia00000000game": {
 "base": 33600,
@@ -14933,6 +17773,11 @@
 },
 {
 "date": "2026-11-28",
+"pct": 50,
+"price": 16800
+},
+{
+"date": "2026-12-23",
 "pct": 50,
 "price": 16800
 }
@@ -15001,6 +17846,36 @@
 "title": "렉페스트 (게임)",
 "url": "https://store.playstation.com/ko-kr/product/UP4389-CUSA08548_00-ASIAWRECKFESTUS1"
 },
+"ps-up4389-cusa08548_00-wreckfestce000us": {
+"base": 64800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202009/0701/QLkNVmB04gcLj8rRB5aWTR2G.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 19440
+}
+],
+"store": "PS스토어",
+"title": "Wreckfest - Complete Edition (게임)",
+"url": "https://store.playstation.com/ko-kr/product/UP4389-CUSA08548_00-WRECKFESTCE000US"
+},
+"ps-up4389-ppsa03308_00-wreckfestps5us00": {
+"base": 44800,
+"img": "https://image.api.playstation.com/vulcan/img/rnd/202010/1411/SkZZUr3taWJ7pb0LGpm7OaMf.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 13440
+}
+],
+"store": "PS스토어",
+"title": "Wreckfest PlayStation®5 Version",
+"url": "https://store.playstation.com/ko-kr/product/UP4389-PPSA03308_00-WRECKFESTPS5US00"
+},
 "ps-up4572-ppsa01768_00-000000woapartone": {
 "base": 34800,
 "genre": "잠입 액션",
@@ -15032,6 +17907,36 @@
 "store": "PS스토어",
 "title": "HITMAN World of Assassination Part One",
 "url": "https://store.playstation.com/ko-kr/product/UP4572-PPSA01768_00-000000WOAPARTONE"
+},
+"ps-up5245-ppsa02452_00-6063362694848820": {
+"base": 34800,
+"img": "https://image.api.playstation.com/vulcan/img/rnd/202009/3006/C76j3lYg8BNBWJRSYtI2ONbo.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 8700
+}
+],
+"store": "PS스토어",
+"title": "Subnautica",
+"url": "https://store.playstation.com/ko-kr/product/UP5245-PPSA02452_00-6063362694848820"
+},
+"ps-up5245-ppsa02456_00-belowzersub38637": {
+"base": 39800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202103/1000/ajXEVMJhzxXuOezVXR6bFOkK.png",
+"platform": "PS4/PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 75,
+"price": 9950
+}
+],
+"store": "PS스토어",
+"title": "Subnautica: Below Zero PS4 & PS5",
+"url": "https://store.playstation.com/ko-kr/product/UP5245-PPSA02456_00-BELOWZERSUB38637"
 },
 "ps-up6305-ppsa05925_00-7392023519013002": {
 "base": 27800,
@@ -15117,6 +18022,11 @@
 "date": "2026-11-18",
 "pct": 60,
 "price": 17920
+},
+{
+"date": "2026-12-23",
+"pct": 60,
+"price": 17920
 }
 ],
 "store": "PS스토어",
@@ -15145,7 +18055,7 @@
 },
 "ps-up6360-ppsa23126_00-0112788005082769": {
 "base": 27800,
-"img": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1002/585fa2ede4c88fa20a773ec44b110e0c84c4a5baeb51ed5b.png",
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1504/f4c809832799cb278e088d6c773ebf9c90f4e30e8ffea961.png",
 "platform": "PS5",
 "prices": [
 {
@@ -15165,6 +18075,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 30,
+"price": 19460
+},
+{
+"date": "2026-12-23",
 "pct": 30,
 "price": 19460
 }
@@ -15197,6 +18112,11 @@
 "date": "2026-11-18",
 "pct": 70,
 "price": 11940
+},
+{
+"date": "2026-12-23",
+"pct": 70,
+"price": 11940
 }
 ],
 "store": "PS스토어",
@@ -15210,6 +18130,11 @@
 "prices": [
 {
 "date": "2026-11-14",
+"pct": 80,
+"price": 1160
+},
+{
+"date": "2026-12-23",
 "pct": 80,
 "price": 1160
 }
@@ -15247,6 +18172,11 @@
 "date": "2026-11-14",
 "pct": 40,
 "price": 10080
+},
+{
+"date": "2026-12-23",
+"pct": 40,
+"price": 10080
 }
 ],
 "store": "PS스토어",
@@ -15260,6 +18190,11 @@
 "prices": [
 {
 "date": "2026-11-14",
+"pct": 15,
+"price": 19380
+},
+{
+"date": "2026-12-23",
 "pct": 15,
 "price": 19380
 }
@@ -15307,11 +18242,31 @@
 "date": "2026-11-11",
 "pct": 40,
 "price": 6480
+},
+{
+"date": "2026-12-23",
+"pct": 40,
+"price": 6480
 }
 ],
 "store": "PS스토어",
 "title": "파피 플레이타임: 챕터 2",
 "url": "https://store.playstation.com/ko-kr/product/UP8103-PPSA21631_00-0349038686339467"
+},
+"ps-up8103-ppsa22380_00-0188700159373784": {
+"base": 31800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/99d55bad66408677ffded4ef113f6243f3bb96640e51be03.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 40,
+"price": 19080
+}
+],
+"store": "PS스토어",
+"title": "Poppy Playtime Toybox 1",
+"url": "https://store.playstation.com/ko-kr/product/UP8103-PPSA22380_00-0188700159373784"
 },
 "ps-up8103-ppsa22380_00-0674240917583209": {
 "base": 16800,
@@ -15360,6 +18315,11 @@
 },
 {
 "date": "2026-11-18",
+"pct": 40,
+"price": 13680
+},
+{
+"date": "2026-12-23",
 "pct": 40,
 "price": 13680
 }
@@ -15454,5 +18414,35 @@
 "store": "PS스토어",
 "title": "데이브 더 다이버 - 데이브 & 이치반 번들",
 "url": "https://store.playstation.com/ko-kr/product/UP8236-PPSA19115_00-0298593598299103"
+},
+"ps-up8634-ppsa23300_00-0097358964792948": {
+"base": 12800,
+"img": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1210/cb750c3d22769dc9b93b0ea019851df9f224bb9d80d657d1.png",
+"platform": "PS5",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 20,
+"price": 10240
+}
+],
+"store": "PS스토어",
+"title": "Escape the Backrooms",
+"url": "https://store.playstation.com/ko-kr/product/UP8634-PPSA23300_00-0097358964792948"
+},
+"ps-up9012-cusa01846_00-asiausf4dev00104": {
+"base": 29800,
+"img": "https://image.api.playstation.com/cdn/UP9012/CUSA01846_00/ksR1cbi4nYNUa1PjVZlO1i6UZ84r59nJA9iQ6V9G6nIhPTtAccwMmHXXsTEc6YQf.png",
+"platform": "PS4",
+"prices": [
+{
+"date": "2026-12-23",
+"pct": 84,
+"price": 4768
+}
+],
+"store": "PS스토어",
+"title": "Ultra Street Fighter IV",
+"url": "https://store.playstation.com/ko-kr/product/UP9012-CUSA01846_00-ASIAUSF4DEV00104"
 }
 }
